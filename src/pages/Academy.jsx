@@ -72,7 +72,7 @@ const Academy = () => {
                 <span>✓ Placement & freelance support</span>
               </div>
               <Link to="/academy/digital-marketing">
-                <Button size="lg">Explore Curriculum</Button>
+                <Button size="lg">Explore Course Details</Button>
               </Link>
             </motion.div>
           </div>

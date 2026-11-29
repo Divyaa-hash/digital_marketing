@@ -1,64 +1,423 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ChevronDown, ChevronUp, BookOpen, Target, Users, ArrowRight, MessageSquare } from 'lucide-react';
+import { CheckCircle, Clock, Users, Target, BookOpen, Zap, ArrowRight, GraduationCap, TrendingUp, Award, Globe, MessageSquare, Video, Calendar, Briefcase, Lightbulb } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
-import SectionHeading from '../components/common/SectionHeading';
-import EnquiryForm from '../components/forms/EnquiryForm';
-import { courses } from '../data/courses';
+import Button from '../components/common/Button';
+import FAQAccordion from '../components/common/FAQAccordion';
 
 const DigitalMarketingCourse = () => {
-  const course = courses.find(c => c.id === 'digital-marketing');
-  const [openModule, setOpenModule] = useState(null);
+  const highlights = [
+    { icon: Clock, title: '100 Hours of Training', desc: 'Structured learning over 10 weeks' },
+    { icon: Calendar, title: '2 Hours Per Day', desc: 'Regular instructor-led sessions' },
+    { icon: Globe, title: 'Online and Offline Classes', desc: 'Choose the learning mode that suits you' },
+    { icon: BookOpen, title: 'Beginner to Advanced', desc: 'Start with basics and progress to advanced topics' },
+    { icon: Zap, title: '70% Practical-Oriented Training', desc: 'Learn through demonstrations, assignments and hands-on activities' },
+    { icon: Target, title: '16 Learning Modules', desc: 'Cover the major areas of digital marketing' },
+    { icon: Briefcase, title: 'Real-Time Projects and Case Studies', desc: 'Practise website development, SEO, advertising and automation' },
+    { icon: Lightbulb, title: 'AI Tools and Marketing Automation', desc: 'Explore modern AI assistants and no-code automation tools' },
+    { icon: Award, title: 'Career Support', desc: 'Get guidance with resume preparation, portfolio development and interview preparation' }
+  ];
 
-  const toggleModule = (index) => {
-    setOpenModule(openModule === index ? null : index);
-  };
+  const modules = [
+    {
+      number: '1',
+      title: 'Digital Marketing Fundamentals',
+      topics: [
+        'Introduction to marketing and digital marketing',
+        'Traditional marketing vs digital marketing',
+        'Major digital marketing channels',
+        'Customer behaviour and target audience',
+        'Marketing funnel and customer journey',
+        'Competitor research',
+        'Digital marketing strategy development'
+      ]
+    },
+    {
+      number: '2',
+      title: 'Website Development Using WordPress',
+      topics: [
+        'Domain registration and web hosting',
+        'WordPress installation and configuration',
+        'Dashboard, themes, plugins and page builders',
+        'Homepage, About, Services, Blog and Contact pages',
+        'Header, footer and navigation design',
+        'Contact forms and WhatsApp integration',
+        'Mobile-responsive website design',
+        'Website security, backup and maintenance',
+        'Practical project: Develop and publish a complete business website'
+      ]
+    },
+    {
+      number: '3',
+      title: 'Search Engine Optimization (SEO)',
+      topics: [
+        'How search engines work',
+        'Keyword research and competitor analysis',
+        'On-page, off-page and technical SEO',
+        'Local SEO and Google Business Profile',
+        'SEO content optimisation',
+        'Backlink analysis',
+        'Google Search Console',
+        'Website SEO audits and performance reporting',
+        'Practical project: Perform SEO optimisation for a business website'
+      ]
+    },
+    {
+      number: '4',
+      title: 'Content Marketing and Content Creation',
+      topics: [
+        'Content marketing fundamentals',
+        'Content strategy development',
+        'Blog and article writing',
+        'SEO-friendly content creation',
+        'Keyword-based content planning',
+        'Social media content development',
+        'Content calendar preparation',
+        'AI-assisted content creation',
+        'Content performance analysis',
+        'Practical project: Create a monthly content marketing plan'
+      ]
+    },
+    {
+      number: '5',
+      title: 'Canva Designing and Video Editing',
+      topics: [
+        'Canva interface and features',
+        'Brand kit and brand identity',
+        'Social media poster and advertisement design',
+        'YouTube thumbnail creation',
+        'Instagram Stories and Reels',
+        'Short video editing',
+        'AI-assisted creative generation',
+        'Social media branding',
+        'Practical project: Create social media posters, advertisement creatives and promotional videos'
+      ]
+    },
+    {
+      number: '6',
+      title: 'Social Media Marketing (SMM)',
+      topics: [
+        'Facebook, Instagram, LinkedIn, YouTube and Pinterest marketing',
+        'Social media page optimisation',
+        'Content scheduling',
+        'Audience engagement',
+        'Analytics',
+        'Online reputation management',
+        'Practical project: Plan and manage a business social media campaign'
+      ]
+    },
+    {
+      number: '7',
+      title: 'Google Ads and Search Engine Marketing',
+      topics: [
+        'Account setup',
+        'Search advertising',
+        'Display advertising',
+        'YouTube advertising',
+        'Shopping Ads fundamentals',
+        'Keyword planning',
+        'Ad copywriting',
+        'Audience targeting',
+        'Campaign budgeting',
+        'Bidding',
+        'Conversion tracking',
+        'Performance reporting',
+        'Practical project: Create and optimize a sample Google Ads campaign'
+      ]
+    },
+    {
+      number: '8',
+      title: 'Meta Ads – Facebook and Instagram Advertising',
+      topics: [
+        'Meta Business Suite',
+        'Ads Manager',
+        'Campaign objectives',
+        'Audience targeting',
+        'Lead generation',
+        'Traffic and engagement campaigns',
+        'Creative development',
+        'Meta Pixel fundamentals',
+        'Retargeting',
+        'Budgeting',
+        'Campaign performance analysis',
+        'Practical project: Develop a Facebook and Instagram lead generation campaign'
+      ]
+    },
+    {
+      number: '9',
+      title: 'Web Analytics and Tracking',
+      topics: [
+        'Google Analytics 4',
+        'Google Search Console',
+        'Google Tag Manager',
+        'Website traffic analysis',
+        'User behaviour',
+        'Conversion tracking',
+        'Event tracking',
+        'PageSpeed Insights',
+        'Marketing performance reports',
+        'Practical project: Prepare a website performance and analytics report'
+      ]
+    },
+    {
+      number: '10',
+      title: 'Email Marketing and CRM',
+      topics: [
+        'Email marketing fundamentals',
+        'Campaign creation',
+        'Mailchimp',
+        'Email list management',
+        'Audience segmentation',
+        'Email automation',
+        'Lead nurturing',
+        'CRM fundamentals',
+        'Zoho CRM',
+        'Customer follow-up strategies',
+        'Practical project: Create an email marketing campaign and lead management workflow'
+      ]
+    },
+    {
+      number: '11',
+      title: 'AI-Powered Digital Marketing',
+      topics: [
+        'Generative AI fundamentals',
+        'ChatGPT and Google Gemini for marketing',
+        'AI-assisted content writing',
+        'AI-based keyword research',
+        'AI for SEO and competitor analysis',
+        'AI image and creative generation',
+        'AI video creation',
+        'AI-powered ad copywriting',
+        'AI for social media strategy',
+        'AI-based marketing research',
+        'AI-assisted analytics and reporting',
+        'Practical project: Develop an AI-powered marketing campaign'
+      ]
+    },
+    {
+      number: '12',
+      title: 'AI Automation and Chatbots',
+      topics: [
+        'n8n, Make and Zapier fundamentals',
+        'AI chatbots',
+        'Website lead capture automation',
+        'Google Sheets automation',
+        'Email notifications',
+        'CRM lead management',
+        'AI agent fundamentals',
+        'Workflow testing',
+        'Practical project: Build an automated lead generation and customer follow-up workflow'
+      ]
+    },
+    {
+      number: '13',
+      title: 'YouTube Marketing and Online Business',
+      topics: [
+        'YouTube channel creation',
+        'YouTube SEO',
+        'Video content strategy',
+        'YouTube advertising fundamentals',
+        'Affiliate marketing',
+        'Dropshipping fundamentals',
+        'Online business opportunities',
+        'Personal branding'
+      ]
+    },
+    {
+      number: '14',
+      title: 'Freelancing and Client Acquisition',
+      topics: [
+        'Freelancing platforms such as Fiverr and Upwork',
+        'Service selection',
+        'Client communication',
+        'Proposal preparation',
+        'Pricing and quotations',
+        'Client acquisition',
+        'Project management',
+        'Portfolio development'
+      ]
+    },
+    {
+      number: '15',
+      title: 'Live Projects and Case Studies',
+      topics: [
+        'Business website development',
+        'Complete SEO implementation',
+        'Social media marketing campaign',
+        'Google Ads campaign planning',
+        'Meta Ads campaign planning',
+        'AI marketing project',
+        'Marketing automation project',
+        'Project documentation and final presentation'
+      ]
+    },
+    {
+      number: '16',
+      title: 'Resume, Interview and Placement Assistance',
+      topics: [
+        'Digital marketing resume preparation',
+        'LinkedIn profile optimisation',
+        'Professional portfolio creation',
+        'Technical and HR interview preparation',
+        'Mock interviews',
+        'Job portal guidance',
+        'Job applications',
+        'Freelancing career guidance'
+      ]
+    }
+  ];
 
-  const learningOutcomes = [
-    'Master SEO, Google Ads, Meta Ads, Content Marketing, and AI Tools',
-    'Work on real campaigns instead of just theory',
-    'Learn directly from industry professionals',
-    'Get personal attention and doubt clearing in batch learning',
-    'Get lifetime access to course content',
-    'Work on practical assignments and live projects',
-    'Receive 5 industry certificates upon completion',
-    'Get resume, LinkedIn & mock interview preparation',
-    'Receive placement & freelance support',
-    'Job-ready in just 60 days with hands-on training'
+  const tools = [
+    { category: 'AI Assistants', items: 'ChatGPT, Google Gemini and Claude' },
+    { category: 'Website Development', items: 'WordPress, Elementor and relevant plugins' },
+    { category: 'SEO Tools', items: 'Google Search Console, Google Keyword Planner, SEMrush and Ubersuggest' },
+    { category: 'Advertising', items: 'Google Ads and Meta Ads Manager' },
+    { category: 'Analytics', items: 'Google Analytics 4, Google Tag Manager and PageSpeed Insights' },
+    { category: 'Design and Video', items: 'Canva and relevant AI creative tools' },
+    { category: 'Automation', items: 'n8n, Make and Zapier' },
+    { category: 'Email and CRM', items: 'Mailchimp and Zoho CRM' }
+  ];
+
+  const careers = [
+    'Digital Marketing Executive',
+    'SEO Executive',
+    'SEO Analyst',
+    'Social Media Marketing Executive',
+    'Google Ads Executive',
+    'Performance Marketing Executive',
+    'Content Marketing Executive',
+    'WordPress Website Developer',
+    'Email Marketing Executive',
+    'Marketing Automation Executive',
+    'Freelance Digital Marketer'
   ];
 
   const whoCanJoin = [
-    'Career Switchers - Professionals looking to move into digital marketing',
-    'Freshers - Learn digital marketing from the ground up with hands-on projects',
-    'Students - Gain valuable digital marketing skills and strengthen your resume',
-    'Freelancers - Learn how to attract clients and grow a successful freelance career',
-    'Business Owners - Use digital marketing to generate leads and grow your business',
-    'Homemakers - Restart your career with work-from-home opportunities'
+    { title: 'College Students', desc: 'Develop practical skills alongside your academic studies' },
+    { title: 'Fresh Graduates', desc: 'Explore digital marketing career opportunities' },
+    { title: 'Job Seekers', desc: 'Build skills that can support your job search' },
+    { title: 'Working Professionals', desc: 'Learn new marketing tools and expand your existing skills' },
+    { title: 'Business Owners', desc: 'Understand how to promote your products and services online' },
+    { title: 'Freelancers', desc: 'Learn different digital marketing services and client acquisition fundamentals' },
+    { title: 'Beginners', desc: 'Start learning without prior digital marketing experience' }
+  ];
+
+  const faqs = [
+    {
+      question: 'Is this digital marketing course suitable for beginners?',
+      answer: 'Yes. The course starts with digital marketing fundamentals and gradually introduces website development, SEO, advertising, analytics, AI and automation.'
+    },
+    {
+      question: 'How long does the course take to complete?',
+      answer: 'The programme includes 100 training hours over 10 weeks, with two-hour sessions scheduled five days a week.'
+    },
+    {
+      question: 'Are online and offline classes available?',
+      answer: 'Yes. BM Academy offers instructor-led online and offline classroom training. Both follow the same core curriculum.'
+    },
+    {
+      question: 'Will I learn WordPress website development?',
+      answer: 'Yes. You will learn WordPress installation, website structure, themes, plugins, page creation, responsive design and website publishing.'
+    },
+    {
+      question: 'Does the course include AI tools?',
+      answer: 'Yes. The curriculum covers ChatGPT, Google Gemini, Claude, AI-assisted content creation, keyword research, creative generation and marketing automation fundamentals.'
+    },
+    {
+      question: 'Will I work on practical projects?',
+      answer: 'Yes. Practical work includes website development, SEO optimisation, social media campaigns, Google Ads, Meta Ads, analytics and marketing automation.'
+    },
+    {
+      question: 'Does BM Academy provide placement assistance?',
+      answer: 'Yes. Career support includes resume preparation, LinkedIn profile optimisation, portfolio development, mock interviews and job application guidance. Placement assistance does not guarantee a job.'
+    },
+    {
+      question: 'Can I start freelancing after completing the course?',
+      answer: 'The course introduces freelancing platforms, service selection, proposal preparation, client communication and portfolio development to help you prepare for freelance opportunities.'
+    },
+    {
+      question: 'Do I need coding knowledge to join?',
+      answer: 'No. Prior coding knowledge is not required for the core digital marketing and WordPress training.'
+    },
+    {
+      question: 'How can I enrol in the course?',
+      answer: 'Contact BM Academy to enquire about course fees, upcoming batches, available training modes and admission procedures.'
+    }
   ];
 
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
-        title={course.title}
-        subtitle="BM Academy Course"
-        description={course.tagline}
-      />
+
+      <section className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-midnight via-secondary to-accent pt-20">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-20 left-20 w-72 h-72 bg-lightAccent rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 right-20 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
+        </div>
+
+        <div className="container-custom relative">
+          <motion.div
+            className="max-w-4xl mx-auto text-center"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <motion.p
+              className="text-lightAccent font-semibold text-sm uppercase tracking-wider mb-4"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.2 }}
+            >
+              BM Academy by BalaNex
+            </motion.p>
+            <motion.h1
+              className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white mb-6 leading-tight"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.3 }}
+            >
+              Digital Marketing Course with AI & Automation
+            </motion.h1>
+            <motion.p
+              className="text-xl text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.4 }}
+            >
+              Want to build a career in digital marketing or learn how to grow a business online? The Digital Marketing Course at BM Academy helps you develop practical skills in website creation, search engine optimisation, social media marketing, paid advertising, content creation, analytics and AI-powered marketing automation.
+            </motion.p>
+            <motion.div
+              className="flex flex-col sm:flex-row gap-4 justify-center"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5 }}
+            >
+              <Link to="/contact">
+                <Button size="lg">Enquire Now</Button>
+              </Link>
+              <Link to="/academy">
+                <Button variant="outline" size="lg">View All Courses</Button>
+              </Link>
+            </motion.div>
+          </motion.div>
+        </div>
+      </section>
 
       <section className="py-20 bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
+              className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl font-heading font-bold text-midnight mb-6">Course Overview</h2>
-              <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                {course.description} Complete AI Digital Marketing curriculum with SEO, Google Ads, Meta Ads, Content & AI Tools. Includes live projects, 5 industry certificates, resume & LinkedIn preparation, and placement support.
+              <p className="text-gray-700 leading-relaxed mb-6">
+                Digital marketing is more than posting on social media or running advertisements. Businesses need professionals who can build websites, improve search visibility, attract the right audience, generate leads and measure campaign performance. This course introduces you to these essential skills through structured lessons, practical exercises and real-world projects.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                Whether you are a student, fresher, job seeker, working professional, business owner or aspiring freelancer, you can start with the fundamentals and gradually learn advanced digital marketing techniques.
               </p>
             </motion.div>
           </div>
@@ -67,146 +426,461 @@ const DigitalMarketingCourse = () => {
 
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="Who It's For"
-            title="Digital Marketing Training That Fits Your Goals"
-            description="Whether you're a student, fresher, working professional, homemaker, business owner, or someone looking for a career change — this course helps you learn practical digital marketing skills and grow with confidence."
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mt-12">
-            {[
-              { icon: '💼', title: 'Career Switchers', desc: 'Perfect for professionals looking to move into digital marketing and build a rewarding career with in-demand skills.' },
-              { icon: '🎓', title: 'Freshers', desc: 'Learn digital marketing from the ground up with hands-on projects, practical assignments, and industry-ready training.' },
-              { icon: '📚', title: 'Students', desc: 'Gain valuable digital marketing skills, work on real campaigns, and strengthen your resume before graduation.' },
-              { icon: '💻', title: 'Freelancers', desc: 'Learn how to attract clients, deliver results, and grow a successful freelance digital marketing career.' },
-              { icon: '🏪', title: 'Business Owners', desc: 'Use digital marketing to generate leads, increase brand visibility, and grow your business online.' },
-              { icon: '🏠', title: 'Homemakers', desc: 'Restart your career, explore freelance opportunities, or build a work-from-home income with digital marketing.' }
-            ].map((item, index) => (
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Digital Marketing Course Highlights
+          </motion.h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {highlights.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <item.icon className="text-accent mb-4" size={32} />
+                <h3 className="text-xl font-heading font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-sm">{item.desc}</p>
               </motion.div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Why Choose BM Academy for Digital Marketing Training?
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <motion.div
+              className="space-y-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              {[
+                'Practical-Oriented Learning: Understand each topic through explanations, trainer demonstrations, practical exercises and assignments. This approach helps you apply what you learn instead of only memorising concepts.',
+                'WordPress Website Development: Learn to create business websites using WordPress, themes, plugins and page builders. You will understand website structure, page creation, responsive design and publishing.',
+                'SEO and Digital Marketing Tools: Get practical exposure to tools used for keyword research, website analysis, search performance, advertising, design and reporting.',
+                'AI and Marketing Automation: Explore how tools such as ChatGPT, Google Gemini and Claude can support content creation, research and marketing tasks. You will also learn the fundamentals of no-code automation, chatbots and workflow development.',
+                'Online and Offline Learning: Choose instructor-led online training or classroom-based learning. Both modes follow the same core curriculum and practical learning objectives.',
+                'Career and Placement Assistance: Get guidance on resume preparation, LinkedIn profile optimisation, portfolio development, mock interviews and relevant job opportunities.'
+              ].map((item, index) => (
+                <motion.div
+                  key={index}
+                  className="flex items-start gap-4 bg-lightBg rounded-xl p-6"
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                >
+                  <CheckCircle className="text-accent flex-shrink-0 mt-1" size={24} />
+                  <p className="text-gray-700">{item}</p>
+                </motion.div>
+              ))}
+            </motion.div>
           </div>
         </div>
       </section>
 
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="What You'll Learn"
-            title="Step-by-step training, basics to advanced"
-            description="Ten real-world modules that take you from zero to job-ready."
-          />
-          <div className="max-w-4xl mx-auto space-y-4">
-            {course.modules.map((module, index) => (
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Digital Marketing Course Curriculum
+          </motion.h2>
+          <div className="max-w-4xl mx-auto space-y-6">
+            {modules.map((module, index) => (
               <motion.div
-                key={index}
-                className="bg-white rounded-xl shadow-sm overflow-hidden"
+                key={module.number}
+                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
               >
-                <button
-                  onClick={() => toggleModule(index)}
-                  className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
-                >
-                  <div className="flex items-center">
-                    <span className="w-8 h-8 rounded-full bg-gradient-to-br from-accent to-secondary text-white flex items-center justify-center text-sm font-bold mr-4">
-                      {index + 1}
-                    </span>
-                    <span className="font-semibold text-midnight">{module}</span>
+                <div className="flex items-start gap-4 mb-4">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
+                    {module.number}
                   </div>
-                  {openModule === index ? <ChevronUp className="text-accent" /> : <ChevronDown className="text-accent" />}
-                </button>
-                <AnimatePresence>
-                  {openModule === index && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      className="px-6 pb-5 pt-0 text-gray-600"
-                    >
-                      <p className="text-sm">Hands-on training with live projects, practical assignments, and industry-tested methodologies used in real client campaigns.</p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-white">
-        <div className="container-custom">
-          <SectionHeading
-            subtitle="Why Our Course Stands Out"
-            title="Turn What You Learn into Work-Ready Skills"
-            description="We don't just teach and stop. You'll work on practical assignments, live projects, and real-world marketing activities."
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto mt-12">
-            {[
-              { icon: '🔧', title: 'Learn by Doing', desc: 'Work on real campaigns instead of just theory.' },
-              { icon: '🎯', title: 'Expert Mentorship', desc: 'Learn directly from industry professionals.' },
-              { icon: '👥', title: 'Batch Learning', desc: 'Get personal attention and doubt clearing.' },
-              { icon: '♾️', title: 'Lifetime Access', desc: 'Revisit content anytime, forever.' }
-            ].map((item, index) => (
-              <motion.div
-                key={item.title}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-              >
-                <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm">{item.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-white">
-        <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <div>
-              <SectionHeading
-                subtitle="Ready to Start?"
-                title="Become a Job-Ready Digital Marketer"
-                description="Join the next batch and master SEO, Google Ads, Meta Ads, AI Tools and more. Seats are limited - enroll today."
-              />
-              <div className="mt-8 space-y-4">
-                <div className="bg-lightBg rounded-xl p-6">
-                  <h4 className="font-semibold text-midnight mb-2">Program Details</h4>
-                  <ul className="space-y-2 text-sm text-gray-600">
-                    <li>• 60-day program duration</li>
-                    <li>• 3 days/week, 2 hours class</li>
-                    <li>• Live online with real projects</li>
-                    <li>• Tamil & English languages</li>
-                    <li>• 3 part easy payments available</li>
-                  </ul>
+                  <div>
+                    <h3 className="text-xl font-heading font-bold text-midnight mb-2">{module.title}</h3>
+                  </div>
                 </div>
-                <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="inline-flex items-center text-green-600 font-medium hover:gap-2 transition-all">
-                  <MessageSquare className="mr-2" size={20} />
-                  Enquire via WhatsApp
-                </a>
-                <Link to="/academy" className="inline-flex items-center text-accent font-medium hover:gap-2 transition-all">
-                  <ArrowRight size={16} className="mr-1" />
-                  Back to Academy
-                </Link>
+                <ul className="space-y-2 ml-16">
+                  {module.topics.map((topic, topicIndex) => (
+                    <li key={topicIndex} className="flex items-start gap-2 text-gray-600 text-sm">
+                      <CheckCircle className="text-accent flex-shrink-0 mt-1" size={16} />
+                      <span>{topic}</span>
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Course Duration and Training Schedule
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <motion.div
+              className="bg-lightBg rounded-xl p-8 shadow-lg"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {[
+                  { label: 'Course duration', value: '10 weeks' },
+                  { label: 'Total training hours', value: '100 hours' },
+                  { label: 'Daily session', value: '2 hours' },
+                  { label: 'Weekly schedule', value: '5 days' },
+                  { label: 'Training mode', value: 'Online and offline' },
+                  { label: 'Learning level', value: 'Beginner to advanced' },
+                  { label: 'Training method', value: 'Practical and theory' }
+                ].map((item, index) => (
+                  <motion.div
+                    key={index}
+                    className="bg-white rounded-lg p-4"
+                    initial={{ opacity: 0, scale: 0.95 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: index * 0.1 }}
+                  >
+                    <p className="text-gray-500 text-sm mb-1">{item.label}</p>
+                    <p className="text-midnight font-heading font-bold">{item.value}</p>
+                  </motion.div>
+                ))}
               </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-lightBg">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            How Each Training Session Works
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <motion.div
+              className="bg-white rounded-xl p-8 shadow-lg"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <div className="space-y-4">
+                {[
+                  { time: '20 minutes', activity: 'Concept explanation' },
+                  { time: '20 minutes', activity: 'Trainer demonstration' },
+                  { time: '60 minutes', activity: 'Practical training' },
+                  { time: '20 minutes', activity: 'Assignment and doubt clearing' }
+                ].map((item, index) => (
+                  <motion.div
+                    key={index}
+                    className="flex items-center gap-4 bg-lightBg rounded-lg p-4"
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: index * 0.1 }}
+                  >
+                    <Clock className="text-accent" size={24} />
+                    <div>
+                      <p className="font-semibold text-midnight">{item.time}</p>
+                      <p className="text-gray-600 text-sm">{item.activity}</p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+              <motion.p
+                className="text-gray-600 mt-6 text-center"
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.5 }}
+              >
+                Students receive assignments and guidance throughout the programme to help reinforce their learning.
+              </motion.p>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Learn with Industry-Relevant Digital Marketing and AI Tools
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {tools.map((tool, index) => (
+                <motion.div
+                  key={tool.category}
+                  className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                >
+                  <h3 className="text-lg font-heading font-bold text-midnight mb-2">{tool.category}</h3>
+                  <p className="text-gray-600 text-sm">{tool.items}</p>
+                </motion.div>
+              ))}
             </div>
-            <EnquiryForm title="Course Enquiry" />
+            <motion.p
+              className="text-gray-500 text-sm mt-6 text-center italic"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+            >
+              Tool features and availability may change. Training content can be updated to reflect relevant developments in digital marketing.
+            </motion.p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-lightBg">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Online and Offline Digital Marketing Classes
+          </motion.h2>
+          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <motion.div
+              className="bg-white rounded-xl p-8 shadow-lg"
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+            >
+              <h3 className="text-2xl font-heading font-bold text-midnight mb-4">Online Training</h3>
+              <ul className="space-y-3">
+                {[
+                  'Live instructor-led sessions',
+                  'Practical demonstrations through screen sharing',
+                  'Guided assignments and project work',
+                  'Doubt-clearing support',
+                  'Learning based on the batch schedule'
+                ].map((item, index) => (
+                  <li key={index} className="flex items-start gap-2 text-gray-700">
+                    <CheckCircle className="text-accent flex-shrink-0 mt-1" size={20} />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+            <motion.div
+              className="bg-white rounded-xl p-8 shadow-lg"
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+            >
+              <h3 className="text-2xl font-heading font-bold text-midnight mb-4">Offline Classroom Training</h3>
+              <ul className="space-y-3">
+                {[
+                  'Trainer-led classroom sessions',
+                  'Individual practical computer sessions',
+                  'Hands-on website development',
+                  'Live tool demonstrations',
+                  'Group activities and project discussions',
+                  'Direct trainer interaction'
+                ].map((item, index) => (
+                  <li key={index} className="flex items-start gap-2 text-gray-700">
+                    <CheckCircle className="text-accent flex-shrink-0 mt-1" size={20} />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+          </div>
+          <motion.p
+            className="text-gray-600 mt-8 text-center max-w-4xl mx-auto"
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
+          >
+            Both options follow the same core curriculum and practical learning objectives.
+          </motion.p>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Career Opportunities After a Digital Marketing Course
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {careers.map((career, index) => (
+                <motion.div
+                  key={career}
+                  className="bg-lightBg rounded-lg p-4 flex items-center gap-3"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.05 }}
+                >
+                  <TrendingUp className="text-accent" size={20} />
+                  <span className="text-gray-700 font-medium">{career}</span>
+                </motion.div>
+              ))}
+            </div>
+            <motion.p
+              className="text-gray-600 mt-6 text-center"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+            >
+              The course also introduces freelancing and client acquisition, helping learners understand how to present their services and build a professional portfolio. Career opportunities depend on your skills, practical experience, portfolio and employer requirements.
+            </motion.p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-lightBg">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Who Can Join This Digital Marketing Course?
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {whoCanJoin.map((item, index) => (
+                <motion.div
+                  key={item.title}
+                  className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                >
+                  <GraduationCap className="text-accent mb-3" size={32} />
+                  <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                  <p className="text-gray-600 text-sm">{item.desc}</p>
+                </motion.div>
+              ))}
+            </div>
+            <motion.p
+              className="text-gray-600 mt-8 text-center"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+            >
+              Prior coding knowledge is not required for the core WordPress and digital marketing training.
+            </motion.p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-midnight">
+        <div className="container-custom text-center">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-white mb-6"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Start Learning Digital Marketing with BM Academy
+          </motion.h2>
+          <motion.p
+            className="text-xl text-gray-200 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+          >
+            Digital marketing brings together creativity, technology, communication and data. Learning these skills can help you explore different career paths, support your own business or prepare to offer marketing services to clients.
+          </motion.p>
+          <motion.p
+            className="text-lg text-gray-300 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+          >
+            With 16 learning modules, 100 hours of training, practical projects and exposure to AI-powered tools, BM Academy provides a structured learning path from digital marketing fundamentals to advanced topics.
+          </motion.p>
+          <motion.p
+            className="text-lg text-accent mb-8 font-semibold"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3 }}
+          >
+            Learn the skills. Practice with projects. Build your portfolio. Prepare for your next opportunity.
+          </motion.p>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.4 }}
+          >
+            <Link to="/contact">
+              <Button size="lg">Contact BM Academy</Button>
+            </Link>
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container-custom">
+          <motion.h2
+            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Frequently Asked Questions
+          </motion.h2>
+          <div className="max-w-4xl mx-auto">
+            <FAQAccordion faqs={faqs} />
           </div>
         </div>
       </section>
