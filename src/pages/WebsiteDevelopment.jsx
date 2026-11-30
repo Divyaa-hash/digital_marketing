@@ -215,7 +215,7 @@ const WebsiteDevelopment = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <feature.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-lg font-heading font-bold text-midnight mb-3">{feature.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{feature.title}</h3>
                 <p className="text-gray-600 text-sm">{feature.desc}</p>
               </motion.div>
             ))}

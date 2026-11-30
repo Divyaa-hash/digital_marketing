@@ -76,7 +76,7 @@ const CaseStudies = () => {
               >
                 <div className="flex items-center gap-2 mb-4">
                   {study.status === 'draft' && (
-                    <span className="px-3 py-1 bg-yellow-100 text-yellow-800 text-xs font-medium rounded-full">
+                    <span className="px-3 py-1 bg-yellow-100 text-yellow-800 text-label font-medium rounded-full">
                       Draft - Pending Verification
                     </span>
                   )}

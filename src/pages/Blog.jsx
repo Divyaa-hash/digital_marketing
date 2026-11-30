@@ -151,7 +151,7 @@ const Blog = () => {
                   <span>•</span>
                   <span>{article.readTime}</span>
                 </div>
-                <span className="inline-block px-3 py-1 bg-accent/10 text-accent text-xs font-medium rounded-full mb-3">
+                <span className="inline-block px-3 py-1 bg-accent/10 text-accent text-label font-medium rounded-full mb-3">
                   {article.category}
                 </span>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3 group-hover:text-accent transition-colors">
@@ -170,7 +170,7 @@ const Blog = () => {
 
           {filteredArticles.length === 0 && (
             <div className="text-center py-12">
-              <p className="text-gray-500 text-lg">No articles found matching your search.</p>
+              <p className="text-gray-500 text-body">No articles found matching your search.</p>
             </div>
           )}
         </div>

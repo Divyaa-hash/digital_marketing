@@ -364,7 +364,7 @@ const DigitalMarketingCourse = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.p
-              className="text-lightAccent font-semibold text-small-desc uppercase tracking-wider mb-4"
+              className="text-lightAccent font-semibold text-small-descall-desc uppercase tracking-wider mb-4"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2 }}
@@ -446,7 +446,7 @@ const DigitalMarketingCourse = () => {
               >
                 <item.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -525,7 +525,7 @@ const DigitalMarketingCourse = () => {
                 </div>
                 <ul className="space-y-2 ml-16">
                   {module.topics.map((topic, topicIndex) => (
-                    <li key={topicIndex} className="flex items-start gap-2 text-gray-600 text-sm">
+                    <li key={topicIndex} className="flex items-start gap-2 text-gray-600 text-small-desc">
                       <CheckCircle className="text-accent flex-shrink-0 mt-1" size={16} />
                       <span>{topic}</span>
                     </li>
@@ -572,7 +572,7 @@ const DigitalMarketingCourse = () => {
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1 }}
                   >
-                    <p className="text-gray-500 text-sm mb-1">{item.label}</p>
+                    <p className="text-gray-500 text-small-desc mb-1">{item.label}</p>
                     <p className="text-midnight font-heading font-bold">{item.value}</p>
                   </motion.div>
                 ))}
@@ -617,7 +617,7 @@ const DigitalMarketingCourse = () => {
                     <Clock className="text-accent" size={24} />
                     <div>
                       <p className="font-semibold text-midnight">{item.time}</p>
-                      <p className="text-gray-600 text-sm">{item.activity}</p>
+                      <p className="text-gray-600 text-small-desc">{item.activity}</p>
                     </div>
                   </motion.div>
                 ))}
@@ -657,13 +657,13 @@ const DigitalMarketingCourse = () => {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                 >
-                  <h3 className="text-lg font-heading font-bold text-midnight mb-2">{tool.category}</h3>
-                  <p className="text-gray-600 text-sm">{tool.items}</p>
+                  <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{tool.category}</h3>
+                  <p className="text-gray-600 text-small-desc">{tool.items}</p>
                 </motion.div>
               ))}
             </div>
             <motion.p
-              className="text-gray-500 text-sm mt-6 text-center italic"
+              className="text-gray-500 text-small-desc mt-6 text-center italic"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
@@ -802,8 +802,8 @@ const DigitalMarketingCourse = () => {
                   transition={{ delay: index * 0.1 }}
                 >
                   <GraduationCap className="text-accent mb-3" size={32} />
-                  <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                  <p className="text-gray-600 text-sm">{item.desc}</p>
+                  <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
+                  <p className="text-gray-600 text-small-desc">{item.desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -830,7 +830,7 @@ const DigitalMarketingCourse = () => {
             Start Learning Digital Marketing with BM Academy
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-small-desc text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-small-descall-desc text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -839,7 +839,7 @@ const DigitalMarketingCourse = () => {
             Digital marketing brings together creativity, technology, communication and data. Learning these skills can help you explore different career paths, support your own business or prepare to offer marketing services to clients.
           </motion.p>
           <motion.p
-            className="text-lg text-gray-300 mb-8 max-w-3xl mx-auto"
+            className="text-body text-small-descall-desc text-gray-300 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -848,7 +848,7 @@ const DigitalMarketingCourse = () => {
             With 16 learning modules, 100 hours of training, practical projects and exposure to AI-powered tools, BM Academy provides a structured learning path from digital marketing fundamentals to advanced topics.
           </motion.p>
           <motion.p
-            className="text-lg text-accent mb-8 font-semibold"
+            className="text-body text-small-descall-desc text-accent mb-8 font-semibold"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

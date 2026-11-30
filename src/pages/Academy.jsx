@@ -59,12 +59,12 @@ const Academy = () => {
                     >
                       <stat.icon className="text-accent mx-auto mb-2" size={32} />
                       <div className="text-body font-bold text-midnight mb-1">{stat.value}</div>
-                      <div className="text-small-desc text-gray-600">{stat.label}</div>
+                      <div className="text-small-descall-desc text-gray-600">{stat.label}</div>
                     </motion.div>
                   ))}
                 </div>
               </div>
-              <div className="flex flex-wrap justify-center gap-4 text-small-desc text-gray-600 mb-8">
+              <div className="flex flex-wrap justify-center gap-4 text-small-descall-desc text-gray-600 mb-8">
                 <span>✓ Complete AI Digital Marketing curriculum</span>
                 <span>✓ SEO, Google Ads, Meta Ads, Content & AI Tools</span>
                 <span>✓ Live projects & 5 industry certificates</span>
@@ -105,7 +105,7 @@ const Academy = () => {
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -136,7 +136,7 @@ const Academy = () => {
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -168,15 +168,15 @@ const Academy = () => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 to-transparent"></div>
                   <div className="absolute bottom-4 left-4">
-                    <span className="text-white text-sm font-medium bg-accent/90 px-3 py-1 rounded-full">
+                    <span className="text-white text-small-desc font-medium bg-accent/90 px-3 py-1 rounded-full">
                       {course.modules.length} Modules
                     </span>
                   </div>
                 </div>
                 <div className="p-6">
                   <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
-                  <p className="text-accent font-medium text-small-desc mb-3">{course.tagline}</p>
-                  <p className="text-gray-600 text-small-desc leading-relaxed mb-4 line-clamp-2">{course.description}</p>
+                  <p className="text-accent font-medium text-small-descall-desc mb-3">{course.tagline}</p>
+                  <p className="text-gray-600 text-small-descall-desc leading-relaxed mb-4 line-clamp-2">{course.description}</p>
                   <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                     View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
                   </Link>
@@ -204,8 +204,8 @@ const Academy = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <feature.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-lg font-heading font-bold text-midnight mb-2">{feature.title}</h3>
-                <p className="text-gray-600 text-sm">{feature.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
+                <p className="text-gray-600 text-small-desc">{feature.desc}</p>
               </motion.div>
             ))}
           </div>

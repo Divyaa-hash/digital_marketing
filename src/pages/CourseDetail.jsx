@@ -66,7 +66,7 @@ const CourseDetail = () => {
                 />
               </div>
               <h2 className="text-3xl font-heading font-bold text-midnight mb-6">Course Overview</h2>
-              <p className="text-lg text-gray-600 leading-relaxed mb-8">
+              <p className="text-body text-small-descall-desc text-gray-600 leading-relaxed mb-8">
                 {course.description}
               </p>
             </motion.div>
@@ -97,7 +97,7 @@ const CourseDetail = () => {
                   className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
                 >
                   <div className="flex items-center">
-                    <span className="w-8 h-8 rounded-full bg-gradient-to-br from-accent to-secondary text-white flex items-center justify-center text-sm font-bold mr-4">
+                    <span className="w-8 h-8 rounded-full bg-gradient-to-br from-accent to-secondary text-white flex items-center justify-center text-small-desc font-bold mr-4">
                       {index + 1}
                     </span>
                     <span className="font-semibold text-midnight">{module}</span>
@@ -112,7 +112,7 @@ const CourseDetail = () => {
                       exit={{ height: 0, opacity: 0 }}
                       className="px-6 pb-5 pt-0 text-gray-600"
                     >
-                      <p className="text-sm">Detailed coverage of {module} with hands-on exercises and practical examples.</p>
+                      <p className="text-small-desc">Detailed coverage of {module} with hands-on exercises and practical examples.</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
