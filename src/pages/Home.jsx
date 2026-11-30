@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import CinematicHero from '../components/common/CinematicHero';
 import TiltCard from '../components/common/TiltCard';
 import MagneticButton from '../components/common/MagneticButton';
+import MovingBackground from '../components/common/MovingBackground';
 
 const Home = () => {
   return (
@@ -20,7 +21,7 @@ const Home = () => {
         description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through innovative digital marketing, website development, AI and automation solutions. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities."
       />
 
-      <section className="py-20 bg-white">
+      <MovingBackground className="py-20 bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose BalaNex?"
@@ -47,7 +48,7 @@ const Home = () => {
             <p className="text-body text-accent">BM Academy – Learn • Build • Grow</p>
           </div>
         </div>
-      </section>
+      </MovingBackground>
 
       <Footer />
     </div>

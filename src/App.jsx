@@ -26,6 +26,7 @@ import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
 import NotFound from './pages/NotFound';
 import LoadingScreen from './components/common/LoadingScreen';
+import CustomCursor from './components/common/CustomCursor';
 
 const PageWrapper = ({ children }) => {
   const location = useLocation();
@@ -58,6 +59,7 @@ function App() {
   return (
     <HelmetProvider>
       <Router>
+        <CustomCursor />
         <LoadingScreen />
         <Routes>
           <Route path="/" element={<PageWrapper><Home /></PageWrapper>} />
