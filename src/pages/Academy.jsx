@@ -6,6 +6,7 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 import { courses } from '../data/courses';
 
 const Academy = () => {
@@ -95,18 +96,11 @@ const Academy = () => {
               { icon: '🏪', title: 'Business Owners', desc: 'Use digital marketing to generate leads, increase brand visibility, and grow your business online.' },
               { icon: '🏠', title: 'Homemakers', desc: 'Restart your career, explore freelance opportunities, or build a work-from-home income with digital marketing.' }
             ].map((item, index) => (
-              <motion.div
-                key={item.title}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-              >
+              <TiltCard key={item.title} className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -126,18 +120,11 @@ const Academy = () => {
               { icon: '👥', title: 'Batch Learning', desc: 'Get personal attention and doubt clearing.' },
               { icon: '♾️', title: 'Lifetime Access', desc: 'Revisit content anytime, forever.' }
             ].map((item, index) => (
-              <motion.div
-                key={item.title}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-              >
+              <TiltCard key={item.title} className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -151,14 +138,9 @@ const Academy = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {courses.map((course, index) => (
-              <motion.div
+              <TiltCard
                 key={course.id}
                 className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                whileHover={{ y: -8 }}
               >
                 <div className="relative h-48 overflow-hidden">
                   <img
@@ -181,7 +163,7 @@ const Academy = () => {
                     View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
                   </Link>
                 </div>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -195,18 +177,11 @@ const Academy = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((feature, index) => (
-              <motion.div
-                key={feature.title}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-              >
+              <TiltCard key={feature.title} className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300">
                 <feature.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
                 <p className="text-gray-600 text-small-desc">{feature.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>

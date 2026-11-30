@@ -6,6 +6,7 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 
 const About = () => {
   return (
@@ -45,12 +46,7 @@ const About = () => {
             title="One Vision. Two Divisions."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-12">
-            <motion.div
-              className="bg-white rounded-2xl p-8 shadow-lg"
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
+            <TiltCard className="bg-white rounded-2xl p-8 shadow-lg">
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">1. BalaNex Technologies</h3>
               <p className="text-accent font-semibold text-body mb-4">Digital Growth & Technology Solutions</p>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -68,14 +64,8 @@ const About = () => {
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Digital Strategy & Analytics: Marketing strategy, performance tracking and business growth consulting.</li>
                 </ul>
               </div>
-            </motion.div>
-            <motion.div
-              className="bg-white rounded-2xl p-8 shadow-lg"
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
+            </TiltCard>
+            <TiltCard className="bg-white rounded-2xl p-8 shadow-lg">
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">2. BM Academy by BalaNex</h3>
               <p className="text-accent font-semibold text-body mb-4">Practical Learning & Career Development</p>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -95,7 +85,7 @@ const About = () => {
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Career Guidance, Mentorship and Interview Preparation.</li>
                 </ul>
               </div>
-            </motion.div>
+            </TiltCard>
           </div>
         </div>
       </section>
@@ -150,24 +140,14 @@ const About = () => {
             description="Every business has different goals, and every learner has a different starting point. We take the time to understand those needs and focus on steady, meaningful progress."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
-            <motion.div
-              className="bg-white rounded-xl p-6 shadow-lg"
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
+            <TiltCard className="bg-white rounded-xl p-6 shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">For Businesses</h4>
               <p className="text-gray-600 text-body font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
-            </motion.div>
-            <motion.div
-              className="bg-white rounded-xl p-6 shadow-lg"
-              initial={{ opacity: 0, x: 20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
+            </TiltCard>
+            <TiltCard className="bg-white rounded-xl p-6 shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">For Learners</h4>
               <p className="text-gray-600 text-body font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
-            </motion.div>
+            </TiltCard>
           </div>
           <div className="max-w-4xl mx-auto mt-8">
             <p className="text-gray-700 text-center leading-relaxed">
@@ -184,31 +164,20 @@ const About = () => {
             title="Let's Build Something That Moves You Forward!"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
-            <motion.div
-              className="bg-lightBg rounded-xl p-6 shadow-lg"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
+            <TiltCard className="bg-lightBg rounded-xl p-6 shadow-lg">
               <Eye className="text-accent mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Our Vision</h3>
               <p className="text-gray-600 leading-relaxed">
                 To build a trusted brand that brings together digital innovation, business growth and professional education — creating better opportunities for businesses and individuals.
               </p>
-            </motion.div>
-            <motion.div
-              className="bg-lightBg rounded-xl p-6 shadow-lg"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
+            </TiltCard>
+            <TiltCard className="bg-lightBg rounded-xl p-6 shadow-lg">
               <Target className="text-secondary mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Our Mission</h3>
               <p className="text-gray-600 leading-relaxed">
                 To help businesses grow through effective digital and technology solutions, while preparing individuals with practical skills, industry knowledge and the confidence to pursue their career goals.
               </p>
-            </motion.div>
+            </TiltCard>
           </div>
         </div>
       </section>
