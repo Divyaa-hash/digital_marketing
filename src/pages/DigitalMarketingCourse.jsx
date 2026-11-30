@@ -364,7 +364,7 @@ const DigitalMarketingCourse = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.p
-              className="text-lightAccent font-semibold text-sm uppercase tracking-wider mb-4"
+              className="text-lightAccent font-semibold text-small-desc uppercase tracking-wider mb-4"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.2 }}
@@ -372,7 +372,7 @@ const DigitalMarketingCourse = () => {
               BM Academy by BalaNex
             </motion.p>
             <motion.h1
-              className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white mb-6 leading-tight"
+              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6 leading-tight"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
@@ -380,7 +380,7 @@ const DigitalMarketingCourse = () => {
               Digital Marketing Course with AI & Automation
             </motion.h1>
             <motion.p
-              className="text-xl text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
@@ -427,7 +427,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -445,8 +445,8 @@ const DigitalMarketingCourse = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-xl font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm">{item.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -456,7 +456,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -498,7 +498,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -520,7 +520,7 @@ const DigitalMarketingCourse = () => {
                     {module.number}
                   </div>
                   <div>
-                    <h3 className="text-xl font-heading font-bold text-midnight mb-2">{module.title}</h3>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{module.title}</h3>
                   </div>
                 </div>
                 <ul className="space-y-2 ml-16">
@@ -540,7 +540,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -585,7 +585,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -639,7 +639,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -677,7 +677,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -745,7 +745,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -783,7 +783,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -822,7 +822,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-white mb-6"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -830,7 +830,7 @@ const DigitalMarketingCourse = () => {
             Start Learning Digital Marketing with BM Academy
           </motion.h2>
           <motion.p
-            className="text-xl text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-small-desc text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -872,7 +872,7 @@ const DigitalMarketingCourse = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-3xl md:text-4xl font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -154,7 +154,7 @@ const Blog = () => {
                 <span className="inline-block px-3 py-1 bg-accent/10 text-accent text-xs font-medium rounded-full mb-3">
                   {article.category}
                 </span>
-                <h3 className="text-xl font-heading font-bold text-midnight mb-3 group-hover:text-accent transition-colors">
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3 group-hover:text-accent transition-colors">
                   {article.title}
                 </h3>
                 <p className="text-gray-600 text-sm mb-4 line-clamp-3">{article.excerpt}</p>

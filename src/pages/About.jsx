@@ -51,15 +51,15 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-2xl font-heading font-bold text-midnight mb-2">1. BalaNex Technologies</h3>
-              <p className="text-accent font-semibold mb-4">Digital Growth & Technology Solutions</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">1. BalaNex Technologies</h3>
+              <p className="text-accent font-semibold text-body mb-4">Digital Growth & Technology Solutions</p>
               <p className="text-gray-600 leading-relaxed mb-4">
                 We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
                 From marketing and website development to AI solutions and automation, we focus on understanding each business's needs and finding practical ways to help it grow.
               </p>
               <div className="border-t pt-4 mt-4">
                 <h4 className="font-semibold text-midnight mb-3">What we do:</h4>
-                <ul className="space-y-2 text-sm text-gray-600">
+                <ul className="space-y-2 text-small-desc text-gray-600">
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Digital Marketing: SEO, Local SEO, Google Ads, Meta Ads and Social Media Marketing.</li>
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Lead Generation & Performance Marketing: Campaigns designed to attract relevant enquiries and improve results.</li>
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Website Design & Development: Business websites, landing pages and website improvements.</li>
@@ -76,15 +76,15 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
             >
-              <h3 className="text-2xl font-heading font-bold text-midnight mb-2">2. BM Academy by BalaNex</h3>
-              <p className="text-accent font-semibold mb-4">Practical Learning & Career Development</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">2. BM Academy by BalaNex</h3>
+              <p className="text-accent font-semibold text-body mb-4">Practical Learning & Career Development</p>
               <p className="text-gray-600 leading-relaxed mb-4">
                 BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
                 We believe learning becomes more valuable when people get the chance to practise what they learn. That's why our focus goes beyond theory, with an emphasis on practical knowledge, hands-on projects and career guidance.
               </p>
               <div className="border-t pt-4 mt-4">
                 <h4 className="font-semibold text-midnight mb-3">Our learning areas include:</h4>
-                <ul className="space-y-2 text-sm text-gray-600">
+                <ul className="space-y-2 text-small-desc text-gray-600">
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Digital Marketing, SEO and Local SEO.</li>
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Google Ads, Meta Ads and Social Media Marketing.</li>
                   <li className="flex items-start"><CheckCircle className="text-accent mr-2 mt-1 flex-shrink-0" size={16} />Lead Generation, Content Strategy and Marketing Analytics.</li>
@@ -156,8 +156,8 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h4 className="text-xl font-heading font-bold text-midnight mb-4">For Businesses</h4>
-              <p className="text-gray-600 text-lg font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
+              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">For Businesses</h4>
+              <p className="text-gray-600 text-body font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
             </motion.div>
             <motion.div
               className="bg-white rounded-xl p-6 shadow-lg"
@@ -165,8 +165,8 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h4 className="text-xl font-heading font-bold text-midnight mb-4">For Learners</h4>
-              <p className="text-gray-600 text-lg font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
+              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">For Learners</h4>
+              <p className="text-gray-600 text-body font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
             </motion.div>
           </div>
           <div className="max-w-4xl mx-auto mt-8">
@@ -191,7 +191,7 @@ const About = () => {
               viewport={{ once: true }}
             >
               <Eye className="text-accent mb-4" size={40} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-4">Our Vision</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">Our Vision</h3>
               <p className="text-gray-600 leading-relaxed">
                 To build a trusted brand that brings together digital innovation, business growth and professional education — creating better opportunities for businesses and individuals.
               </p>
@@ -204,7 +204,7 @@ const About = () => {
               transition={{ delay: 0.2 }}
             >
               <Target className="text-secondary mb-4" size={40} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-4">Our Mission</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">Our Mission</h3>
               <p className="text-gray-600 leading-relaxed">
                 To help businesses grow through effective digital and technology solutions, while preparing individuals with practical skills, industry knowledge and the confidence to pursue their career goals.
               </p>
@@ -216,7 +216,7 @@ const About = () => {
       <section className="py-20 bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -224,7 +224,7 @@ const About = () => {
             BalaNex
           </motion.h2>
           <motion.p
-            className="text-2xl text-lightAccent mb-4"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-lightAccent mb-4"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -233,7 +233,7 @@ const About = () => {
             Innovate • Guide • Grow • Succeed
           </motion.p>
           <motion.p
-            className="text-xl text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -36,8 +36,8 @@ const Services = () => {
                 <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
                   <ArrowRight className="text-white" size={32} />
                 </div>
-                <h3 className="text-2xl font-heading font-bold mb-4">{service.title}</h3>
-                <p className="text-gray-300 mb-6 leading-relaxed">{service.description}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold mb-4">{service.title}</h3>
+                <p className="text-gray-300 text-body mb-6 leading-relaxed">{service.description}</p>
                 <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                   Learn More <ArrowRight size={16} className="ml-1" />
                 </Link>

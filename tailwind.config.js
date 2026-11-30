@@ -16,8 +16,39 @@ export default {
         midnight: '#1a1a2e',
       },
       fontFamily: {
-        heading: ['Poppins', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
+        sans: ['Inter', 'sans-serif'],
+      },
+      fontSize: {
+        // Custom font sizes for responsive typography
+        'hero-h1': ['60px', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        'hero-h1-tablet': ['46px', { lineHeight: '1.15', letterSpacing: '-0.015em' }],
+        'hero-h1-mobile': ['38px', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
+        
+        'section-h2': ['44px', { lineHeight: '1.2', letterSpacing: '-0.015em' }],
+        'section-h2-tablet': ['36px', { lineHeight: '1.25', letterSpacing: '-0.01em' }],
+        'section-h2-mobile': ['30px', { lineHeight: '1.3', letterSpacing: '-0.005em' }],
+        
+        'sub-h3': ['30px', { lineHeight: '1.3', letterSpacing: '-0.01em' }],
+        'sub-h3-tablet': ['26px', { lineHeight: '1.35', letterSpacing: '-0.005em' }],
+        'sub-h3-mobile': ['24px', { lineHeight: '1.4', letterSpacing: '0em' }],
+        
+        'card-h4': ['22px', { lineHeight: '1.4', letterSpacing: '0em' }],
+        'card-h4-tablet': ['20px', { lineHeight: '1.45', letterSpacing: '0em' }],
+        'card-h4-mobile': ['20px', { lineHeight: '1.45', letterSpacing: '0em' }],
+        
+        'body': ['16px', { lineHeight: '1.6', letterSpacing: '0em' }],
+        'body-mobile': ['15px', { lineHeight: '1.6', letterSpacing: '0em' }],
+        
+        'nav': ['16px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        'nav-mobile': ['14px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        
+        'button': ['16px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        
+        'small-desc': ['14px', { lineHeight: '1.6', letterSpacing: '0em' }],
+        
+        'footer': ['14px', { lineHeight: '1.6', letterSpacing: '0em' }],
+        
+        'label': ['13px', { lineHeight: '1.5', letterSpacing: '0em' }],
       },
     },
   },

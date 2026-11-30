@@ -189,7 +189,7 @@ const WebsiteDevelopment = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <service.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-xl font-heading font-bold text-midnight mb-3">{service.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-sm">{service.description}</p>
               </motion.div>
             ))}
@@ -287,7 +287,7 @@ const WebsiteDevelopment = () => {
               viewport={{ once: true }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Kallakurichi</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Kallakurichi</h3>
               <p className="text-gray-600 text-sm">Businesses in Kallakurichi need a clear online presence. We help with business websites, rice mill and manufacturing websites, educational institution websites, clinic websites, product catalogues and e-commerce platforms.</p>
             </motion.div>
             <motion.div
@@ -298,7 +298,7 @@ const WebsiteDevelopment = () => {
               transition={{ delay: 0.2 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Chennai</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Chennai</h3>
               <p className="text-gray-600 text-sm">Businesses in Chennai across technology, healthcare, education, manufacturing and professional services need websites. We support corporate websites, IT company websites, healthcare and educational websites, e-commerce platforms and landing pages.</p>
             </motion.div>
             <motion.div
@@ -309,7 +309,7 @@ const WebsiteDevelopment = () => {
               transition={{ delay: 0.4 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Coimbatore</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Coimbatore</h3>
               <p className="text-gray-600 text-sm">Coimbatore has businesses across manufacturing, engineering, textiles, education, healthcare and retail. We plan manufacturing websites, textile business websites, product catalogues, educational websites and e-commerce platforms.</p>
             </motion.div>
           </div>
@@ -338,7 +338,7 @@ const WebsiteDevelopment = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-xl font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                     <p className="text-gray-600 text-sm">{item.desc}</p>
                   </div>
                 </div>

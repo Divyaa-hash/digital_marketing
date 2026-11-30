@@ -69,7 +69,7 @@ const Header = () => {
                   <>
                     <button
                       onClick={(e) => handleDropdownToggle(e, item.name)}
-                      className={`flex items-center font-medium transition-colors ${
+                      className={`flex items-center font-medium text-nav transition-colors ${
                         location.pathname.startsWith('/services') ? 'text-accent' : 'text-gray-700 hover:text-accent'
                       }`}
                       aria-expanded={openDropdown === item.name}
@@ -90,7 +90,7 @@ const Header = () => {
                             <Link
                               key={subItem.name}
                               to={subItem.route}
-                              className={`block px-4 py-3 transition-colors ${
+                              className={`block px-4 py-3 text-nav transition-colors ${
                                 location.pathname === subItem.route
                                   ? 'text-accent bg-gray-50'
                                   : 'text-gray-700 hover:bg-gray-50 hover:text-accent'
@@ -106,7 +106,7 @@ const Header = () => {
                 ) : (
                   <Link
                     to={item.route}
-                    className={`font-medium transition-colors ${
+                    className={`font-medium text-nav transition-colors ${
                       location.pathname === item.route
                         ? 'text-accent'
                         : 'text-gray-700 hover:text-accent'
@@ -147,6 +147,7 @@ const Header = () => {
                     <div>
                       <button
                         onClick={(e) => handleDropdownToggle(e, item.name)}
+                        className="w-full text-left font-medium text-nav-mobile py-2"
                         className="flex items-center justify-between w-full text-left text-gray-700 font-medium py-3 hover:text-accent transition-colors"
                       >
                         {item.name}

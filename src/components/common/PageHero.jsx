@@ -55,7 +55,7 @@ const PageHero = ({ title, subtitle, description, className = '', children }) =>
           )}
           {subtitle && (
             <motion.p
-              className="text-lightAccent font-semibold text-sm uppercase tracking-wider mb-4"
+              className="text-lightAccent font-semibold text-label uppercase tracking-wider mb-4"
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.5 }}
@@ -64,7 +64,7 @@ const PageHero = ({ title, subtitle, description, className = '', children }) =>
             </motion.p>
           )}
           <motion.h1
-            className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.6, type: "spring", stiffness: 80 }}
@@ -73,9 +73,9 @@ const PageHero = ({ title, subtitle, description, className = '', children }) =>
           </motion.h1>
           {description && (
             <motion.p
-              className="text-xl text-gray-200 leading-relaxed"
+              className="text-body md:text-body text-small-desc text-gray-200 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
+            animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.6 }}
             >
               {description}

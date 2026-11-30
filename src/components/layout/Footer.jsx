@@ -28,11 +28,11 @@ const Footer = () => {
                   alt="BalaNex Technologies Logo"
                   className="h-20 w-auto object-contain mx-auto mb-4"
                 />
-                <p className="text-center text-accent font-semibold text-sm tracking-widest uppercase mb-3">
+                <p className="text-center text-accent font-semibold text-footer tracking-widest uppercase mb-3">
                   INNOVATE | AUTOMATE | ELEVATE
                 </p>
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-300 text-footer leading-relaxed">
                 Building Next-Gen Solutions for businesses through AI, automation, digital growth, and technology innovation.
               </p>
             </motion.div>
@@ -40,7 +40,7 @@ const Footer = () => {
 
           <div>
             <motion.h4
-              className="font-heading font-semibold text-lg mb-6 relative inline-block"
+              className="font-heading font-semibold text-card-h4 mb-6 relative inline-block"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -60,7 +60,7 @@ const Footer = () => {
                 <li key={item.name}>
                   <Link
                     to={item.route}
-                    className="text-gray-400 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block"
+                    className="text-gray-400 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-footer"
                   >
                     {item.name}
                   </Link>
@@ -71,7 +71,7 @@ const Footer = () => {
 
           <div>
             <motion.h4
-              className="font-heading font-semibold text-lg mb-6 relative inline-block"
+              className="font-heading font-semibold text-card-h4 mb-6 relative inline-block"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -91,7 +91,7 @@ const Footer = () => {
                 <li key={service.id}>
                   <Link
                     to={service.route}
-                    className="text-gray-400 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block"
+                    className="text-gray-400 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-footer"
                   >
                     {service.title}
                   </Link>
@@ -102,7 +102,7 @@ const Footer = () => {
 
           <div>
             <motion.h4
-              className="font-heading font-semibold text-lg mb-6 relative inline-block"
+              className="font-semibold text-card-h4 md:text-card-h4-tablet text-card-h4-mobile mb-6 relative inline-block"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -120,33 +120,33 @@ const Footer = () => {
             >
               <li className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-accent text-sm">✉</span>
+                  <span className="text-accent text-footer">✉</span>
                 </div>
                 <div>
-                  <span className="block text-xs text-gray-500 mb-1">Email</span>
-                  <a href="mailto:balanextechnologies@gmail.com" className="hover:text-accent transition-colors">
+                  <span className="block text-label text-gray-500 mb-1">Email</span>
+                  <a href="mailto:balanextechnologies@gmail.com" className="text-footer hover:text-accent transition-colors block">
                     balanextechnologies@gmail.com
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-accent text-sm">📞</span>
+                  <span className="text-accent text-footer">📞</span>
                 </div>
                 <div>
-                  <span className="block text-xs text-gray-500 mb-1">Phone</span>
-                  <a href="tel:+919876543210" className="hover:text-accent transition-colors">
+                  <span className="block text-label text-gray-500 mb-1">Phone</span>
+                  <a href="tel:+919876543210" className="text-footer hover:text-accent transition-colors">
                     +91 98765 43210
                   </a>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-lg bg-accent/20 flex items-center justify-center flex-shrink-0">
-                  <span className="text-accent text-sm">📍</span>
+                  <span className="text-accent text-footer">📍</span>
                 </div>
                 <div>
-                  <span className="block text-xs text-gray-500 mb-1">Location</span>
-                  <span className="hover:text-accent transition-colors">India</span>
+                  <span className="block text-label text-gray-500 mb-1">Location</span>
+                  <span className="text-footer hover:text-accent transition-colors">India</span>
                 </div>
               </li>
             </motion.ul>
@@ -160,19 +160,19 @@ const Footer = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.7 }}
         >
-          <p className="text-gray-400 text-sm">
+          <p className="text-gray-400 text-footer">
             © {currentYear} BalaNex Technologies. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link
               to="/privacy-policy"
-              className="text-gray-400 hover:text-accent text-sm transition-colors"
+              className="text-gray-400 hover:text-accent text-footer transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
               to="/terms-and-conditions"
-              className="text-gray-400 hover:text-accent text-sm transition-colors"
+              className="text-gray-400 hover:text-accent text-footer transition-colors"
             >
               Terms & Conditions
             </Link>

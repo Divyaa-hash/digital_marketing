@@ -35,11 +35,11 @@ const Academy = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl font-heading font-bold text-midnight mb-6">Academy Offer</h2>
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight mb-6">Academy Offer</h2>
               <div className="flex items-center justify-center gap-3 mb-8">
-                <span className="text-4xl font-bold text-accent">₹30,000</span>
-                <span className="text-2xl text-gray-400 line-through">₹50,000</span>
-                <span className="bg-accent text-white px-4 py-2 rounded-full text-lg font-semibold">40% OFF</span>
+                <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
+                <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
+                <span className="bg-accent text-white px-4 py-2 rounded-full text-body font-semibold">40% OFF</span>
               </div>
               <div className="bg-lightBg rounded-2xl p-8 mb-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -58,13 +58,13 @@ const Academy = () => {
                       transition={{ delay: index * 0.1 }}
                     >
                       <stat.icon className="text-accent mx-auto mb-2" size={32} />
-                      <div className="text-lg font-bold text-midnight mb-1">{stat.value}</div>
-                      <div className="text-sm text-gray-600">{stat.label}</div>
+                      <div className="text-body font-bold text-midnight mb-1">{stat.value}</div>
+                      <div className="text-small-desc text-gray-600">{stat.label}</div>
                     </motion.div>
                   ))}
                 </div>
               </div>
-              <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600 mb-8">
+              <div className="flex flex-wrap justify-center gap-4 text-small-desc text-gray-600 mb-8">
                 <span>✓ Complete AI Digital Marketing curriculum</span>
                 <span>✓ SEO, Google Ads, Meta Ads, Content & AI Tools</span>
                 <span>✓ Live projects & 5 industry certificates</span>
@@ -104,8 +104,8 @@ const Academy = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm">{item.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -135,8 +135,8 @@ const Academy = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-lg font-heading font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm">{item.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -174,9 +174,9 @@ const Academy = () => {
                   </div>
                 </div>
                 <div className="p-6">
-                  <h3 className="text-xl font-heading font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
-                  <p className="text-accent font-medium text-sm mb-3">{course.tagline}</p>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-2">{course.description}</p>
+                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
+                  <p className="text-accent font-medium text-small-desc mb-3">{course.tagline}</p>
+                  <p className="text-gray-600 text-small-desc leading-relaxed mb-4 line-clamp-2">{course.description}</p>
                   <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                     View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
                   </Link>
@@ -215,7 +215,7 @@ const Academy = () => {
       <section className="py-20 bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -223,7 +223,7 @@ const Academy = () => {
             Ready to Start Learning?
           </motion.h2>
           <motion.p
-            className="text-xl text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

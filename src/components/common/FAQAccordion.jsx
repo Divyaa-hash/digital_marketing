@@ -12,7 +12,7 @@ const FAQAccordion = ({ category, questions, faqs }) => {
     <div className="mb-8">
       {category && (
         <motion.h3
-          className="text-2xl font-heading font-bold text-midnight mb-6"
+          className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-6"
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
@@ -38,7 +38,7 @@ const FAQAccordion = ({ category, questions, faqs }) => {
               aria-expanded={openId === (faq.id || index)}
             >
               <motion.span
-                className="font-semibold text-midnight pr-4"
+                className="font-semibold text-card-h4 md:text-card-h4-tablet text-card-h4-mobile text-midnight pr-4"
                 whileHover={{ x: 3 }}
                 transition={{ type: "spring", stiffness: 400, damping: 10 }}
               >

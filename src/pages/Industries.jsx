@@ -34,7 +34,7 @@ const Industries = () => {
                   transition={{ delay: index * 0.1 }}
                 >
                   <Icon className="text-accent mb-4 group-hover:scale-110 transition-transform" size={40} />
-                  <h3 className="text-xl font-heading font-bold text-midnight mb-3">{industry.title}</h3>
+                  <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{industry.title}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{industry.description}</p>
                 </motion.div>
               );
@@ -46,7 +46,7 @@ const Industries = () => {
       <section className="py-20 bg-gradient-to-br from-midnight via-deepPurple to-accent">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-6"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -54,7 +54,7 @@ const Industries = () => {
             Your Industry Not Listed?
           </motion.h2>
           <motion.p
-            className="text-xl text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

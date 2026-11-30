@@ -12,9 +12,9 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
   };
 
   const sizes = {
-    sm: 'px-4 py-2 text-sm',
-    md: 'px-6 py-3 text-base',
-    lg: 'px-8 py-4 text-lg'
+    sm: 'px-4 py-2 text-label',
+    md: 'px-6 py-3 text-button',
+    lg: 'px-8 py-4 text-button'
   };
 
   return (

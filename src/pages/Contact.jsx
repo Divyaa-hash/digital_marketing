@@ -28,7 +28,7 @@ const Contact = () => {
               <div className="space-y-6 mt-8">
                 <div className="bg-lightBg rounded-xl p-6">
                   <h4 className="font-semibold text-midnight mb-4">Program Details</h4>
-                  <ul className="space-y-2 text-sm text-gray-600">
+                  <ul className="space-y-2 text-small-desc text-gray-600">
                     <li>• Next batch: Starting soon</li>
                     <li>• 60-day program duration</li>
                     <li>• 3 days/week, 2 hours class</li>

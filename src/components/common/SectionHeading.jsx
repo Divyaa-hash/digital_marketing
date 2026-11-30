@@ -11,7 +11,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
     >
       {subtitle && (
         <motion.p
-          className="text-accent font-semibold text-sm uppercase tracking-wider mb-2"
+          className="text-accent font-semibold text-label uppercase tracking-wider mb-2"
           initial={{ opacity: 0, y: -10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -21,7 +21,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
         </motion.p>
       )}
       <motion.h2
-        className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-midnight mb-4"
+        className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-4"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -31,7 +31,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       </motion.h2>
       {description && (
         <motion.p
-          className="text-gray-600 text-lg max-w-3xl mx-auto"
+          className="text-body text-small-desc text-gray-600 max-w-3xl mx-auto"
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

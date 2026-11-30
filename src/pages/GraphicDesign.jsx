@@ -170,7 +170,7 @@ const GraphicDesign = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <service.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-xl font-heading font-bold text-midnight mb-3">{service.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-sm">{service.description}</p>
               </motion.div>
             ))}
@@ -242,7 +242,7 @@ const GraphicDesign = () => {
               viewport={{ once: true }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Kallakurichi</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Kallakurichi</h3>
               <p className="text-gray-600 text-sm">Local businesses need designs that represent their products and services clearly. We support retail shops, restaurants, educational institutions, clinics and startups with professional visuals.</p>
             </motion.div>
             <motion.div
@@ -253,7 +253,7 @@ const GraphicDesign = () => {
               transition={{ delay: 0.2 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Chennai</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Chennai</h3>
               <p className="text-gray-600 text-sm">Businesses in Chennai operate across IT, retail, healthcare, education, real estate and manufacturing. We support Chennai businesses with logo design, corporate branding, brochures and social media graphics.</p>
             </motion.div>
             <motion.div
@@ -264,7 +264,7 @@ const GraphicDesign = () => {
               transition={{ delay: 0.4 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-xl font-heading font-bold text-midnight mb-3">Coimbatore</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Coimbatore</h3>
               <p className="text-gray-600 text-sm">Coimbatore has a diverse business environment that includes manufacturing, textiles, education, retail and startups. We provide graphic design solutions for product packaging, catalogues and corporate brochures.</p>
             </motion.div>
           </div>
@@ -293,7 +293,7 @@ const GraphicDesign = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-xl font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                     <p className="text-gray-600 text-sm">{item.desc}</p>
                   </div>
                 </div>

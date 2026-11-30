@@ -132,7 +132,7 @@ const CaseStudies = () => {
       <section className="py-20 bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-white mb-6"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -140,7 +140,7 @@ const CaseStudies = () => {
             Want Results Like These?
           </motion.h2>
           <motion.p
-            className="text-xl text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

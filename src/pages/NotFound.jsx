@@ -17,10 +17,10 @@ const NotFound = () => {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-9xl font-heading font-bold text-gradient mb-4">404</h1>
-            <h2 className="text-3xl md:text-4xl font-heading font-bold text-midnight mb-4">
+            <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight mb-4">
               Page Not Found
             </h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-body md:text-body text-body-mobile text-gray-600 mb-8 max-w-2xl mx-auto">
               The page you're looking for doesn't exist or has been moved. Let's get you back on track.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
