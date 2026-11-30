@@ -200,7 +200,7 @@ const Footer = () => {
             </Link>
           </div>
         </motion.div>
-      </div>
+      </motion.div>
     </footer>
   );
 };
