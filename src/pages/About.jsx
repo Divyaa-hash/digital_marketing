@@ -51,7 +51,7 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">1. BalaNex Technologies</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">1. BalaNex Technologies</h3>
               <p className="text-accent font-semibold text-body mb-4">Digital Growth & Technology Solutions</p>
               <p className="text-gray-600 leading-relaxed mb-4">
                 We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
@@ -76,7 +76,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
             >
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">2. BM Academy by BalaNex</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">2. BM Academy by BalaNex</h3>
               <p className="text-accent font-semibold text-body mb-4">Practical Learning & Career Development</p>
               <p className="text-gray-600 leading-relaxed mb-4">
                 BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
@@ -156,7 +156,7 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">For Businesses</h4>
+              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">For Businesses</h4>
               <p className="text-gray-600 text-body font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
             </motion.div>
             <motion.div
@@ -165,7 +165,7 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">For Learners</h4>
+              <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">For Learners</h4>
               <p className="text-gray-600 text-body font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
             </motion.div>
           </div>
@@ -191,7 +191,7 @@ const About = () => {
               viewport={{ once: true }}
             >
               <Eye className="text-accent mb-4" size={40} />
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">Our Vision</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Our Vision</h3>
               <p className="text-gray-600 leading-relaxed">
                 To build a trusted brand that brings together digital innovation, business growth and professional education — creating better opportunities for businesses and individuals.
               </p>
@@ -204,7 +204,7 @@ const About = () => {
               transition={{ delay: 0.2 }}
             >
               <Target className="text-secondary mb-4" size={40} />
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-4">Our Mission</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Our Mission</h3>
               <p className="text-gray-600 leading-relaxed">
                 To help businesses grow through effective digital and technology solutions, while preparing individuals with practical skills, industry knowledge and the confidence to pursue their career goals.
               </p>
@@ -216,7 +216,7 @@ const About = () => {
       <section className="py-20 bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -171,7 +171,7 @@ const VideoEditing = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <Camera className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-3">{service.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-small-desc">{service.desc}</p>
               </motion.div>
             ))}
@@ -217,7 +217,7 @@ const VideoEditing = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <Video className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-3">{service.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-small-desc">{service.desc}</p>
               </motion.div>
             ))}
@@ -242,7 +242,7 @@ const VideoEditing = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <TrendingUp className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-3">{trend.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{trend.title}</h3>
                 <p className="text-gray-600 text-small-desc">{trend.desc}</p>
               </motion.div>
             ))}
@@ -421,8 +421,8 @@ const VideoEditing = () => {
               <table className="w-full bg-white rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Video Production Service</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Estimated Cost</th>
+                    <th className="px-6 py-4 text-left  font-bold">Video Production Service</th>
+                    <th className="px-6 py-4 text-left  font-bold">Estimated Cost</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -474,8 +474,8 @@ const VideoEditing = () => {
               <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Cost Factor</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">How It Affects the Budget</th>
+                    <th className="px-6 py-4 text-left  font-bold">Cost Factor</th>
+                    <th className="px-6 py-4 text-left  font-bold">How It Affects the Budget</th>
                   </tr>
                 </thead>
                 <tbody>

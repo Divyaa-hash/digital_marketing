@@ -209,7 +209,7 @@ const SAPTraining = () => {
               BM Academy by BalaNex
             </motion.p>
             <motion.h1
-              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6 leading-tight"
+              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6 leading-tight"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
@@ -267,7 +267,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -285,7 +285,7 @@ const SAPTraining = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -296,7 +296,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -314,7 +314,7 @@ const SAPTraining = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <module.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{module.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{module.title}</h3>
                 <p className="text-accent text-small-desc font-semibold mb-3">{module.subtitle}</p>
                 <p className="text-gray-600 text-small-desc mb-4">{module.description}</p>
                 <div className="mb-4">
@@ -342,7 +342,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -360,7 +360,7 @@ const SAPTraining = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <course.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{course.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{course.title}</h3>
                 <p className="text-gray-600 text-small-desc">{course.desc}</p>
               </motion.div>
             ))}
@@ -371,7 +371,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -388,9 +388,9 @@ const SAPTraining = () => {
               <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-heading font-bold">SAP Module</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Main Learning Area</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Suitable Career Interest</th>
+                    <th className="px-6 py-4 text-left  font-bold">SAP Module</th>
+                    <th className="px-6 py-4 text-left  font-bold">Main Learning Area</th>
+                    <th className="px-6 py-4 text-left  font-bold">Suitable Career Interest</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -411,7 +411,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -429,7 +429,7 @@ const SAPTraining = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -440,7 +440,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -458,7 +458,7 @@ const SAPTraining = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <GraduationCap className="text-accent mb-3" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -469,7 +469,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -483,7 +483,7 @@ const SAPTraining = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-4">Online SAP Training</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-4">Online SAP Training</h3>
               <ul className="space-y-3">
                 {[
                   'Instructor-led online sessions',
@@ -506,7 +506,7 @@ const SAPTraining = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-4">Offline SAP Training</h3>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-4">Offline SAP Training</h3>
               <ul className="space-y-3">
                 {[
                   'Classroom-based sessions',
@@ -530,7 +530,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -547,9 +547,9 @@ const SAPTraining = () => {
               <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Area</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">SAP ECC</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">SAP S/4HANA</th>
+                    <th className="px-6 py-4 text-left  font-bold">Area</th>
+                    <th className="px-6 py-4 text-left  font-bold">SAP ECC</th>
+                    <th className="px-6 py-4 text-left  font-bold">SAP S/4HANA</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -570,7 +570,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-white mb-6"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -602,7 +602,7 @@ const SAPTraining = () => {
       <section className="py-20 bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

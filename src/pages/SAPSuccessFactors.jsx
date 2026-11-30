@@ -58,7 +58,7 @@ const SAPSuccessFactors = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl font-heading font-bold text-midnight mb-6">Course Overview</h2>
+              <h2 className="text-3xl  font-bold text-midnight mb-6">Course Overview</h2>
               <p className="text-body text-small-descall-desc text-gray-600 leading-relaxed mb-8">
                 {course.description} This comprehensive program covers SAP SuccessFactors Employee Central with practical implementation skills and integration knowledge.
               </p>

@@ -35,7 +35,7 @@ const Academy = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight mb-6">Academy Offer</h2>
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Academy Offer</h2>
               <div className="flex items-center justify-center gap-3 mb-8">
                 <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
                 <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
@@ -104,7 +104,7 @@ const Academy = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -135,7 +135,7 @@ const Academy = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -174,7 +174,7 @@ const Academy = () => {
                   </div>
                 </div>
                 <div className="p-6">
-                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
+                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
                   <p className="text-accent font-medium text-small-descall-desc mb-3">{course.tagline}</p>
                   <p className="text-gray-600 text-small-descall-desc leading-relaxed mb-4 line-clamp-2">{course.description}</p>
                   <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
@@ -215,7 +215,7 @@ const Academy = () => {
       <section className="py-20 bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-heading font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

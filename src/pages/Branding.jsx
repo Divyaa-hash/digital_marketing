@@ -394,8 +394,8 @@ const Branding = () => {
               <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Branding Service</th>
-                    <th className="px-6 py-4 text-left font-heading font-bold">Estimated Cost</th>
+                    <th className="px-6 py-4 text-left  font-bold">Branding Service</th>
+                    <th className="px-6 py-4 text-left  font-bold">Estimated Cost</th>
                   </tr>
                 </thead>
                 <tbody>

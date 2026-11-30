@@ -40,7 +40,7 @@ const Footer = () => {
 
           <div>
             <motion.h4
-              className="font-heading font-semibold text-card-h4 mb-6 relative inline-block"
+              className=" font-semibold text-card-h4 mb-6 relative inline-block"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -71,7 +71,7 @@ const Footer = () => {
 
           <div>
             <motion.h4
-              className="font-heading font-semibold text-card-h4 mb-6 relative inline-block"
+              className=" font-semibold text-card-h4 mb-6 relative inline-block"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
