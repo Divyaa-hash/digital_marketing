@@ -5,10 +5,11 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
   const containerRef = useRef(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { scrollY } = useScroll();
-  
+
   const y1 = useTransform(scrollY, [0, 500], [0, 50]);
   const y2 = useTransform(scrollY, [0, 500], [0, -50]);
   const rotate = useTransform(scrollY, [0, 500], [0, 360]);
+  const scale = useTransform(scrollY, [0, 500], [1, 0.9]);
 
   const handleMouseMove = (e) => {
     const rect = containerRef.current?.getBoundingClientRect();
@@ -21,6 +22,7 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
   };
 
   const titleWords = title.split(' ');
+  const letters = title.split('');
 
   return (
     <section
@@ -90,15 +92,48 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
 
       {/* Animated Grid Pattern */}
       <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `
-            linear-gradient(rgba(138, 92, 246, 0.1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(138, 92, 246, 0.1) 1px, transparent 1px)
-          `,
-          backgroundSize: '50px 50px',
-          transform: `perspective(1000px) rotateX(${mousePosition.y * 10}deg) rotateY(${mousePosition.x * 10}deg)`
-        }} />
+        <motion.div
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `
+              linear-gradient(rgba(138, 92, 246, 0.1) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(138, 92, 246, 0.1) 1px, transparent 1px)
+            `,
+            backgroundSize: '50px 50px',
+            transform: `perspective(1000px) rotateX(${mousePosition.y * 10}deg) rotateY(${mousePosition.x * 10}deg)`
+          }}
+          animate={{
+            scale: [1, 1.1, 1],
+          }}
+          transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
+        />
       </div>
+
+      {/* Animated Glowing Lines */}
+      <motion.div
+        className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-accent to-transparent"
+        animate={{
+          opacity: [0, 1, 0],
+          y: [0, 100, 200, 300, 400, 500, 600, 700, 800],
+        }}
+        transition={{
+          duration: 8,
+          repeat: Infinity,
+          ease: 'linear',
+        }}
+      />
+      <motion.div
+        className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-lightAccent to-transparent"
+        animate={{
+          opacity: [0, 1, 0],
+          y: [0, -100, -200, -300, -400, -500, -600, -700, -800],
+        }}
+        transition={{
+          duration: 10,
+          repeat: Infinity,
+          ease: 'linear',
+        }}
+      />
 
       <div className="container-custom relative z-10">
         <motion.div
@@ -124,26 +159,29 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.5 }}
+            style={{ scale }}
           >
-            {titleWords.map((word, wordIndex) => (
+            {letters.map((letter, index) => (
               <motion.span
-                key={wordIndex}
-                className="inline-block mr-3"
-                initial={{ opacity: 0, y: 50, rotateX: -90 }}
-                animate={{ opacity: 1, y: 0, rotateX: 0 }}
+                key={index}
+                className="inline-block"
+                initial={{ opacity: 0, y: 80, rotateX: -90, rotateY: 45 }}
+                animate={{ opacity: 1, y: 0, rotateX: 0, rotateY: 0 }}
                 transition={{
-                  delay: 0.5 + wordIndex * 0.1,
-                  duration: 0.8,
+                  delay: 0.5 + index * 0.03,
+                  duration: 0.6,
                   type: "spring",
-                  stiffness: 100
+                  stiffness: 80,
+                  damping: 12
                 }}
                 whileHover={{
-                  scale: 1.1,
+                  scale: 1.2,
                   color: '#8B5CF6',
+                  textShadow: '0 0 20px rgba(139, 92, 246, 0.8)',
                   transition: { duration: 0.2 }
                 }}
               >
-                {word}
+                {letter === ' ' ? '\u00A0' : letter}
               </motion.span>
             ))}
           </motion.h1>
