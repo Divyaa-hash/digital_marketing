@@ -106,13 +106,16 @@ const Header = () => {
                 ) : (
                   <Link
                     to={item.route}
-                    className={`font-medium text-nav transition-colors ${
+                    className={`font-medium text-nav transition-all duration-300 relative group ${
                       location.pathname === item.route
                         ? 'text-accent'
                         : 'text-gray-700 hover:text-accent'
                     }`}
                   >
                     {item.name}
+                    <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full ${
+                      location.pathname === item.route ? 'w-full' : ''
+                    }`} />
                   </Link>
                 )}
               </div>

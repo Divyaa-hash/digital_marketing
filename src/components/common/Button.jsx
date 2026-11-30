@@ -21,15 +21,15 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
     <motion.button
       ref={ref}
       className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`}
-      whileHover={{ scale: 1.05, y: -2 }}
-      whileTap={{ scale: 0.95, y: 0 }}
+      whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px -5px rgba(138, 92, 246, 0.4)" }}
+      whileTap={{ scale: 0.97, y: 0 }}
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ type: "spring", stiffness: 400, damping: 17 }}
       {...props}
     >
       <motion.span
-        className="relative z-10"
+        className="relative z-10 flex items-center gap-2"
         whileHover={{ x: 3 }}
         transition={{ type: "spring", stiffness: 400, damping: 10 }}
       >
@@ -38,7 +38,7 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
       {variant === 'primary' && (
         <motion.div
           className="absolute inset-0 bg-gradient-to-r from-accent to-teal opacity-0"
-          whileHover={{ opacity: 0.3 }}
+          whileHover={{ opacity: 0.4 }}
           transition={{ duration: 0.3 }}
         />
       )}
