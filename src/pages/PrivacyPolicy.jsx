@@ -26,12 +26,12 @@ const PrivacyPolicy = () => {
             >
               <p className="text-sm text-gray-500 mb-8">Last updated: January {currentYear}</p>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">Introduction</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Introduction</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 BalaNex Technologies ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
               </p>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">Information We Collect</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Information We Collect</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 We may collect information about you in various ways, including:
               </p>
@@ -42,7 +42,7 @@ const PrivacyPolicy = () => {
                 <li>Device and browser information</li>
               </ul>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">How We Use Your Information</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">How We Use Your Information</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 We use the information we collect to:
               </p>
@@ -54,12 +54,12 @@ const PrivacyPolicy = () => {
                 <li>Comply with legal obligations</li>
               </ul>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">Data Security</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Data Security</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is completely secure.
               </p>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">Your Rights</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Your Rights</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 You have the right to:
               </p>
@@ -70,7 +70,7 @@ const PrivacyPolicy = () => {
                 <li>Opt-out of marketing communications</li>
               </ul>
 
-              <h2 className="text-2xl font-heading font-bold text-midnight mb-4">Contact Us</h2>
+              <h2 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Contact Us</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 If you have any questions about this Privacy Policy, please contact us at:
               </p>

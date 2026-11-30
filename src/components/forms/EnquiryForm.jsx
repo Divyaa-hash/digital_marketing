@@ -28,7 +28,7 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
     >
-      <h3 className="text-2xl font-heading font-bold text-midnight mb-6">{title}</h3>
+      <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-6">{title}</h3>
 
       {submitStatus === 'success' && (
         <motion.div

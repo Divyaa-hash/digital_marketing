@@ -58,7 +58,7 @@ const SAPABAP = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl  font-bold text-midnight mb-6">Course Overview</h2>
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Course Overview</h2>
               <p className="text-body text-small-descall-desc text-gray-600 leading-relaxed mb-8">
                 {course.description} This comprehensive program covers ABAP programming from fundamentals to advanced topics including CDS views, AMDP, and OData services.
               </p>

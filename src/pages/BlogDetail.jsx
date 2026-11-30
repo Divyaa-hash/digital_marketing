@@ -232,7 +232,7 @@ const BlogDetail = () => {
         <Header />
         <div className="pt-32 pb-20 bg-lightBg">
           <div className="container-custom text-center">
-            <h1 className="text-4xl  font-bold text-midnight mb-4">Blog Post Not Found</h1>
+            <h1 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-midnight mb-4">Blog Post Not Found</h1>
             <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
             <Link to="/resources" className="text-accent font-medium inline-flex items-center">
               <ArrowLeft size={16} className="mr-2" />

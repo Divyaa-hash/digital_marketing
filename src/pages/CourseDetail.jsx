@@ -65,7 +65,7 @@ const CourseDetail = () => {
                   className="w-full h-80 object-cover"
                 />
               </div>
-              <h2 className="text-3xl  font-bold text-midnight mb-6">Course Overview</h2>
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Course Overview</h2>
               <p className="text-body text-small-descall-desc text-gray-600 leading-relaxed mb-8">
                 {course.description}
               </p>

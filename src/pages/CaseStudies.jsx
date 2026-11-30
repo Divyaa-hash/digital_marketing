@@ -81,7 +81,7 @@ const CaseStudies = () => {
                     </span>
                   )}
                 </div>
-                <h3 className="text-2xl  font-bold text-midnight mb-2">{study.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{study.title}</h3>
                 <p className="text-accent font-medium mb-6">{study.industry}</p>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
