@@ -79,7 +79,7 @@ const Home = () => {
             transition={{ delay: 0.7, duration: 0.8 }}
           >
             <div className="text-center mb-12">
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-white mb-4">One Vision. Two Divisions.</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-white mb-4">One Vision. Two Divisions.</h3>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
               <motion.div
@@ -89,7 +89,7 @@ const Home = () => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.8 }}
               >
-                <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-white mb-2">BalaNex Technologies</h4>
+                <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-white mb-2">BalaNex Technologies</h4>
                 <p className="text-gray-300 mb-4 text-body">Digital Marketing | Web Development | AI & Automation | Business Growth</p>
                 <Link to="/services">
                   <Button size="lg" className="w-full">Explore Business Solutions →</Button>
@@ -102,7 +102,7 @@ const Home = () => {
                 viewport={{ once: true }}
                 transition={{ delay: 0.9 }}
               >
-                <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-heading font-bold text-white mb-2">BM Academy by BalaNex</h4>
+                <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-white mb-2">BM Academy by BalaNex</h4>
                 <p className="text-gray-300 mb-4 text-body">Digital Marketing | SAP | AI | Practical Training | Internships</p>
                 <Link to="/academy">
                   <Button variant="outline" size="lg" className="w-full">Explore Academy →</Button>
@@ -136,13 +136,13 @@ const Home = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-heading font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
           <div className="text-center mt-12">
-            <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-heading font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
+            <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
             <p className="text-body text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
             <p className="text-body text-accent">BM Academy – Learn • Build • Grow</p>
           </div>
