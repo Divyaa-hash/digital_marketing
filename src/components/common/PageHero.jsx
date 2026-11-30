@@ -37,6 +37,30 @@ const PageHero = ({ title, subtitle, description, className = '', children }) =>
         />
       </motion.div>
 
+      {/* Floating Particles */}
+      {[...Array(20)].map((_, i) => (
+        <motion.div
+          key={i}
+          className="absolute w-2 h-2 bg-white/20 rounded-full"
+          initial={{
+            x: Math.random() * 100 + '%',
+            y: Math.random() * 100 + '%',
+            scale: Math.random() * 0.5 + 0.5
+          }}
+          animate={{
+            y: [0, -100, 0],
+            opacity: [0.2, 0.8, 0.2],
+            scale: [0.5, 1, 0.5]
+          }}
+          transition={{
+            duration: 3 + Math.random() * 4,
+            repeat: Infinity,
+            delay: Math.random() * 2,
+            ease: 'easeInOut'
+          }}
+        />
+      ))}
+
       <div className="container-custom relative pt-32 pb-24 md:pt-40 md:pb-32">
         <motion.div
           className="text-center max-w-4xl mx-auto"

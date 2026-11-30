@@ -9,13 +9,22 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.6, type: "spring", stiffness: 100 }}
     >
+      {/* Decorative Line */}
+      <motion.div
+        className="w-20 h-1 bg-gradient-to-r from-accent to-secondary mx-auto mb-4"
+        initial={{ width: 0 }}
+        whileInView={{ width: 80 }}
+        viewport={{ once: true }}
+        transition={{ delay: 0.2, duration: 0.6, type: "spring", stiffness: 100 }}
+      />
+
       {subtitle && (
         <motion.p
           className="text-accent font-semibold text-label uppercase tracking-wider mb-2"
           initial={{ opacity: 0, y: -10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.1, duration: 0.4, type: "spring", stiffness: 200 }}
+          transition={{ delay: 0.3, duration: 0.4, type: "spring", stiffness: 200 }}
         >
           {subtitle}
         </motion.p>
@@ -25,7 +34,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        transition={{ delay: 0.2, duration: 0.5, type: "spring", stiffness: 80 }}
+        transition={{ delay: 0.4, duration: 0.5, type: "spring", stiffness: 80 }}
       >
         {title}
       </motion.h2>
@@ -35,7 +44,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.3, duration: 0.5 }}
+          transition={{ delay: 0.5, duration: 0.5 }}
         >
           {description}
         </motion.p>
