@@ -70,7 +70,7 @@ const CreativeAdShoots = () => {
         description="At BalaNex Technologies, we provide creative ad shoot services in Kallakurichi including product photography, brand videos, and commercial content creation."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -90,17 +90,17 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Our Creative Ad Shoot Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -115,13 +115,13 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Benefits"
             title="Benefits of Professional Photography"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-12">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
@@ -139,7 +139,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -149,7 +149,7 @@ const CreativeAdShoots = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -170,7 +170,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -191,7 +191,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -203,7 +203,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

@@ -50,7 +50,7 @@ const SAPSuccessFactors = () => {
         description={course.tagline}
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -67,7 +67,7 @@ const SAPSuccessFactors = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Curriculum"
@@ -113,7 +113,7 @@ const SAPSuccessFactors = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="What You'll Learn"
@@ -137,17 +137,17 @@ const SAPSuccessFactors = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Who Can Join"
             title="Target Audience"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto">
             {whoCanJoin.map((item, index) => (
               <motion.div
                 key={item}
-                className="bg-white rounded-xl p-6 flex items-start"
+                className="bg-white rounded-xl card-padding flex items-start"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -161,7 +161,7 @@ const SAPSuccessFactors = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

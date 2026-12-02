@@ -129,7 +129,7 @@ const GraphicDesign = () => {
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -152,18 +152,18 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Professional Graphic Design Services for Growing Businesses"
             description="Your logo, website, advertisements, social media posts and printed materials all contribute to how customers recognise your brand."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -178,18 +178,18 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="2026 Trends"
             title="Latest Graphic Design Trends in 2026 for Indian Businesses"
             description="Graphic design continues to evolve as customer preferences, digital platforms and creative tools change."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -203,18 +203,18 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
             title="Graphic Design Solutions for Different Industries"
             description="Different industries communicate with customers in different ways."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -228,15 +228,15 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
             title="Graphic Design Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             <motion.div
-              className="bg-lightBg rounded-xl p-6"
+              className="bg-lightBg rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -246,7 +246,7 @@ const GraphicDesign = () => {
               <p className="text-gray-600 text-sm">Local businesses need designs that represent their products and services clearly. We support retail shops, restaurants, educational institutions, clinics and startups with professional visuals.</p>
             </motion.div>
             <motion.div
-              className="bg-lightBg rounded-xl p-6"
+              className="bg-lightBg rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -257,7 +257,7 @@ const GraphicDesign = () => {
               <p className="text-gray-600 text-sm">Businesses in Chennai operate across IT, retail, healthcare, education, real estate and manufacturing. We support Chennai businesses with logo design, corporate branding, brochures and social media graphics.</p>
             </motion.div>
             <motion.div
-              className="bg-lightBg rounded-xl p-6"
+              className="bg-lightBg rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -271,7 +271,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -282,7 +282,7 @@ const GraphicDesign = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -303,14 +303,14 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
             title="Why Choose Balanex Technologies for Graphic Design Services?"
             description="Choosing a graphic design partner is about finding a team that understands your business."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {[
               'Custom design solutions',
               'Consistent brand identity',
@@ -321,7 +321,7 @@ const GraphicDesign = () => {
             ].map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -335,7 +335,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -368,7 +368,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -389,7 +389,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -401,7 +401,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

@@ -106,7 +106,7 @@ const Branding = () => {
         description="Looking for professional Branding Services in Kallakurichi to create a memorable identity for your business? BalaNex Technologies helps businesses build strong brands through logo design, brand strategy, visual identity, packaging design and creative solutions."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -129,7 +129,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Build Strong Brand"
@@ -148,17 +148,17 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Our Branding Services for Businesses"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
-                className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -173,7 +173,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Complete Brand Identity"
@@ -189,7 +189,7 @@ const Branding = () => {
               A complete brand identity combines different visual and communication elements to create a recognisable business image. The deliverables depend on your requirements and selected branding scope.
             </motion.p>
             <motion.div
-              className="bg-white rounded-xl p-6 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -207,17 +207,17 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Branding Trends"
             title="Branding Trends Shaping Indian Businesses in 2026"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend.title}
-                className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -232,17 +232,17 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
             title="Branding Solutions for Different Industries"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -256,17 +256,17 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
             title="Branding Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
-                className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -281,7 +281,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -291,7 +291,7 @@ const Branding = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -312,13 +312,13 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Consistent Branding"
             title="Why Is Consistent Branding Important for Business Growth?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-12">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
@@ -336,7 +336,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -352,7 +352,7 @@ const Branding = () => {
               Choosing a branding partner means finding a team that understands your business and can turn your ideas into useful creative designs. At BalaNex Technologies, we focus on:
             </motion.p>
             <motion.div
-              className="bg-white rounded-xl p-6 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -370,7 +370,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -431,7 +431,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Cost Factors"
@@ -439,7 +439,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-white rounded-xl p-6 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -457,7 +457,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -478,7 +478,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -490,7 +490,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

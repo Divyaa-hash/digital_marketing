@@ -58,7 +58,7 @@ const CaseStudies = () => {
         description="See how we've helped businesses achieve their digital marketing and growth objectives."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Work"
@@ -84,7 +84,7 @@ const CaseStudies = () => {
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{study.title}</h3>
                 <p className="text-accent font-medium mb-6">{study.industry}</p>
 
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
                   <div className="space-y-6">
                     <div>
                       <h4 className="font-semibold text-midnight mb-2 flex items-center">
@@ -129,7 +129,7 @@ const CaseStudies = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"

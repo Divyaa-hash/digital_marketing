@@ -148,7 +148,7 @@ const WebsiteDevelopment = () => {
         description="Looking for web design and development services in Kallakurichi? Balanex builds responsive, SEO-friendly business websites, e-commerce stores and custom websites."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -171,18 +171,18 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Build a Professional Website That Helps Your Business Grow"
             description="Customers often search online before choosing a product or service. A professional website helps them understand your business, explore your offerings and find the information they need."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -197,18 +197,18 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="What's Included"
             title="What Is Included in Our Website Design and Development Services?"
             description="A useful website needs design, functionality and technical elements working together."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             {features.map((feature, index) => (
               <motion.div
                 key={feature.title}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -223,18 +223,18 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="2026 Trends"
             title="Modern Website Design and Development Trends in 2026"
             description="Website technology continues to evolve as customer expectations change."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -248,18 +248,18 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
             title="Website Solutions for Different Industries"
             description="A manufacturing website has different requirements from a school or retail website."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -273,15 +273,15 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
             title="Website Design and Development Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             <motion.div
-              className="bg-white rounded-xl p-6"
+              className="bg-white rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -291,7 +291,7 @@ const WebsiteDevelopment = () => {
               <p className="text-gray-600 text-sm">Businesses in Kallakurichi need a clear online presence. We help with business websites, rice mill and manufacturing websites, educational institution websites, clinic websites, product catalogues and e-commerce platforms.</p>
             </motion.div>
             <motion.div
-              className="bg-white rounded-xl p-6"
+              className="bg-white rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -302,7 +302,7 @@ const WebsiteDevelopment = () => {
               <p className="text-gray-600 text-sm">Businesses in Chennai across technology, healthcare, education, manufacturing and professional services need websites. We support corporate websites, IT company websites, healthcare and educational websites, e-commerce platforms and landing pages.</p>
             </motion.div>
             <motion.div
-              className="bg-white rounded-xl p-6"
+              className="bg-white rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -316,7 +316,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -327,7 +327,7 @@ const WebsiteDevelopment = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -348,14 +348,14 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
             title="Why Choose Balanex Technologies for Web Design and Development?"
             description="Choosing a website development partner means finding a team that understands your business requirements."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
             {[
               'Business-focused planning',
               'Design and development together',
@@ -366,7 +366,7 @@ const WebsiteDevelopment = () => {
             ].map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -380,7 +380,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -413,7 +413,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -434,7 +434,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -446,7 +446,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

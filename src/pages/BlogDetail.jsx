@@ -254,7 +254,7 @@ const BlogDetail = () => {
         description=""
       />
 
-      <article className="py-20 bg-white">
+      <article className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center gap-4 text-sm text-gray-500 mb-8">

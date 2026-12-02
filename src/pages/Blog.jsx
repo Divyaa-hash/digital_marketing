@@ -104,7 +104,7 @@ const Blog = () => {
         description="Stay updated with the latest trends, tips, and insights in digital marketing, technology, and business growth."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto mb-12">
             <div className="relative">
@@ -135,11 +135,11 @@ const Blog = () => {
             ))}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {filteredArticles.map((article, index) => (
               <motion.div
                 key={article.id}
-                className="bg-lightBg rounded-2xl p-6 hover:shadow-xl transition-all duration-300 group"
+                className="bg-lightBg rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

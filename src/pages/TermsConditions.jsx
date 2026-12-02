@@ -15,7 +15,7 @@ const TermsConditions = () => {
         description="Please read these terms and conditions carefully before using our website and services."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div

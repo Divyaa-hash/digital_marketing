@@ -404,7 +404,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -424,7 +424,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -434,11 +434,11 @@ const DigitalMarketingCourse = () => {
           >
             Digital Marketing Course Highlights
           </motion.h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {highlights.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -453,7 +453,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -480,7 +480,7 @@ const DigitalMarketingCourse = () => {
               ].map((item, index) => (
                 <motion.div
                   key={index}
-                  className="flex items-start gap-4 bg-lightBg rounded-xl p-6"
+                  className="flex items-start gap-4 bg-lightBg rounded-xl card-padding"
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
@@ -495,7 +495,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -509,7 +509,7 @@ const DigitalMarketingCourse = () => {
             {modules.map((module, index) => (
               <motion.div
                 key={module.number}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -537,7 +537,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -554,7 +554,7 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
                 {[
                   { label: 'Course duration', value: '10 weeks' },
                   { label: 'Total training hours', value: '100 hours' },
@@ -582,7 +582,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -636,7 +636,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -647,11 +647,11 @@ const DigitalMarketingCourse = () => {
             Learn with Industry-Relevant Digital Marketing and AI Tools
           </motion.h2>
           <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
               {tools.map((tool, index) => (
                 <motion.div
                   key={tool.category}
-                  className="bg-lightBg rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                  className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -674,7 +674,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -684,7 +684,7 @@ const DigitalMarketingCourse = () => {
           >
             Online and Offline Digital Marketing Classes
           </motion.h2>
-          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             <motion.div
               className="bg-white rounded-xl p-8 shadow-lg"
               initial={{ opacity: 0, x: -30 }}
@@ -742,7 +742,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -780,7 +780,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
@@ -791,11 +791,11 @@ const DigitalMarketingCourse = () => {
             Who Can Join This Digital Marketing Course?
           </motion.h2>
           <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
               {whoCanJoin.map((item, index) => (
                 <motion.div
                   key={item.title}
-                  className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                  className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -819,7 +819,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-midnight">
+      <section className="section-padding bg-midnight">
         <div className="container-custom text-center">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
@@ -869,7 +869,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"

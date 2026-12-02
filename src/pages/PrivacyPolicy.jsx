@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
         description="Your privacy is important to us. This policy explains how we collect, use, and protect your information."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div

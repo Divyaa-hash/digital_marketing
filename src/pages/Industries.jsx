@@ -15,13 +15,13 @@ const Industries = () => {
         description="We work with diverse industries, understanding their unique challenges and delivering tailored digital solutions."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Expertise"
             title="Industries We Work With"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {industries.map((industry, index) => {
               const Icon = industry.icon;
               return (
@@ -43,7 +43,7 @@ const Industries = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-gradient-to-br from-midnight via-deepPurple to-accent">
+      <section className="section-padding bg-gradient-to-br from-midnight via-deepPurple to-accent">
         <div className="container-custom text-center">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
