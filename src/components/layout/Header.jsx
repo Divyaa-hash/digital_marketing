@@ -48,7 +48,7 @@ const Header = () => {
       transition={{ duration: 0.5 }}
     >
       <div className="container-custom">
-        <nav className="flex items-center justify-between h-20">
+        <nav className="flex items-center justify-between h-16 md:h-20">
           <Link to="/" className="flex items-center group flex-shrink-0">
             <motion.div
               whileHover={{ scale: 1.02 }}

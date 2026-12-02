@@ -28,7 +28,7 @@ const Academy = () => {
         description="Learn Digital Marketing that opens doors to jobs, freelancing & business growth. Master SEO, Google Ads, Meta Ads, Content Marketing, and AI Tools through live projects. Job-ready in just 60 days."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto text-center">
             <motion.div
@@ -36,13 +36,13 @@ const Academy = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Academy Offer</h2>
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-6">Academy Offer</h2>
               <div className="flex items-center justify-center gap-3 mb-8">
                 <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
                 <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
-                <span className="bg-accent text-white px-4 py-2 rounded-full text-body font-semibold">40% OFF</span>
+                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile font-semibold">40% OFF</span>
               </div>
-              <div className="bg-lightBg rounded-2xl p-8 mb-8">
+              <div className="bg-lightBg rounded-2xl card-padding mb-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                   {[
                     { icon: BookOpen, label: 'Live Online', value: 'Real Projects' },
@@ -59,13 +59,13 @@ const Academy = () => {
                       transition={{ delay: index * 0.1 }}
                     >
                       <stat.icon className="text-accent mx-auto mb-2" size={32} />
-                      <div className="text-body font-bold text-midnight mb-1">{stat.value}</div>
-                      <div className="text-small-descall-desc text-gray-600">{stat.label}</div>
+                      <div className="text-body md:text-body text-body-mobile font-bold text-midnight mb-1">{stat.value}</div>
+                      <div className="text-small-desc text-gray-600">{stat.label}</div>
                     </motion.div>
                   ))}
                 </div>
               </div>
-              <div className="flex flex-wrap justify-center gap-4 text-small-descall-desc text-gray-600 mb-8">
+              <div className="flex flex-wrap justify-center gap-4 text-small-desc text-gray-600 mb-8">
                 <span>✓ Complete AI Digital Marketing curriculum</span>
                 <span>✓ SEO, Google Ads, Meta Ads, Content & AI Tools</span>
                 <span>✓ Live projects & 5 industry certificates</span>
@@ -80,14 +80,14 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Who It's For"
             title="Digital Marketing Training That Fits Your Goals"
             description="Whether you're a student, fresher, working professional, homemaker, business owner, or someone looking for a career change — this course helps you learn practical digital marketing skills and grow with confidence."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
             {[
               { icon: '💼', title: 'Career Switchers', desc: 'Perfect for professionals looking to move into digital marketing and build a rewarding career with in-demand skills.' },
               { icon: '🎓', title: 'Freshers', desc: 'Learn digital marketing from the ground up with hands-on projects, practical assignments, and industry-ready training.' },
@@ -96,47 +96,47 @@ const Academy = () => {
               { icon: '🏪', title: 'Business Owners', desc: 'Use digital marketing to generate leads, increase brand visibility, and grow your business online.' },
               { icon: '🏠', title: 'Homemakers', desc: 'Restart your career, explore freelance opportunities, or build a work-from-home income with digital marketing.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Our Course Stands Out"
             title="Turn What You Learn into Work-Ready Skills"
             description="We don't just teach and stop. You'll work on practical assignments, live projects, and real-world marketing activities."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
             {[
               { icon: '🔧', title: 'Learn by Doing', desc: 'Work on real campaigns instead of just theory.' },
               { icon: '🎯', title: 'Expert Mentorship', desc: 'Learn directly from industry professionals.' },
               { icon: '👥', title: 'Batch Learning', desc: 'Get personal attention and doubt clearing.' },
               { icon: '♾️', title: 'Lifetime Access', desc: 'Revisit content anytime, forever.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} className="bg-lightBg rounded-xl p-6 hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-descall-desc">{item.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Courses"
             title="Available Training Programs"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {courses.map((course, index) => (
               <TiltCard
                 key={course.id}
@@ -155,10 +155,10 @@ const Academy = () => {
                     </span>
                   </div>
                 </div>
-                <div className="p-6">
-                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
-                  <p className="text-accent font-medium text-small-descall-desc mb-3">{course.tagline}</p>
-                  <p className="text-gray-600 text-small-descall-desc leading-relaxed mb-4 line-clamp-2">{course.description}</p>
+                <div className="card-padding">
+                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
+                  <p className="text-accent font-medium text-small-desc mb-3">{course.tagline}</p>
+                  <p className="text-gray-600 text-small-desc mb-4 line-clamp-2">{course.description}</p>
                   <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                     View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
                   </Link>
@@ -169,15 +169,15 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
             title="Academy Features"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {features.map((feature, index) => (
-              <TiltCard key={feature.title} className="bg-white rounded-xl p-6 hover:shadow-lg transition-all duration-300">
+              <TiltCard key={feature.title} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <feature.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
                 <p className="text-gray-600 text-small-desc">{feature.desc}</p>
@@ -187,10 +187,10 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-gradient-to-br from-midnight via-secondary to-accent">
+      <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

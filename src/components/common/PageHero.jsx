@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 const PageHero = ({ title, subtitle, description, className = '', children }) => {
   return (
-    <section className={`relative overflow-hidden bg-gradient-to-br from-primary via-secondary to-accent ${className}`}>
+    <section className={`relative overflow-hidden bg-gradient-to-br from-primary via-secondary to-accent pt-20 pb-16 md:pt-32 md:pb-24 ${className}`}>
       <motion.div
         className="absolute inset-0 opacity-10"
         initial={{ opacity: 0 }}
@@ -61,7 +61,7 @@ const PageHero = ({ title, subtitle, description, className = '', children }) =>
         />
       ))}
 
-      <div className="container-custom relative pt-32 pb-24 md:pt-40 md:pb-32">
+      <div className="container-custom relative">
         <motion.div
           className="text-center max-w-4xl mx-auto"
           initial={{ opacity: 0, y: 50, scale: 0.95 }}

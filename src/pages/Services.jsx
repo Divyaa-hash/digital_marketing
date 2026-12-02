@@ -18,23 +18,23 @@ const Services = () => {
         description="Comprehensive digital solutions designed to help your business thrive in the modern digital landscape."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Solutions"
             title="Everything You Need to Grow"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto">
             {services.map((service, index) => (
               <TiltCard
                 key={service.id}
-                className="bg-gradient-to-br from-midnight to-secondary rounded-2xl p-8 text-white hover:shadow-xl transition-all duration-300 group"
+                className="bg-gradient-to-br from-midnight to-secondary rounded-2xl card-padding text-white hover:shadow-xl transition-all duration-300 group"
               >
                 <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
                   <ArrowRight className="text-white" size={32} />
                 </div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile  font-bold mb-4">{service.title}</h3>
-                <p className="text-gray-300 text-body mb-6 leading-relaxed">{service.description}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold mb-4">{service.title}</h3>
+                <p className="text-gray-300 text-body md:text-body text-body-mobile mb-6">{service.description}</p>
                 <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                   Learn More <ArrowRight size={16} className="ml-1" />
                 </Link>
@@ -44,13 +44,13 @@ const Services = () => {
         </div>
       </section>
 
-      <section className="py-20 bg-lightBg">
+      <section className="section-padding bg-lightBg">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Ready to Transform Your Business?"
           />
-          <p className="text-gray-600 max-w-2xl mx-auto mb-10">
+          <p className="text-gray-600 text-body md:text-body text-body-mobile max-w-2xl mx-auto mb-10">
             Let's discuss how our services can help you achieve your business goals. Contact us for a free consultation.
           </p>
           <Link to="/contact">

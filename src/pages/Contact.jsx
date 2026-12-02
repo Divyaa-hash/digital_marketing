@@ -16,7 +16,7 @@ const Contact = () => {
         description="Ready to start your digital marketing career? Talk to us on WhatsApp to confirm your seat, ask questions, and complete enrollment for the next batch."
       />
 
-      <section className="py-20 bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
@@ -26,9 +26,9 @@ const Contact = () => {
                 description="Seats are limited. Enroll today and start mastering AI-powered digital marketing with real projects, expert mentorship, and job-focused training."
               />
               <div className="space-y-6 mt-8">
-                <div className="bg-lightBg rounded-xl p-6">
-                  <h4 className="font-semibold text-midnight mb-4">Program Details</h4>
-                  <ul className="space-y-2 text-small-desc text-gray-600">
+                <div className="bg-lightBg rounded-xl card-padding">
+                  <h4 className="font-semibold text-midnight mb-4 text-body">Program Details</h4>
+                  <ul className="space-y-3 text-small-desc text-gray-600">
                     <li>• Next batch: Starting soon</li>
                     <li>• 60-day program duration</li>
                     <li>• 3 days/week, 2 hours class</li>
