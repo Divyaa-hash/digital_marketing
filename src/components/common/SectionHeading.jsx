@@ -40,7 +40,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       </motion.h2>
       {description && (
         <motion.p
-          className="text-body text-small-desc text-gray-600 max-w-3xl mx-auto"
+          className="text-body md:text-body text-body-mobile text-small-desc text-gray-600 max-w-3xl mx-auto"
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
