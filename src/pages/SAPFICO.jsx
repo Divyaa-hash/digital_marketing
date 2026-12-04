@@ -57,7 +57,7 @@ const SAPFICO = () => {
               viewport={{ once: true }}
             >
               <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Course Overview</h2>
-              <p className="text-body text-small-descall-desc text-gray-600 leading-relaxed mb-8">
+              <p className="text-body md:text-body text-body-mobile text-small-descall-desc text-gray-600 leading-relaxed mb-8">
                 {course.description} This comprehensive program covers all aspects of SAP S/4HANA Finance and Controlling, from basic concepts to advanced configuration and reporting.
               </p>
             </motion.div>

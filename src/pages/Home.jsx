@@ -44,8 +44,8 @@ const Home = () => {
           </div>
           <div className="text-center mt-12">
             <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
-            <p className="text-body md:text-body text-body-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
-            <p className="text-body md:text-body text-body-mobile text-accent">BM Academy – Learn • Build • Grow</p>
+            <p className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
+            <p className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-accent">BM Academy – Learn • Build • Grow</p>
           </div>
         </div>
       </MovingBackground>

@@ -267,7 +267,7 @@ const VideoEditing = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight text-body">{industry}</h3>
+                <h3 className="font-semibold text-midnight text-body md:text-body text-body-mobile">{industry}</h3>
               </motion.div>
             ))}
           </div>

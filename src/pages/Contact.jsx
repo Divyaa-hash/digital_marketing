@@ -27,7 +27,7 @@ const Contact = () => {
               />
               <div className="space-y-6 mt-8">
                 <div className="bg-lightBg rounded-xl card-padding">
-                  <h4 className="font-semibold text-midnight mb-4 text-body">Program Details</h4>
+                  <h4 className="font-semibold text-midnight mb-4 text-body md:text-body text-body-mobile">Program Details</h4>
                   <ul className="space-y-3 text-small-desc text-gray-600">
                     <li>• Next batch: Starting soon</li>
                     <li>• 60-day program duration</li>

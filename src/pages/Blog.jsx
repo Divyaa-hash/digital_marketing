@@ -170,7 +170,7 @@ const Blog = () => {
 
           {filteredArticles.length === 0 && (
             <div className="text-center py-12">
-              <p className="text-gray-500 text-body">No articles found matching your search.</p>
+              <p className="text-gray-500 text-body md:text-body text-body-mobile">No articles found matching your search.</p>
             </div>
           )}
         </div>

@@ -380,7 +380,7 @@ const DigitalMarketingCourse = () => {
               Digital Marketing Course with AI & Automation
             </motion.h1>
             <motion.p
-              className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
@@ -830,7 +830,7 @@ const DigitalMarketingCourse = () => {
             Start Learning Digital Marketing with BM Academy
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-small-descall-desc text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-small-descall-desc text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -839,7 +839,7 @@ const DigitalMarketingCourse = () => {
             Digital marketing brings together creativity, technology, communication and data. Learning these skills can help you explore different career paths, support your own business or prepare to offer marketing services to clients.
           </motion.p>
           <motion.p
-            className="text-body text-small-descall-desc text-gray-300 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-small-descall-desc text-gray-300 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -848,7 +848,7 @@ const DigitalMarketingCourse = () => {
             With 16 learning modules, 100 hours of training, practical projects and exposure to AI-powered tools, BM Academy provides a structured learning path from digital marketing fundamentals to advanced topics.
           </motion.p>
           <motion.p
-            className="text-body text-small-descall-desc text-accent mb-8 font-semibold"
+            className="text-body md:text-body text-body-mobile text-small-descall-desc text-accent mb-8 font-semibold"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
