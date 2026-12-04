@@ -478,7 +478,7 @@ const SAPTraining = () => {
           </motion.h2>
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
             <motion.div
-              className="bg-white rounded-xl p-8 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -501,7 +501,7 @@ const SAPTraining = () => {
               </ul>
             </motion.div>
             <motion.div
-              className="bg-white rounded-xl p-8 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}

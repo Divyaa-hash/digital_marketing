@@ -549,7 +549,7 @@ const DigitalMarketingCourse = () => {
           </motion.h2>
           <div className="max-w-4xl mx-auto">
             <motion.div
-              className="bg-lightBg rounded-xl p-8 shadow-lg"
+              className="bg-lightBg rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -594,7 +594,7 @@ const DigitalMarketingCourse = () => {
           </motion.h2>
           <div className="max-w-4xl mx-auto">
             <motion.div
-              className="bg-white rounded-xl p-8 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -686,7 +686,7 @@ const DigitalMarketingCourse = () => {
           </motion.h2>
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             <motion.div
-              className="bg-white rounded-xl p-8 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -708,7 +708,7 @@ const DigitalMarketingCourse = () => {
               </ul>
             </motion.div>
             <motion.div
-              className="bg-white rounded-xl p-8 shadow-lg"
+              className="bg-white rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}

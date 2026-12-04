@@ -103,7 +103,7 @@ const About = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <div className="flex flex-col md:flex-row gap-8 items-start md:items-center">
+              <div className="flex flex-col md:flex-row gacard-padding items-start md:items-center">
                 <div className="w-full md:w-1/3 flex justify-center md:justify-start">
                   <div className="w-40 h-40 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center">
                     <Users className="text-white" size={72} />

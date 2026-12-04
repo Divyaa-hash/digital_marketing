@@ -68,7 +68,7 @@ const CaseStudies = () => {
             {caseStudies.map((study, index) => (
               <motion.div
                 key={study.id}
-                className="bg-lightBg rounded-2xl p-8 lg:p-12"
+                className="bg-lightBg rounded-2xl card-padding lg:p-12"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

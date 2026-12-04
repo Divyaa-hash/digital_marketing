@@ -27,7 +27,7 @@ const Industries = () => {
               return (
                 <motion.div
                   key={industry.id}
-                  className="bg-lightBg rounded-2xl p-8 hover:shadow-xl transition-all duration-300 group"
+                  className="bg-lightBg rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
