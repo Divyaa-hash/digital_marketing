@@ -35,7 +35,7 @@ const Footer = () => {
       </div>
 
       <motion.div
-        className="container-custom py-20 relative"
+        className="container-custom section-padding relative"
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
@@ -60,7 +60,7 @@ const Footer = () => {
                   INNOVATE • AUTOMATE • ELEVATE
                 </p>
               </div>
-              <p className="text-gray-300 text-body leading-relaxed mb-6">
+              <p className="text-gray-300 text-body md:text-body text-body-mobile leading-relaxed mb-6">
                 Building Next-Gen Solutions for businesses through AI, automation, digital growth, and technology innovation.
               </p>
               <div className="flex items-center gap-2 text-accent">
@@ -73,7 +73,7 @@ const Footer = () => {
           {/* Quick Links */}
           <div>
             <motion.h4
-              className="font-bold text-2xl mb-6 text-white"
+              className="font-bold text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile mb-6 text-white"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -92,7 +92,7 @@ const Footer = () => {
                 <li key={item.name}>
                   <Link
                     to={item.route}
-                    className="text-gray-300 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-body flex items-center gap-2"
+                    className="text-gray-300 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-body md:text-body text-body-mobile flex items-center gap-2"
                   >
                     <ArrowRight size={16} className="opacity-0 group-hover:opacity-100" />
                     {item.name}
@@ -124,7 +124,7 @@ const Footer = () => {
                 <li key={service.id}>
                   <Link
                     to={service.route}
-                    className="text-gray-300 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-body flex items-center gap-2"
+                    className="text-gray-300 hover:text-accent hover:translate-x-2 transition-all duration-300 inline-block text-body md:text-body text-body-mobile flex items-center gap-2"
                   >
                     <ArrowRight size={16} className="opacity-0 group-hover:opacity-100" />
                     {service.title}
@@ -158,7 +158,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <span className="block text-small-desc text-gray-400 mb-1">Email</span>
-                  <a href="mailto:balanextechnologies@gmail.com" className="text-body text-white hover:text-accent transition-colors block">
+                  <a href="mailto:balanextechnologies@gmail.com" className="text-body md:text-body text-body-mobile text-white hover:text-accent transition-colors block">
                     balanextechnologies@gmail.com
                   </a>
                 </div>
@@ -169,7 +169,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <span className="block text-small-desc text-gray-400 mb-1">Phone</span>
-                  <a href="tel:+919876543210" className="text-body text-white hover:text-accent transition-colors">
+                  <a href="tel:+919876543210" className="text-body md:text-body text-body-mobile text-white hover:text-accent transition-colors">
                     +91 98765 43210
                   </a>
                 </div>
@@ -180,7 +180,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <span className="block text-small-desc text-gray-400 mb-1">Location</span>
-                  <span className="text-body text-white">India</span>
+                  <span className="text-body md:text-body text-body-mobile text-white">India</span>
                 </div>
               </li>
             </motion.ul>
@@ -196,19 +196,19 @@ const Footer = () => {
           transition={{ delay: 0.7 }}
         >
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-            <p className="text-gray-400 text-body">
+            <p className="text-gray-400 text-body md:text-body text-body-mobile">
               © {currentYear} BalaNex Technologies. All rights reserved.
             </p>
             <div className="flex gap-8">
               <Link
                 to="/privacy-policy"
-                className="text-gray-400 hover:text-accent text-body transition-colors font-medium"
+                className="text-gray-400 hover:text-accent text-body md:text-body text-body-mobile transition-colors font-medium"
               >
                 Privacy Policy
               </Link>
               <Link
                 to="/terms-and-conditions"
-                className="text-gray-400 hover:text-accent text-body transition-colors font-medium"
+                className="text-gray-400 hover:text-accent text-body md:text-body text-body-mobile transition-colors font-medium"
               >
                 Terms & Conditions
               </Link>
