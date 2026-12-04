@@ -188,7 +188,7 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
 
           {description && (
             <motion.p
-              className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-small-desc text-gray-200 leading-relaxed mb-12 max-w-3xl mx-auto"
+              className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-small-desc text-gray-200 leading-relaxed mb-6 max-w-3xl mx-auto"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.2, duration: 0.8 }}
