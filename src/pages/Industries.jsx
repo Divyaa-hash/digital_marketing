@@ -4,6 +4,8 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
+import TiltCard from '../components/common/TiltCard';
+import { AnimatedSection } from '../components/common/AnimatedSection';
 import { industries } from '../data/industries';
 
 const Industries = () => {
@@ -47,30 +49,27 @@ const Industries = () => {
             {industries.map((industry, index) => {
               const Icon = industry.icon;
               return (
-                <motion.div
+                <TiltCard
                   key={industry.id}
+                  delay={index * 0.1}
                   className="bg-lightBg rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
                 >
                   <Icon className="text-accent mb-4 group-hover:scale-110 transition-transform" size={40} />
                   <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{industry.title}</h3>
                   <p className="text-gray-600 text-small-desc leading-relaxed">{industry.description}</p>
-                </motion.div>
+                </TiltCard>
               );
             })}
           </div>
 
-          <div className="prose prose-lg max-w-none mb-12">
+          <AnimatedSection variant="fadeUp" delay={0.3} className="prose prose-lg max-w-none mb-12">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Effective digital marketing begins with understanding your business, audience, goals, and competitive environment. The right combination of SEO, content, social media, and website optimization can create a stronger foundation for long-term digital growth.
             </p>
             <p className="text-gray-700 text-body md:text-body text-body-mobile">
               Whether you are launching a startup, improving an existing website, promoting services, or building brand awareness, the strategy should be based on your industry's needs rather than a one-size-fits-all approach.
             </p>
-          </div>
+          </AnimatedSection>
         </div>
       </section>
 

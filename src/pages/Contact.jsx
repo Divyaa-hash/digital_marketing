@@ -7,6 +7,8 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
+import { AnimatedSection } from '../components/common/AnimatedSection';
+import TiltCard from '../components/common/TiltCard';
 
 const Contact = () => {
   return (
@@ -43,30 +45,30 @@ const Contact = () => {
             title="How Can We Help You?"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
-            <div className="bg-lightBg rounded-xl card-padding">
+            <TiltCard delay={0} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Search Engine Optimization</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 Improve your website's search visibility through keyword research, on-page SEO, content optimization, and website analysis.
               </p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.1} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Social Media Marketing</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 Build a consistent brand presence through content planning, social media creatives, audience engagement, and digital communication.
               </p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.2} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Website & Content Strategy</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 Create relevant website content, improve page structure, optimize landing pages, and develop a user-friendly online experience.
               </p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.3} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Digital Marketing Strategy</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 Identify marketing opportunities, understand your audience, plan campaigns, and select suitable channels for your business objectives.
               </p>
-            </div>
+            </TiltCard>
           </div>
 
           <SectionHeading
