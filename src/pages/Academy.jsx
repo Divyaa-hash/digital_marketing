@@ -7,6 +7,7 @@ import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
+import { AnimatedSection } from '../components/common/AnimatedSection';
 import { courses } from '../data/courses';
 
 const Academy = () => {
@@ -31,16 +32,12 @@ const Academy = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto text-center">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
+            <AnimatedSection variant="fadeUp">
               <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-6">Academy Offer</h2>
               <div className="flex items-center justify-center gap-3 mb-8">
                 <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
                 <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
-                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-semibold">40% OFF</span>
+                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile font-semibold">40% OFF</span>
               </div>
               <div className="bg-lightBg rounded-2xl card-padding mb-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -50,18 +47,11 @@ const Academy = () => {
                     { icon: CheckCircle, label: '60 Days', value: 'Program Duration' },
                     { icon: Briefcase, label: 'Tamil & English', value: 'Languages' }
                   ].map((stat, index) => (
-                    <motion.div
-                      key={stat.label}
-                      className="text-center"
-                      initial={{ opacity: 0, y: 20 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: index * 0.1 }}
-                    >
+                    <TiltCard key={stat.label} delay={index * 0.1} className="text-center">
                       <stat.icon className="text-accent mx-auto mb-2" size={32} />
-                      <div className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-bold text-midnight mb-1">{stat.value}</div>
+                      <div className="text-body md:text-body text-body-mobile font-bold text-midnight mb-1">{stat.value}</div>
                       <div className="text-small-desc text-gray-600">{stat.label}</div>
-                    </motion.div>
+                    </TiltCard>
                   ))}
                 </div>
               </div>
@@ -75,7 +65,7 @@ const Academy = () => {
               <Link to="/academy/digital-marketing">
                 <Button size="lg">Explore Course Details</Button>
               </Link>
-            </motion.div>
+            </AnimatedSection>
           </div>
         </div>
       </section>
@@ -96,7 +86,7 @@ const Academy = () => {
               { icon: '🏪', title: 'Business Owners', desc: 'Use digital marketing to generate leads, increase brand visibility, and grow your business online.' },
               { icon: '🏠', title: 'Homemakers', desc: 'Restart your career, explore freelance opportunities, or build a work-from-home income with digital marketing.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -120,7 +110,7 @@ const Academy = () => {
               { icon: '👥', title: 'Batch Learning', desc: 'Get personal attention and doubt clearing.' },
               { icon: '♾️', title: 'Lifetime Access', desc: 'Revisit content anytime, forever.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} delay={index * 0.1} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -140,6 +130,7 @@ const Academy = () => {
             {courses.map((course, index) => (
               <TiltCard
                 key={course.id}
+                delay={index * 0.1}
                 className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
               >
                 <div className="relative h-48 overflow-hidden">
@@ -177,7 +168,7 @@ const Academy = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {features.map((feature, index) => (
-              <TiltCard key={feature.title} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={feature.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <feature.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
                 <p className="text-gray-600 text-small-desc">{feature.desc}</p>

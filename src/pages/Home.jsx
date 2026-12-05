@@ -9,6 +9,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import TiltCard from '../components/common/TiltCard';
 import MagneticButton from '../components/common/MagneticButton';
 import MovingBackground from '../components/common/MovingBackground';
+import { AnimatedSection, AnimatedText } from '../components/common/AnimatedSection';
 
 const Home = () => {
   return (
@@ -35,18 +36,18 @@ const Home = () => {
               { icon: Target, title: 'Growth-Oriented Approach', desc: 'Practical strategies focused on business and career growth.' },
               { icon: BookOpen, title: 'Practical Learning', desc: 'Skill development, hands-on projects and career guidance.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} delay={index * 0.15} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <item.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </TiltCard>
             ))}
           </div>
-          <div className="text-center mt-12">
+          <AnimatedSection variant="fadeUp" delay={0.8} className="text-center mt-12">
             <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
-            <p className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
-            <p className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-accent">BM Academy – Learn • Build • Grow</p>
-          </div>
+            <p className="text-body md:text-body text-body-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
+            <p className="text-body md:text-body text-body-mobile text-accent">BM Academy – Learn • Build • Grow</p>
+          </AnimatedSection>
         </div>
       </MovingBackground>
 
