@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { TrendingUp, Target, CheckCircle, ArrowRight } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
@@ -51,15 +52,135 @@ const CaseStudies = () => {
 
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Digital Marketing Case Studies | SEO & Marketing Portfolio</title>
+        <meta name="description" content="Explore digital marketing projects featuring SEO strategy, website optimization, social media marketing, content creation, and digital campaign planning." />
+        <meta name="keywords" content="Digital Marketing Case Studies, SEO projects, social media marketing, website optimization, digital marketing portfolio" />
+      </Helmet>
       <Header />
       <PageHero
-        title="The Work Behind the Growth."
-        subtitle="Case Studies"
-        description="See how we've helped businesses achieve their digital marketing and growth objectives."
+        title="Digital Marketing Case Studies"
+        subtitle="SEO & Marketing Portfolio"
+        description="Explore digital marketing projects featuring SEO strategy, website optimization, social media marketing, content creation, and digital campaign planning."
       />
 
       <section className="section-padding bg-white">
         <div className="container-custom">
+          <SectionHeading
+            subtitle="Digital Marketing Projects Showcasing Strategy, Creativity & SEO"
+            title="Digital Marketing Case Studies"
+          />
+          <div className="prose prose-lg max-w-none mb-12">
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Welcome to our digital marketing portfolio, where strategy meets creativity and data-driven thinking. This page showcases digital marketing projects, marketing strategies, website optimization activities, and creative work designed to build a stronger online presence.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Our approach to digital marketing starts with understanding the target audience, analyzing the market, identifying opportunities, and developing strategies that align with business objectives. From search engine optimization and content marketing to social media campaigns and website improvements, every activity plays a role in building a meaningful digital presence.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Explore our work to understand how digital marketing techniques can be applied to different business goals, platforms, and audiences.
+            </p>
+          </div>
+
+          <SectionHeading
+            subtitle="Our Expertise"
+            title="What We Do"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+            <div className="bg-lightBg rounded-xl card-padding">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Search Engine Optimization Projects</h3>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                SEO is an essential part of improving a website's visibility in organic search results. Our SEO approach focuses on understanding search intent, researching relevant keywords, optimizing website content, and improving the overall structure of web pages.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                SEO activities include keyword research, competitor analysis, on-page SEO, title tag optimization, meta description writing, heading structure, image optimization, internal linking, and content planning.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
+                The objective is to create useful website content that aligns with what users are searching for while making it easier for search engines to understand the website.
+              </p>
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Keyword Research | On-Page SEO | Website Audit | Content Optimization | Organic Search Visibility</p>
+            </div>
+            <div className="bg-lightBg rounded-xl card-padding">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Social Media Marketing Projects</h3>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                Social media marketing helps businesses communicate with their target audience, develop brand identity, and share relevant content across digital platforms.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                Our social media approach includes content planning, creative concepts, post design, caption writing, hashtag research, audience engagement, and platform-specific content strategies.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
+                A consistent social media presence can help businesses communicate their value, showcase their products or services, and create stronger connections with potential customers.
+              </p>
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Social Media Strategy | Content Creation | Creative Design | Instagram Marketing | Audience Engagement</p>
+            </div>
+            <div className="bg-lightBg rounded-xl card-padding">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Website & Content Optimization</h3>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                A website should provide clear information, a smooth user experience, and relevant content that helps visitors understand a business.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                Website optimization involves reviewing page structure, content readability, keyword relevance, website navigation, mobile usability, and conversion opportunities.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
+                SEO-friendly website content is developed around relevant search terms while maintaining natural language and a helpful experience for visitors. The goal is to make website pages informative, accessible, and relevant to their intended audience.
+              </p>
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Website Content | SEO Copywriting | Landing Pages | Heading Optimization | User Experience</p>
+            </div>
+            <div className="bg-lightBg rounded-xl card-padding">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Digital Marketing Campaign Planning</h3>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                Digital marketing campaigns require a clear objective, a defined audience, suitable platforms, and relevant messaging.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
+                Campaign planning involves understanding audience interests, identifying marketing opportunities, creating promotional content, selecting digital channels, and reviewing performance.
+              </p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
+                A well-planned campaign helps maintain consistent communication and allows marketing activities to be evaluated against their objectives.
+              </p>
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Campaign Strategy | Audience Research | Content Planning | Digital Advertising | Performance Analysis</p>
+            </div>
+          </div>
+
+          <SectionHeading
+            subtitle="Our Process"
+            title="My Digital Marketing Process"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+            <div className="bg-white rounded-xl card-padding shadow-sm">
+              <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">01</div>
+              <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Research & Analysis</h4>
+              <p className="text-gray-600 text-small-desc">Understand the business, audience, competitors, industry, and current digital presence.</p>
+            </div>
+            <div className="bg-white rounded-xl card-padding shadow-sm">
+              <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">02</div>
+              <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Strategy Development</h4>
+              <p className="text-gray-600 text-small-desc">Identify opportunities, prioritize marketing objectives, research keywords, and plan suitable channels.</p>
+            </div>
+            <div className="bg-white rounded-xl card-padding shadow-sm">
+              <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">03</div>
+              <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Content & Execution</h4>
+              <p className="text-gray-600 text-small-desc">Create optimized content, develop creatives, implement website improvements, and execute the marketing plan.</p>
+            </div>
+            <div className="bg-white rounded-xl card-padding shadow-sm">
+              <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">04</div>
+              <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Monitoring & Optimization</h4>
+              <p className="text-gray-600 text-small-desc">Review available performance data, identify improvement opportunities, and refine strategies based on insights.</p>
+            </div>
+          </div>
+
+          <SectionHeading
+            subtitle="Portfolio"
+            title="Explore My Work"
+          />
+          <div className="prose prose-lg max-w-none mb-12">
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Each project in our portfolio reflects the process of researching, planning, creating, and optimizing digital marketing activities. Explore individual projects to discover the objectives, strategies, tools, and work involved.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile">
+              Whether it is SEO, social media marketing, website optimization, or content strategy, our focus is on creating relevant digital experiences and continuously improving marketing performance.
+            </p>
+          </div>
+
           <SectionHeading
             subtitle="Our Work"
             title="Selected Case Studies"
@@ -140,7 +261,7 @@ const CaseStudies = () => {
             Want Results Like These?
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

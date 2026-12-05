@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Helmet } from 'react-helmet-async';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
@@ -8,20 +9,41 @@ import { industries } from '../data/industries';
 const Industries = () => {
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Digital Marketing Solutions for Industries | BalaNex</title>
+        <meta name="description" content="Discover digital marketing strategies for e-commerce, education, healthcare, real estate, restaurants, startups, and professional businesses." />
+        <meta name="keywords" content="Digital Marketing for Businesses, industry marketing, e-commerce marketing, education marketing, healthcare marketing, real estate marketing" />
+      </Helmet>
       <Header />
       <PageHero
-        title="Digital Solutions for Different Business Environments."
+        title="Digital Marketing Solutions for Industries"
         subtitle="Industries We Serve"
-        description="We work with diverse industries, understanding their unique challenges and delivering tailored digital solutions."
+        description="Discover digital marketing strategies for e-commerce, education, healthcare, real estate, restaurants, startups, and professional businesses."
       />
 
       <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
-            subtitle="Our Expertise"
-            title="Industries We Work With"
+            subtitle="Industry-Focused Digital Marketing Strategies for Business Growth"
+            title="Industries We Serve"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
+          <div className="prose prose-lg max-w-none mb-12">
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Every industry has its own audience, competition, customer behaviour, and marketing challenges. A strategy that works for an online store may not be suitable for a healthcare business or a real estate company. Successful digital marketing requires an understanding of how customers search, compare, interact, and make decisions within each industry.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              At BalaNex, our digital marketing approach focuses on building relevant online visibility, creating meaningful brand communication, and developing strategies based on business objectives. By combining SEO, content marketing, social media, website optimization, and digital campaign planning, businesses can strengthen their online presence and connect with their target audience.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile">
+              Explore digital marketing opportunities across different industries and discover how online strategies can support your business.
+            </p>
+          </div>
+
+          <SectionHeading
+            subtitle="Industry Solutions"
+            title="Digital Marketing for Businesses"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
             {industries.map((industry, index) => {
               const Icon = industry.icon;
               return (
@@ -35,10 +57,19 @@ const Industries = () => {
                 >
                   <Icon className="text-accent mb-4 group-hover:scale-110 transition-transform" size={40} />
                   <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{industry.title}</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">{industry.description}</p>
+                  <p className="text-gray-600 text-small-desc leading-relaxed">{industry.description}</p>
                 </motion.div>
               );
             })}
+          </div>
+
+          <div className="prose prose-lg max-w-none mb-12">
+            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              Effective digital marketing begins with understanding your business, audience, goals, and competitive environment. The right combination of SEO, content, social media, and website optimization can create a stronger foundation for long-term digital growth.
+            </p>
+            <p className="text-gray-700 text-body md:text-body text-body-mobile">
+              Whether you are launching a startup, improving an existing website, promoting services, or building brand awareness, the strategy should be based on your industry's needs rather than a one-size-fits-all approach.
+            </p>
           </div>
         </div>
       </section>
@@ -54,7 +85,7 @@ const Industries = () => {
             Your Industry Not Listed?
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
