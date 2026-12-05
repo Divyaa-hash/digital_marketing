@@ -1,7 +1,7 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 
-const TiltCard = ({ children, className = '', intensity = 20 }) => {
+const TiltCard = ({ children, className = '', intensity = 20, delay = 0 }) => {
   const ref = useRef(null);
   
   const x = useMotionValue(0);
@@ -36,6 +36,10 @@ const TiltCard = ({ children, className = '', intensity = 20 }) => {
         rotateX,
         rotateY,
       }}
+      initial={{ opacity: 0, y: 30, scale: 0.95 }}
+      whileInView={{ opacity: 1, y: 0, scale: 1 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ delay, duration: 0.5, ease: "easeOut" }}
       whileHover={{ scale: 1.02 }}
     >
       {children}
