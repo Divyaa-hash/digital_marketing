@@ -51,9 +51,9 @@ export default {
         'label': ['13px', { lineHeight: '1.5', letterSpacing: '0em' }],
       },
       spacing: {
-        'section-desktop': '100px',
-        'section-mobile': '64px',
-        'card-gap-desktop': '30px',
+        'section-desktop': '96px',
+        'section-mobile': '56px',
+        'card-gap-desktop': '28px',
         'card-gap-mobile': '20px',
       },
     },
