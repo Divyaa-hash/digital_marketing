@@ -7,7 +7,6 @@ import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 import { courses } from '../data/courses';
 
 const Academy = () => {
@@ -32,7 +31,11 @@ const Academy = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto text-center">
-            <AnimatedSection variant="fadeUp">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
               <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-6">Academy Offer</h2>
               <div className="flex items-center justify-center gap-3 mb-8">
                 <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
@@ -65,7 +68,7 @@ const Academy = () => {
               <Link to="/academy/digital-marketing">
                 <Button size="lg">Explore Course Details</Button>
               </Link>
-            </AnimatedSection>
+            </motion.div>
           </div>
         </div>
       </section>

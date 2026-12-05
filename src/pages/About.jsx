@@ -7,7 +7,6 @@ import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 
 const About = () => {
   return (
@@ -22,7 +21,12 @@ const About = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
-            <AnimatedSection variant="fadeUp" className="prose prose-lg max-w-none">
+            <motion.div
+              className="prose prose-lg max-w-none"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
                 We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision — helping businesses move forward and helping individuals build skills for their future.
@@ -30,7 +34,7 @@ const About = () => {
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 Through our two divisions, BalaNex Technologies and BM Academy by BalaNex, we work towards two important goals: supporting business growth and developing future-ready professionals.
               </p>
-            </AnimatedSection>
+            </motion.div>
           </div>
         </div>
       </section>

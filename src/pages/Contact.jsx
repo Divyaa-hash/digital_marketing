@@ -7,7 +7,6 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 import TiltCard from '../components/common/TiltCard';
 
 const Contact = () => {

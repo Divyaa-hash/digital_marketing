@@ -6,7 +6,6 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 import { services } from '../data/services';
 
 const Services = () => {
@@ -52,7 +51,12 @@ const Services = () => {
             subtitle="Get Started"
             title="Ready to Transform Your Business?"
           />
-          <AnimatedSection variant="fadeUp" delay={0.5}>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.5 }}
+          >
             <p className="text-gray-600 text-body md:text-body text-body-mobile max-w-2xl mx-auto mb-10">
               Let's discuss how our services can help you achieve your business goals. Contact us for a free consultation.
             </p>
@@ -61,7 +65,7 @@ const Services = () => {
                 Get in Touch
               </button>
             </Link>
-          </AnimatedSection>
+          </motion.div>
         </div>
       </section>
 

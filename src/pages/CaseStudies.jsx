@@ -6,7 +6,6 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 import TiltCard from '../components/common/TiltCard';
 
 const CaseStudies = () => {
@@ -72,7 +71,12 @@ const CaseStudies = () => {
             subtitle="Digital Marketing Projects Showcasing Strategy, Creativity & SEO"
             title="Digital Marketing Case Studies"
           />
-          <AnimatedSection variant="fadeUp" className="prose prose-lg max-w-none mb-12">
+          <motion.div
+            className="prose prose-lg max-w-none mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Welcome to our digital marketing portfolio, where strategy meets creativity and data-driven thinking. This page showcases digital marketing projects, marketing strategies, website optimization activities, and creative work designed to build a stronger online presence.
             </p>
@@ -82,7 +86,7 @@ const CaseStudies = () => {
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Explore our work to understand how digital marketing techniques can be applied to different business goals, platforms, and audiences.
             </p>
-          </AnimatedSection>
+          </motion.div>
 
           <SectionHeading
             subtitle="Our Expertise"
@@ -174,14 +178,20 @@ const CaseStudies = () => {
             subtitle="Portfolio"
             title="Explore My Work"
           />
-          <AnimatedSection variant="fadeUp" delay={0.5} className="prose prose-lg max-w-none mb-12">
+          <motion.div
+            delay={0.5} className="prose prose-lg max-w-none mb-12"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.5 }}
+          >
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Each project in our portfolio reflects the process of researching, planning, creating, and optimizing digital marketing activities. Explore individual projects to discover the objectives, strategies, tools, and work involved.
             </p>
             <p className="text-gray-700 text-body md:text-body text-body-mobile">
               Whether it is SEO, social media marketing, website optimization, or content strategy, our focus is on creating relevant digital experiences and continuously improving marketing performance.
             </p>
-          </AnimatedSection>
+          </motion.div>
 
           <SectionHeading
             subtitle="Our Work"

@@ -42,11 +42,11 @@ const Home = () => {
               </TiltCard>
             ))}
           </div>
-          <AnimatedSection variant="fadeUp" delay={0.8} className="text-center mt-12">
+          <div className="text-center mt-12">
             <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
             <p className="text-body md:text-body text-body-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
             <p className="text-body md:text-body text-body-mobile text-accent">BM Academy – Learn • Build • Grow</p>
-          </AnimatedSection>
+          </div>
         </div>
       </MovingBackground>
 

@@ -7,7 +7,6 @@ import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
-import { AnimatedSection } from '../components/common/AnimatedSection';
 
 const Blog = () => {
   const [searchTerm, setSearchTerm] = useState('');
