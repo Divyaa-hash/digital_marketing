@@ -6,6 +6,8 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
+import TiltCard from '../components/common/TiltCard';
+import { AnimatedSection } from '../components/common/AnimatedSection';
 
 const Blog = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -137,13 +139,10 @@ const Blog = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {filteredArticles.map((article, index) => (
-              <motion.div
+              <TiltCard
                 key={article.id}
+                delay={index * 0.1}
                 className="bg-lightBg rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
               >
                 <div className="flex items-center gap-2 text-sm text-gray-500 mb-3">
                   <Calendar size={16} />
@@ -164,7 +163,7 @@ const Blog = () => {
                 >
                   Read More <ArrowRight size={16} className="ml-1" />
                 </Link>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
 
