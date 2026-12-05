@@ -140,7 +140,7 @@ const CaseStudies = () => {
             Want Results Like These?
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

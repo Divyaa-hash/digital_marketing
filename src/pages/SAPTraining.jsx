@@ -217,7 +217,7 @@ const SAPTraining = () => {
               SAP Training in Chennai – FICO, MM, SD, ABAP, HCM & SuccessFactors
             </motion.h1>
             <motion.p
-              className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
@@ -578,7 +578,7 @@ const SAPTraining = () => {
             Start Your SAP Learning Journey with BM Academy
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

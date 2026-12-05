@@ -40,7 +40,7 @@ const Academy = () => {
               <div className="flex items-center justify-center gap-3 mb-8">
                 <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
                 <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
-                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-semibold">40% OFF</span>
+                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-semibold">40% OFF</span>
               </div>
               <div className="bg-lightBg rounded-2xl card-padding mb-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -59,7 +59,7 @@ const Academy = () => {
                       transition={{ delay: index * 0.1 }}
                     >
                       <stat.icon className="text-accent mx-auto mb-2" size={32} />
-                      <div className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-bold text-midnight mb-1">{stat.value}</div>
+                      <div className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-bold text-midnight mb-1">{stat.value}</div>
                       <div className="text-small-desc text-gray-600">{stat.label}</div>
                     </motion.div>
                   ))}
@@ -198,7 +198,7 @@ const Academy = () => {
             Ready to Start Learning?
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

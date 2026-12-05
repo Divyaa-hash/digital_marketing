@@ -380,7 +380,7 @@ const DigitalMarketingCourse = () => {
               Digital Marketing Course with AI & Automation
             </motion.h1>
             <motion.p
-              className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
@@ -830,7 +830,7 @@ const DigitalMarketingCourse = () => {
             Start Learning Digital Marketing with BM Academy
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-small-descall-desc text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-small-descall-desc text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

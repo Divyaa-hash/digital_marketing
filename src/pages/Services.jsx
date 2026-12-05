@@ -34,7 +34,7 @@ const Services = () => {
                   <ArrowRight className="text-white" size={32} />
                 </div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold mb-4">{service.title}</h3>
-                <p className="text-gray-300 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-6">{service.description}</p>
+                <p className="text-gray-300 text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-6">{service.description}</p>
                 <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
                   Learn More <ArrowRight size={16} className="ml-1" />
                 </Link>
@@ -50,7 +50,7 @@ const Services = () => {
             subtitle="Get Started"
             title="Ready to Transform Your Business?"
           />
-          <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile max-w-2xl mx-auto mb-10">
+          <p className="text-gray-600 text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile max-w-2xl mx-auto mb-10">
             Let's discuss how our services can help you achieve your business goals. Contact us for a free consultation.
           </p>
           <Link to="/contact">
