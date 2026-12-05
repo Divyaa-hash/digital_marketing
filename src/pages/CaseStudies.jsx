@@ -6,6 +6,8 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
+import { AnimatedSection } from '../components/common/AnimatedSection';
+import TiltCard from '../components/common/TiltCard';
 
 const CaseStudies = () => {
   const caseStudies = [
@@ -70,7 +72,7 @@ const CaseStudies = () => {
             subtitle="Digital Marketing Projects Showcasing Strategy, Creativity & SEO"
             title="Digital Marketing Case Studies"
           />
-          <div className="prose prose-lg max-w-none mb-12">
+          <AnimatedSection variant="fadeUp" className="prose prose-lg max-w-none mb-12">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Welcome to our digital marketing portfolio, where strategy meets creativity and data-driven thinking. This page showcases digital marketing projects, marketing strategies, website optimization activities, and creative work designed to build a stronger online presence.
             </p>
@@ -80,14 +82,14 @@ const CaseStudies = () => {
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Explore our work to understand how digital marketing techniques can be applied to different business goals, platforms, and audiences.
             </p>
-          </div>
+          </AnimatedSection>
 
           <SectionHeading
             subtitle="Our Expertise"
             title="What We Do"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
-            <div className="bg-lightBg rounded-xl card-padding">
+            <TiltCard delay={0} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Search Engine Optimization Projects</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
                 SEO is an essential part of improving a website's visibility in organic search results. Our SEO approach focuses on understanding search intent, researching relevant keywords, optimizing website content, and improving the overall structure of web pages.
@@ -99,8 +101,8 @@ const CaseStudies = () => {
                 The objective is to create useful website content that aligns with what users are searching for while making it easier for search engines to understand the website.
               </p>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Keyword Research | On-Page SEO | Website Audit | Content Optimization | Organic Search Visibility</p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.1} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Social Media Marketing Projects</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
                 Social media marketing helps businesses communicate with their target audience, develop brand identity, and share relevant content across digital platforms.
@@ -112,8 +114,8 @@ const CaseStudies = () => {
                 A consistent social media presence can help businesses communicate their value, showcase their products or services, and create stronger connections with potential customers.
               </p>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Social Media Strategy | Content Creation | Creative Design | Instagram Marketing | Audience Engagement</p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.2} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Website & Content Optimization</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
                 A website should provide clear information, a smooth user experience, and relevant content that helps visitors understand a business.
@@ -125,8 +127,8 @@ const CaseStudies = () => {
                 SEO-friendly website content is developed around relevant search terms while maintaining natural language and a helpful experience for visitors. The goal is to make website pages informative, accessible, and relevant to their intended audience.
               </p>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Website Content | SEO Copywriting | Landing Pages | Heading Optimization | User Experience</p>
-            </div>
-            <div className="bg-lightBg rounded-xl card-padding">
+            </TiltCard>
+            <TiltCard delay={0.3} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Digital Marketing Campaign Planning</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
                 Digital marketing campaigns require a clear objective, a defined audience, suitable platforms, and relevant messaging.
@@ -138,7 +140,7 @@ const CaseStudies = () => {
                 A well-planned campaign helps maintain consistent communication and allows marketing activities to be evaluated against their objectives.
               </p>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile">Focus Areas: Campaign Strategy | Audience Research | Content Planning | Digital Advertising | Performance Analysis</p>
-            </div>
+            </TiltCard>
           </div>
 
           <SectionHeading
@@ -146,40 +148,40 @@ const CaseStudies = () => {
             title="My Digital Marketing Process"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
-            <div className="bg-white rounded-xl card-padding shadow-sm">
+            <TiltCard delay={0} className="bg-white rounded-xl card-padding shadow-sm">
               <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">01</div>
               <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Research & Analysis</h4>
               <p className="text-gray-600 text-small-desc">Understand the business, audience, competitors, industry, and current digital presence.</p>
-            </div>
-            <div className="bg-white rounded-xl card-padding shadow-sm">
+            </TiltCard>
+            <TiltCard delay={0.1} className="bg-white rounded-xl card-padding shadow-sm">
               <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">02</div>
               <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Strategy Development</h4>
               <p className="text-gray-600 text-small-desc">Identify opportunities, prioritize marketing objectives, research keywords, and plan suitable channels.</p>
-            </div>
-            <div className="bg-white rounded-xl card-padding shadow-sm">
+            </TiltCard>
+            <TiltCard delay={0.2} className="bg-white rounded-xl card-padding shadow-sm">
               <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">03</div>
               <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Content & Execution</h4>
               <p className="text-gray-600 text-small-desc">Create optimized content, develop creatives, implement website improvements, and execute the marketing plan.</p>
-            </div>
-            <div className="bg-white rounded-xl card-padding shadow-sm">
+            </TiltCard>
+            <TiltCard delay={0.3} className="bg-white rounded-xl card-padding shadow-sm">
               <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">04</div>
               <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Monitoring & Optimization</h4>
               <p className="text-gray-600 text-small-desc">Review available performance data, identify improvement opportunities, and refine strategies based on insights.</p>
-            </div>
+            </TiltCard>
           </div>
 
           <SectionHeading
             subtitle="Portfolio"
             title="Explore My Work"
           />
-          <div className="prose prose-lg max-w-none mb-12">
+          <AnimatedSection variant="fadeUp" delay={0.5} className="prose prose-lg max-w-none mb-12">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Each project in our portfolio reflects the process of researching, planning, creating, and optimizing digital marketing activities. Explore individual projects to discover the objectives, strategies, tools, and work involved.
             </p>
             <p className="text-gray-700 text-body md:text-body text-body-mobile">
               Whether it is SEO, social media marketing, website optimization, or content strategy, our focus is on creating relevant digital experiences and continuously improving marketing performance.
             </p>
-          </div>
+          </AnimatedSection>
 
           <SectionHeading
             subtitle="Our Work"
