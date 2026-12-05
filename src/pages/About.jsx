@@ -7,6 +7,7 @@ import PageHero from '../components/common/PageHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
+import { AnimatedSection } from '../components/common/AnimatedSection';
 
 const About = () => {
   return (
@@ -21,12 +22,7 @@ const About = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
-            <motion.div
-              className="prose prose-lg max-w-none"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
+            <AnimatedSection variant="fadeUp" className="prose prose-lg max-w-none">
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
                 We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision — helping businesses move forward and helping individuals build skills for their future.
@@ -34,7 +30,7 @@ const About = () => {
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 Through our two divisions, BalaNex Technologies and BM Academy by BalaNex, we work towards two important goals: supporting business growth and developing future-ready professionals.
               </p>
-            </motion.div>
+            </AnimatedSection>
           </div>
         </div>
       </section>
@@ -46,8 +42,8 @@ const About = () => {
             title="One Vision. Two Divisions."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-12">
-            <TiltCard className="bg-white rounded-2xl card-padding shadow-lg">
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
+            <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
@@ -65,8 +61,8 @@ const About = () => {
                 </ul>
               </div>
             </TiltCard>
-            <TiltCard className="bg-white rounded-2xl card-padding shadow-lg">
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
+            <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Practical Learning & Career Development</p>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
