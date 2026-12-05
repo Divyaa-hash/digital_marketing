@@ -27,11 +27,11 @@ const About = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-6">
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
                 We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision — helping businesses move forward and helping individuals build skills for their future.
               </p>
-              <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-6">
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 Through our two divisions, BalaNex Technologies and BM Academy by BalaNex, we work towards two important goals: supporting business growth and developing future-ready professionals.
               </p>
             </motion.div>
@@ -48,8 +48,8 @@ const About = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-12">
             <TiltCard className="bg-white rounded-2xl card-padding shadow-lg">
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
-              <p className="text-accent font-semibold text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-4">Digital Growth & Technology Solutions</p>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
                 From marketing and website development to AI solutions and automation, we focus on understanding each business's needs and finding practical ways to help it grow.
               </p>
@@ -67,8 +67,8 @@ const About = () => {
             </TiltCard>
             <TiltCard className="bg-white rounded-2xl card-padding shadow-lg">
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
-              <p className="text-accent font-semibold text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-4">Practical Learning & Career Development</p>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+              <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Practical Learning & Career Development</p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
                 We believe learning becomes more valuable when people get the chance to practise what they learn. That's why our focus goes beyond theory, with an emphasis on practical knowledge, hands-on projects and career guidance.
               </p>
@@ -103,26 +103,26 @@ const About = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <div className="flex flex-col md:flex-row gacard-padding items-start md:items-center">
+              <div className="flex flex-col md:flex-row gap-8 items-start md:items-center">
                 <div className="w-full md:w-1/3 flex justify-center md:justify-start">
                   <div className="w-40 h-40 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center">
                     <Users className="text-white" size={72} />
                   </div>
                 </div>
                 <div className="w-full md:w-2/3">
-                  <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+                  <p className="text-gray-700 text-body md:text-body text-body-mobile mb-5">
                     BalaNex is led by Balamurugan M., Founder & Managing Director, with hands-on experience in Digital Marketing, Performance Marketing, SEO, AI Marketing, Lead Generation and Marketing Analytics.
                   </p>
-                  <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+                  <p className="text-gray-700 text-body md:text-body text-body-mobile mb-5">
                     Over the course of his professional journey, he has worked with 30+ brands across different industries, including Real Estate, Education, Healthcare, Construction, Retail, Engineering, Travel and other service-based businesses. This experience has shaped his approach to understanding business needs and creating marketing strategies around real goals.
                   </p>
-                  <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+                  <p className="text-gray-700 text-body md:text-body text-body-mobile mb-5">
                     His professional portfolio features selected campaign results, including a best reported ROAS of 134X, a lowest reported cost per lead of ₹19.90 and campaign revenue reported up to ₹1.20 crore.
                   </p>
-                  <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile mb-5">
+                  <p className="text-gray-700 text-body md:text-body text-body-mobile mb-5">
                     He has also trained 13+ students and guided 10+ career mentees, helping them improve their digital marketing knowledge, prepare for interviews and understand practical industry requirements.
                   </p>
-                  <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile">
+                  <p className="text-gray-700 text-body md:text-body text-body-mobile">
                     With an M.E. in Artificial Intelligence & Machine Learning and a B.E. in Computer Science & Engineering, he brings together a technical background and practical experience in digital marketing.
                   </p>
                 </div>
@@ -142,15 +142,15 @@ const About = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-12">
             <TiltCard className="bg-white rounded-xl card-padding shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">For Businesses</h4>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
             </TiltCard>
             <TiltCard className="bg-white rounded-xl card-padding shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">For Learners</h4>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
             </TiltCard>
           </div>
           <div className="max-w-4xl mx-auto mt-10">
-            <p className="text-gray-700 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-center">
+            <p className="text-gray-700 text-body md:text-body text-body-mobile text-center">
               Whether we're helping a business improve its digital performance or supporting someone who is starting a career, our focus remains on practical work, continuous improvement and long-term growth.
             </p>
           </div>
@@ -167,14 +167,14 @@ const About = () => {
             <TiltCard className="bg-lightBg rounded-xl card-padding shadow-lg">
               <Eye className="text-accent mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Our Vision</h3>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile">
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 To build a trusted brand that brings together digital innovation, business growth and professional education — creating better opportunities for businesses and individuals.
               </p>
             </TiltCard>
             <TiltCard className="bg-lightBg rounded-xl card-padding shadow-lg">
               <Target className="text-secondary mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Our Mission</h3>
-              <p className="text-gray-600 text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile">
+              <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 To help businesses grow through effective digital and technology solutions, while preparing individuals with practical skills, industry knowledge and the confidence to pursue their career goals.
               </p>
             </TiltCard>
@@ -202,7 +202,7 @@ const About = () => {
             Innovate • Guide • Grow • Succeed
           </motion.p>
           <motion.p
-            className="text-body md:text-body text-body-mobile md:text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
