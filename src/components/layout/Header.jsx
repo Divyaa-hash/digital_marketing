@@ -4,6 +4,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { navigation } from '../../data/navigation';
 import Button from '../common/Button';
+import AnimatedBalanexLogo from '../common/AnimatedBalanexLogo';
+import AnimatedBMAcademyLogo from '../common/AnimatedBMAcademyLogo';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,6 +32,8 @@ const Header = () => {
     setOpenDropdown(openDropdown === name ? null : name);
   };
 
+  const isAcademyPage = location.pathname.startsWith('/academy');
+
   useEffect(() => {
     const handleClickOutside = () => {
       setOpenDropdown(null);
@@ -54,11 +58,11 @@ const Header = () => {
               whileHover={{ scale: 1.02 }}
               className="flex items-center"
             >
-              <img
-                src="/images/balanex-logo.png"
-                alt="BalaNex Technologies Logo"
-                className="h-12 w-auto object-contain"
-              />
+              {isAcademyPage ? (
+                <AnimatedBMAcademyLogo size="normal" />
+              ) : (
+                <AnimatedBalanexLogo size="normal" />
+              )}
             </motion.div>
           </Link>
 

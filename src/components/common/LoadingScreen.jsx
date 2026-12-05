@@ -1,8 +1,13 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
+import AnimatedBalanexLogo from './AnimatedBalanexLogo';
+import AnimatedBMAcademyLogo from './AnimatedBMAcademyLogo';
 
 const LoadingScreen = () => {
+  const location = useLocation();
   const [isLoading, setIsLoading] = useState(true);
+  const isAcademyPage = location.pathname.startsWith('/academy');
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -27,14 +32,11 @@ const LoadingScreen = () => {
               transition={{ duration: 1, type: "spring", stiffness: 200, damping: 20 }}
               className="mb-8"
             >
-              <motion.img
-                src="/images/balanex-logo.png"
-                alt="BalaNex Technologies"
-                className="h-24 w-auto"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.5, duration: 0.5 }}
-              />
+              {isAcademyPage ? (
+                <AnimatedBMAcademyLogo size="xl" />
+              ) : (
+                <AnimatedBalanexLogo size="xl" />
+              )}
             </motion.div>
 
             {/* Loading Text */}

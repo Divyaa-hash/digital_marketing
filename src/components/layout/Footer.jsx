@@ -1,11 +1,15 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { navigation } from '../../data/navigation';
 import { services } from '../../data/services';
 import { Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
+import AnimatedBalanexLogo from '../common/AnimatedBalanexLogo';
+import AnimatedBMAcademyLogo from '../common/AnimatedBMAcademyLogo';
 
 const Footer = () => {
+  const location = useLocation();
   const currentYear = new Date().getFullYear();
+  const isAcademyPage = location.pathname.startsWith('/academy');
 
   return (
     <footer className="relative bg-midnight text-white overflow-hidden">
@@ -51,13 +55,13 @@ const Footer = () => {
               transition={{ duration: 0.5 }}
             >
               <div className="mb-6">
-                <img
-                  src="/images/balanex-logo.png"
-                  alt="BalaNex Technologies Logo"
-                  className="h-16 w-auto object-contain mb-4"
-                />
+                {isAcademyPage ? (
+                  <AnimatedBMAcademyLogo size="large" className="mb-4" />
+                ) : (
+                  <AnimatedBalanexLogo size="large" className="mb-4" />
+                )}
                 <p className="text-accent font-bold text-lg tracking-widest uppercase mb-4">
-                  INNOVATE • AUTOMATE • ELEVATE
+                  {isAcademyPage ? 'LEARN • BUILD • GROW' : 'INNOVATE • AUTOMATE • ELEVATE'}
                 </p>
               </div>
               <p className="text-gray-300 text-body md:text-body text-body-mobile leading-relaxed mb-6">
