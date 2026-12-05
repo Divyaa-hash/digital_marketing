@@ -38,7 +38,7 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0 }) => {
       }}
       initial={{ opacity: 0, y: 30, scale: 0.95 }}
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      viewport={{ once: true, margin: "-50px" }}
+      viewport={{ once: true, margin: "-100px", amount: 0.3 }}
       transition={{ delay, duration: 0.5, ease: "easeOut" }}
       whileHover={{ scale: 1.02 }}
     >

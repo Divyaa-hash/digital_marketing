@@ -9,7 +9,6 @@ import CinematicHero from '../components/common/CinematicHero';
 import TiltCard from '../components/common/TiltCard';
 import MagneticButton from '../components/common/MagneticButton';
 import MovingBackground from '../components/common/MovingBackground';
-import { AnimatedSection, AnimatedText } from '../components/common/AnimatedSection';
 
 const Home = () => {
   return (
