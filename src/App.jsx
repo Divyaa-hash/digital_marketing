@@ -16,12 +16,8 @@ import CreativeAdShoots from './pages/CreativeAdShoots';
 import Industries from './pages/Industries';
 import CaseStudies from './pages/CaseStudies';
 import Academy from './pages/Academy';
-import CourseDetail from './pages/CourseDetail';
 import DigitalMarketingCourse from './pages/DigitalMarketingCourse';
 import SAPTraining from './pages/SAPTraining';
-import SAPFICO from './pages/SAPFICO';
-import SAPABAP from './pages/SAPABAP';
-import SAPSuccessFactors from './pages/SAPSuccessFactors';
 import Blog from './pages/Blog';
 import BlogDetail from './pages/BlogDetail';
 import Contact from './pages/Contact';
@@ -81,10 +77,6 @@ function App() {
           <Route path="/academy" element={<PageWrapper><Academy /></PageWrapper>} />
           <Route path="/academy/digital-marketing" element={<PageWrapper><DigitalMarketingCourse /></PageWrapper>} />
           <Route path="/academy/sap-training" element={<PageWrapper><SAPTraining /></PageWrapper>} />
-          <Route path="/academy/sap-fico" element={<PageWrapper><SAPFICO /></PageWrapper>} />
-          <Route path="/academy/sap-abap" element={<PageWrapper><SAPABAP /></PageWrapper>} />
-          <Route path="/academy/sap-successfactors" element={<PageWrapper><SAPSuccessFactors /></PageWrapper>} />
-          <Route path="/academy/:id" element={<PageWrapper><CourseDetail /></PageWrapper>} />
           <Route path="/resources" element={<PageWrapper><Blog /></PageWrapper>} />
           <Route path="/resources/:id" element={<PageWrapper><BlogDetail /></PageWrapper>} />
           <Route path="/contact" element={<PageWrapper><Contact /></PageWrapper>} />

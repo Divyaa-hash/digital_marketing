@@ -86,7 +86,7 @@ const Academy = () => {
             subtitle="Our Courses"
             title="Available Training Programs"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto">
             {courses.map((course, index) => (
               <TiltCard
                 key={course.id}
