@@ -24,51 +24,31 @@ const Academy = () => {
     <div className="min-h-screen">
       <Header />
       <CinematicHero
-        title="Best Digital Marketing Course in Chennai"
-        subtitle="BM Academy · Best Training Institute"
-        description="Learn Digital Marketing that opens doors to jobs, freelancing & business growth. Master SEO, Google Ads, Meta Ads, Content Marketing, and AI Tools through live projects. Job-ready in just 60 days."
+        title="Learn • Build • Grow"
+        subtitle="BM Academy by BalaNex"
+        description="Practical training in Digital Marketing and SAP that prepares you for real-world challenges. Develop skills through hands-on projects, expert guidance, and industry-relevant curriculum."
       />
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto text-center">
+          <SectionHeading
+            subtitle="About BM Academy"
+            title="Practical Learning for Real Careers"
+            description="BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace through practical knowledge, hands-on projects and career guidance."
+          />
+          <div className="max-w-4xl mx-auto mt-12">
             <motion.div
+              className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-6">Academy Offer</h2>
-              <div className="flex items-center justify-center gap-3 mb-8">
-                <span className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-accent">₹30,000</span>
-                <span className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile text-gray-400 line-through">₹50,000</span>
-                <span className="bg-accent text-white px-4 py-2 rounded-full text-body md:text-body text-body-mobile font-semibold">40% OFF</span>
-              </div>
-              <div className="bg-lightBg rounded-2xl card-padding mb-8">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                  {[
-                    { icon: BookOpen, label: 'Live Online', value: 'Real Projects' },
-                    { icon: Users, label: '3 Days/Week', value: '2 Hours class' },
-                    { icon: CheckCircle, label: '60 Days', value: 'Program Duration' },
-                    { icon: Briefcase, label: 'Tamil & English', value: 'Languages' }
-                  ].map((stat, index) => (
-                    <TiltCard key={stat.label} delay={index * 0.1} className="text-center">
-                      <stat.icon className="text-accent mx-auto mb-2" size={32} />
-                      <div className="text-body md:text-body text-body-mobile font-bold text-midnight mb-1">{stat.value}</div>
-                      <div className="text-small-desc text-gray-600">{stat.label}</div>
-                    </TiltCard>
-                  ))}
-                </div>
-              </div>
-              <div className="flex flex-wrap justify-center gap-4 text-small-desc text-gray-600 mb-8">
-                <span>✓ Complete AI Digital Marketing curriculum</span>
-                <span>✓ SEO, Google Ads, Meta Ads, Content & AI Tools</span>
-                <span>✓ Live projects & 5 industry certificates</span>
-                <span>✓ Resume, LinkedIn & mock interview prep</span>
-                <span>✓ Placement & freelance support</span>
-              </div>
-              <Link to="/academy/digital-marketing">
-                <Button size="lg">Explore Course Details</Button>
-              </Link>
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                At BM Academy, we believe learning becomes more valuable when people get the chance to practise what they learn. That's why our focus goes beyond theory, with an emphasis on practical knowledge, hands-on projects and career guidance.
+              </p>
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                Our training programs are designed to help you develop skills that employers need today. Whether you're looking to start a career in digital marketing, specialize in SAP, or enhance your existing skills, we provide the training and support you need to succeed.
+              </p>
             </motion.div>
           </div>
         </div>
@@ -77,44 +57,20 @@ const Academy = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
-            subtitle="Who It's For"
-            title="Digital Marketing Training That Fits Your Goals"
-            description="Whether you're a student, fresher, working professional, homemaker, business owner, or someone looking for a career change — this course helps you learn practical digital marketing skills and grow with confidence."
+            subtitle="Who Can Join"
+            title="Training Programs for Everyone"
+            description="Our courses are designed for learners from different educational and professional backgrounds."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
             {[
-              { icon: '💼', title: 'Career Switchers', desc: 'Perfect for professionals looking to move into digital marketing and build a rewarding career with in-demand skills.' },
-              { icon: '🎓', title: 'Freshers', desc: 'Learn digital marketing from the ground up with hands-on projects, practical assignments, and industry-ready training.' },
-              { icon: '📚', title: 'Students', desc: 'Gain valuable digital marketing skills, work on real campaigns, and strengthen your resume before graduation.' },
-              { icon: '💻', title: 'Freelancers', desc: 'Learn how to attract clients, deliver results, and grow a successful freelance digital marketing career.' },
-              { icon: '🏪', title: 'Business Owners', desc: 'Use digital marketing to generate leads, increase brand visibility, and grow your business online.' },
-              { icon: '🏠', title: 'Homemakers', desc: 'Restart your career, explore freelance opportunities, or build a work-from-home income with digital marketing.' }
+              { icon: '🎓', title: 'College Students', desc: 'Develop practical skills alongside your academic studies to strengthen your resume.' },
+              { icon: '📚', title: 'Fresh Graduates', desc: 'Explore career opportunities in digital marketing and SAP with industry-ready training.' },
+              { icon: '💼', title: 'Job Seekers', desc: 'Build skills that can support your job search and help you stand out to employers.' },
+              { icon: '👔', title: 'Working Professionals', desc: 'Learn new tools and expand your existing skills to advance your career.' },
+              { icon: '🏪', title: 'Business Owners', desc: 'Understand how to promote your products and services online effectively.' },
+              { icon: '💻', title: 'Freelancers', desc: 'Learn different services and client acquisition fundamentals to grow your freelance business.' }
             ].map((item, index) => (
               <TiltCard key={item.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
-                <div className="text-4xl mb-4">{item.icon}</div>
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
-              </TiltCard>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-padding bg-white">
-        <div className="container-custom">
-          <SectionHeading
-            subtitle="Why Our Course Stands Out"
-            title="Turn What You Learn into Work-Ready Skills"
-            description="We don't just teach and stop. You'll work on practical assignments, live projects, and real-world marketing activities."
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
-            {[
-              { icon: '🔧', title: 'Learn by Doing', desc: 'Work on real campaigns instead of just theory.' },
-              { icon: '🎯', title: 'Expert Mentorship', desc: 'Learn directly from industry professionals.' },
-              { icon: '👥', title: 'Batch Learning', desc: 'Get personal attention and doubt clearing.' },
-              { icon: '♾️', title: 'Lifetime Access', desc: 'Revisit content anytime, forever.' }
-            ].map((item, index) => (
-              <TiltCard key={item.title} delay={index * 0.1} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -193,7 +149,7 @@ const Academy = () => {
             Ready to Start Learning?
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
