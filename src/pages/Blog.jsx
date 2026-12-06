@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { Search, Calendar, ArrowRight, Filter } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 
@@ -99,7 +99,7 @@ const Blog = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Ideas and Insights for the Digital World"
         subtitle="Blog"
         description="Stay updated with the latest trends, tips, and insights in digital marketing, technology, and business growth."

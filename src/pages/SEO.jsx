@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Search, TrendingUp, CheckCircle, ArrowRight, MapPin, Clock, BarChart3 } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -70,7 +70,7 @@ const SEO = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="SEO Services in Kallakurichi"
         subtitle="Help Your Business Get Found on Google!"
         description="At BalaNex Technologies, we provide SEO services in Kallakurichi to help businesses improve their organic search visibility, attract relevant visitors and build a stronger online presence."

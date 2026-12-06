@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { Calendar, Clock, ArrowLeft, Share2 } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 
 const BlogDetail = () => {
@@ -248,7 +248,7 @@ const BlogDetail = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title={post.title}
         subtitle={post.category}
         description=""

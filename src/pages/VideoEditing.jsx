@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Video, Play, CheckCircle, ArrowRight, Camera, Clock, Users, TrendingUp, Sparkles, Target, Globe } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -100,7 +100,7 @@ const VideoEditing = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Video Shooting and Editing Services in Kallakurichi"
         subtitle="Professional Video Production for Your Business"
         description="Looking for professional Video Shooting and Editing Services in Kallakurichi to promote your business, showcase your products or connect with more customers? BalaNex Technologies helps businesses create engaging videos through professional video shooting, creative editing and business-focused visual content."

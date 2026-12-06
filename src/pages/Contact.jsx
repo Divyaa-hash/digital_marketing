@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { Mail, Phone, MapPin, MessageSquare } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import TiltCard from '../components/common/TiltCard';
@@ -18,7 +18,7 @@ const Contact = () => {
         <meta name="keywords" content="Contact Digital Marketing Consultant, SEO consultation, digital marketing services, website optimization, social media marketing" />
       </Helmet>
       <Header />
-      <PageHero
+      <CinematicHero
         title="Contact BalaNex"
         subtitle="Contact Us"
         description="Contact BalaNex to discuss SEO, digital marketing, website optimization, social media marketing, content strategy, and your business growth goals."

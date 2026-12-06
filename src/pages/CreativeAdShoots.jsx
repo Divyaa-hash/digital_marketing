@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Camera, Aperture, CheckCircle, ArrowRight, Clock, Users, Sparkles } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -64,7 +64,7 @@ const CreativeAdShoots = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Creative Ad Shoots in Kallakurichi"
         subtitle="Professional Photography & Ad Shoot Services"
         description="At BalaNex Technologies, we provide creative ad shoot services in Kallakurichi including product photography, brand videos, and commercial content creation."

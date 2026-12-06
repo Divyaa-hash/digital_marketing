@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Code2, Layout, CheckCircle, ArrowRight, TrendingUp, MapPin, Clock, DollarSign, Smartphone, Zap, Shield, Globe } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -142,7 +142,7 @@ const WebsiteDevelopment = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Web Design and Development Services in Kallakurichi"
         subtitle="Professional Website Solutions"
         description="Looking for web design and development services in Kallakurichi? Balanex builds responsive, SEO-friendly business websites, e-commerce stores and custom websites."

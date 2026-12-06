@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { GraduationCap, BookOpen, Users, Briefcase, ArrowRight, CheckCircle } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
@@ -22,7 +22,7 @@ const Academy = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Best Digital Marketing Course in Chennai"
         subtitle="BM Academy · Best Training Institute"
         description="Learn Digital Marketing that opens doors to jobs, freelancing & business growth. Master SEO, Google Ads, Meta Ads, Content Marketing, and AI Tools through live projects. Job-ready in just 60 days."

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Target, Users, Zap, Heart, Eye, Lightbulb, ArrowRight, CheckCircle } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
@@ -12,7 +12,7 @@ const About = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="One Vision. Two Divisions. Endless Opportunities to Grow."
         subtitle="Innovate • Guide • Grow • Succeed"
         description="At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning."

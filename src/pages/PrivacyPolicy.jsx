@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 
 const PrivacyPolicy = () => {
   const currentYear = new Date().getFullYear();
@@ -9,7 +9,7 @@ const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Privacy Policy"
         subtitle="Legal"
         description="Your privacy is important to us. This policy explains how we collect, use, and protect your information."

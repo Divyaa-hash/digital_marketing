@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { PenTool, Palette, CheckCircle, ArrowRight, TrendingUp, MapPin, Clock, DollarSign } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -123,7 +123,7 @@ const GraphicDesign = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Graphic Design Services in Kallakurichi"
         subtitle="Professional Creative Solutions"
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."

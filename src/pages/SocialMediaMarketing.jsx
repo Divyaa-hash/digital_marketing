@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3 } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -75,7 +75,7 @@ const SocialMediaMarketing = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Social Media Marketing in Kallakurichi"
         subtitle="Make Your Business More Visible on Social Media!"
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."

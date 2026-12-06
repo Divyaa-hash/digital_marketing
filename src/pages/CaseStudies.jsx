@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { TrendingUp, Target, CheckCircle, ArrowRight } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 
@@ -59,7 +59,7 @@ const CaseStudies = () => {
         <meta name="keywords" content="Digital Marketing Case Studies, SEO projects, social media marketing, website optimization, digital marketing portfolio" />
       </Helmet>
       <Header />
-      <PageHero
+      <CinematicHero
         title="Digital Marketing Case Studies"
         subtitle="SEO & Marketing Portfolio"
         description="Explore digital marketing projects featuring SEO strategy, website optimization, social media marketing, content creation, and digital campaign planning."

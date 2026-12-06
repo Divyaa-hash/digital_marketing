@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 
 const TermsConditions = () => {
   const currentYear = new Date().getFullYear();
@@ -9,7 +9,7 @@ const TermsConditions = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Terms and Conditions"
         subtitle="Legal"
         description="Please read these terms and conditions carefully before using our website and services."

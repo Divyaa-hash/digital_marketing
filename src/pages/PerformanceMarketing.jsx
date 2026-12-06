@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { BarChart3, Target, CheckCircle, ArrowRight, MessageSquare, Globe, Smartphone, DollarSign } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
@@ -66,7 +66,7 @@ const PerformanceMarketing = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title="Lead Generation Services in Kallakurichi"
         subtitle="Reach Potential Customers and Generate More Business Enquiries!"
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."

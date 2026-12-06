@@ -4,7 +4,7 @@ import { Link, useParams } from 'react-router-dom';
 import { ChevronDown, ChevronUp, BookOpen, Target, Users, ArrowRight, MessageSquare } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import NotFound from './NotFound';
@@ -44,7 +44,7 @@ const CourseDetail = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PageHero
+      <CinematicHero
         title={course.title}
         subtitle="BM Academy Course"
         description={course.tagline}

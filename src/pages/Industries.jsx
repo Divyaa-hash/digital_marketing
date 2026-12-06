@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PageHero from '../components/common/PageHero';
+import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import { industries } from '../data/industries';
@@ -16,7 +16,7 @@ const Industries = () => {
         <meta name="keywords" content="Digital Marketing for Businesses, industry marketing, e-commerce marketing, education marketing, healthcare marketing, real estate marketing" />
       </Helmet>
       <Header />
-      <PageHero
+      <CinematicHero
         title="Digital Marketing Solutions for Industries"
         subtitle="Industries We Serve"
         description="Discover digital marketing strategies for e-commerce, education, healthcare, real estate, restaurants, startups, and professional businesses."
