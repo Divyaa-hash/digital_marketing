@@ -23,6 +23,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '1',
       title: 'Digital Marketing Fundamentals',
+      description: 'Start by understanding how digital marketing works and why businesses use online channels to reach customers.',
       topics: [
         'Introduction to marketing and digital marketing',
         'Traditional marketing vs digital marketing',
@@ -36,6 +37,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '2',
       title: 'Website Development Using WordPress',
+      description: 'A website is an important part of a business\'s online presence. Learn how to plan, create and publish a professional business website using WordPress.',
       topics: [
         'Domain registration and web hosting',
         'WordPress installation and configuration',
@@ -51,6 +53,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '3',
       title: 'Search Engine Optimization (SEO)',
+      description: 'Learn how search engines discover, understand and display website pages. Understand how SEO helps improve organic visibility and attract relevant visitors.',
       topics: [
         'How search engines work',
         'Keyword research and competitor analysis',
@@ -66,6 +69,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '4',
       title: 'Content Marketing and Content Creation',
+      description: 'Learn how to plan and create useful content for websites, blogs and social media platforms.',
       topics: [
         'Content marketing fundamentals',
         'Content strategy development',
@@ -82,6 +86,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '5',
       title: 'Canva Designing and Video Editing',
+      description: 'Visual content helps businesses communicate their messages and maintain a consistent brand identity. Learn the basics of creating marketing designs and short videos.',
       topics: [
         'Canva interface and features',
         'Brand kit and brand identity',
@@ -97,6 +102,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '6',
       title: 'Social Media Marketing (SMM)',
+      description: 'Understand how businesses use social media to build brand awareness, engage audiences and promote products or services.',
       topics: [
         'Facebook, Instagram, LinkedIn, YouTube and Pinterest marketing',
         'Social media page optimisation',
@@ -110,6 +116,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '7',
       title: 'Google Ads and Search Engine Marketing',
+      description: 'Learn how paid search advertising works and how businesses use Google Ads to reach people searching for relevant products or services.',
       topics: [
         'Account setup',
         'Search advertising',
@@ -129,6 +136,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '8',
       title: 'Meta Ads – Facebook and Instagram Advertising',
+      description: 'Learn how to plan advertising campaigns using Meta\'s advertising platform.',
       topics: [
         'Meta Business Suite',
         'Ads Manager',
@@ -147,6 +155,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '9',
       title: 'Web Analytics and Tracking',
+      description: 'Marketing performance becomes easier to understand when you can measure website traffic, user behaviour and conversions.',
       topics: [
         'Google Analytics 4',
         'Google Search Console',
@@ -163,6 +172,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '10',
       title: 'Email Marketing and CRM',
+      description: 'Understand how businesses communicate with potential and existing customers through email campaigns and customer relationship management.',
       topics: [
         'Email marketing fundamentals',
         'Campaign creation',
@@ -180,6 +190,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '11',
       title: 'AI-Powered Digital Marketing',
+      description: 'Explore how artificial intelligence can support everyday marketing activities, from content creation to campaign planning and analysis.',
       topics: [
         'Generative AI fundamentals',
         'ChatGPT and Google Gemini for marketing',
@@ -198,6 +209,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '12',
       title: 'AI Automation and Chatbots',
+      description: 'Learn how no-code automation can connect marketing tools and reduce repetitive tasks. Understand how businesses can organise lead collection, notifications and customer follow-ups.',
       topics: [
         'n8n, Make and Zapier fundamentals',
         'AI chatbots',
@@ -213,6 +225,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '13',
       title: 'YouTube Marketing and Online Business',
+      description: 'Understand how to create and promote content through YouTube while exploring different online business opportunities.',
       topics: [
         'YouTube channel creation',
         'YouTube SEO',
@@ -227,6 +240,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '14',
       title: 'Freelancing and Client Acquisition',
+      description: 'Learn the fundamentals of offering digital marketing services independently and communicating with clients.',
       topics: [
         'Freelancing platforms such as Fiverr and Upwork',
         'Service selection',
@@ -241,6 +255,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '15',
       title: 'Live Projects and Case Studies',
+      description: 'Apply your learning through practical projects that bring different marketing skills together.',
       topics: [
         'Business website development',
         'Complete SEO implementation',
@@ -255,6 +270,7 @@ const DigitalMarketingCourse = () => {
     {
       number: '16',
       title: 'Resume, Interview and Placement Assistance',
+      description: 'Prepare for digital marketing job opportunities with guidance on professional presentation and career development.',
       topics: [
         'Digital marketing resume preparation',
         'LinkedIn profile optimisation',
@@ -372,7 +388,7 @@ const DigitalMarketingCourse = () => {
               BM Academy by BalaNex
             </motion.p>
             <motion.h1
-              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6 leading-tight"
+              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6 leading-tight"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3 }}
@@ -380,7 +396,7 @@ const DigitalMarketingCourse = () => {
               Digital Marketing Course with AI & Automation
             </motion.h1>
             <motion.p
-              className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+              className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.4 }}
@@ -427,13 +443,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Digital Marketing Course Highlights
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            Learn important marketing concepts and apply them through practical training.
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             {highlights.map((item, index) => (
               <motion.div
@@ -445,7 +464,7 @@ const DigitalMarketingCourse = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-2">{item.title}</h3>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
@@ -456,7 +475,7 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -464,6 +483,19 @@ const DigitalMarketingCourse = () => {
             Why Choose BM Academy for Digital Marketing Training?
           </motion.h2>
           <div className="max-w-4xl mx-auto">
+            <motion.div
+              className="prose prose-lg max-w-none mb-8"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <p className="text-gray-700 leading-relaxed mb-6">
+                Learning digital marketing requires more than understanding definitions and watching demonstrations. You need opportunities to practise, work with marketing tools and understand how different channels support business growth.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                At BM Academy, the training combines digital marketing fundamentals with practical implementation. You learn how to create a website, plan content, improve search visibility, manage advertising campaigns and understand marketing data.
+              </p>
+            </motion.div>
             <motion.div
               className="space-y-6"
               initial={{ opacity: 0, y: 20 }}
@@ -498,13 +530,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Digital Marketing Course Curriculum
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            The course includes 16 modules designed to introduce you to different areas of digital marketing, from website development and SEO to AI automation and career preparation.
+          </p>
           <div className="max-w-4xl mx-auto space-y-6">
             {modules.map((module, index) => (
               <motion.div
@@ -521,6 +556,7 @@ const DigitalMarketingCourse = () => {
                   </div>
                   <div>
                     <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{module.title}</h3>
+                    <p className="text-gray-600 text-small-desc">{module.description}</p>
                   </div>
                 </div>
                 <ul className="space-y-2 ml-16">
@@ -540,13 +576,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Course Duration and Training Schedule
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            The programme is structured to help learners progress through the curriculum with regular lessons and practical activities.
+          </p>
           <div className="max-w-4xl mx-auto">
             <motion.div
               className="bg-lightBg rounded-xl card-padding shadow-lg"
@@ -554,7 +593,8 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-6">Training Details</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                 {[
                   { label: 'Course duration', value: '10 weeks' },
                   { label: 'Total training hours', value: '100 hours' },
@@ -573,7 +613,7 @@ const DigitalMarketingCourse = () => {
                     transition={{ delay: index * 0.1 }}
                   >
                     <p className="text-gray-500 text-small-desc mb-1">{item.label}</p>
-                    <p className="text-midnight  font-bold">{item.value}</p>
+                    <p className="text-midnight font-bold">{item.value}</p>
                   </motion.div>
                 ))}
               </div>
@@ -585,13 +625,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             How Each Training Session Works
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            Each two-hour session balances learning, demonstration and practice.
+          </p>
           <div className="max-w-4xl mx-auto">
             <motion.div
               className="bg-white rounded-xl card-padding shadow-lg"
@@ -639,15 +682,18 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Learn with Industry-Relevant Digital Marketing and AI Tools
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            Get exposure to tools used across different digital marketing activities.
+          </p>
           <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {tools.map((tool, index) => (
                 <motion.div
                   key={tool.category}
@@ -677,13 +723,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Online and Offline Digital Marketing Classes
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            Choose the learning format that works best for your schedule.
+          </p>
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
             <motion.div
               className="bg-white rounded-xl card-padding shadow-lg"
@@ -691,7 +740,7 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Online Training</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Online Training</h3>
               <ul className="space-y-3">
                 {[
                   'Live instructor-led sessions',
@@ -713,7 +762,7 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-4">Offline Classroom Training</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Offline Classroom Training</h3>
               <ul className="space-y-3">
                 {[
                   'Trainer-led classroom sessions',
@@ -745,13 +794,16 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Career Opportunities After a Digital Marketing Course
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            Digital marketing includes different specialisations, so you can explore career paths based on the skills you develop and the areas you enjoy.
+          </p>
           <div className="max-w-4xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {careers.map((career, index) => (
@@ -783,15 +835,18 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Who Can Join This Digital Marketing Course?
           </motion.h2>
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+            This Digital Marketing Course for Beginners is designed for learners from different educational and professional backgrounds.
+          </p>
           <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {whoCanJoin.map((item, index) => (
                 <motion.div
                   key={item.title}
@@ -819,10 +874,10 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-6"
+            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -830,7 +885,7 @@ const DigitalMarketingCourse = () => {
             Start Learning Digital Marketing with BM Academy
           </motion.h2>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-small-desc text-gray-200 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -839,7 +894,7 @@ const DigitalMarketingCourse = () => {
             Digital marketing brings together creativity, technology, communication and data. Learning these skills can help you explore different career paths, support your own business or prepare to offer marketing services to clients.
           </motion.p>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-small-desc text-gray-300 mb-8 max-w-3xl mx-auto"
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -848,7 +903,7 @@ const DigitalMarketingCourse = () => {
             With 16 learning modules, 100 hours of training, practical projects and exposure to AI-powered tools, BM Academy provides a structured learning path from digital marketing fundamentals to advanced topics.
           </motion.p>
           <motion.p
-            className="text-body md:text-body text-body-mobile text-small-desc text-accent mb-8 font-semibold"
+            className="text-body md:text-body text-body-mobile text-accent mb-8 font-semibold"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -856,14 +911,27 @@ const DigitalMarketingCourse = () => {
           >
             Learn the skills. Practice with projects. Build your portfolio. Prepare for your next opportunity.
           </motion.p>
-          <motion.div
+          <motion.p
+            className="text-body md:text-body text-body-mobile text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4 }}
           >
+            Contact BM Academy today to enquire about the Digital Marketing Course, upcoming batches and online or offline training options.
+          </motion.p>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.5 }}
+            className="flex flex-col sm:flex-row gap-4 justify-center"
+          >
             <Link to="/contact">
-              <Button size="lg">Contact BM Academy</Button>
+              <Button size="lg">Enquire Now</Button>
+            </Link>
+            <Link to="/contact">
+              <Button variant="outline" size="lg">Talk to Our Course Advisor</Button>
             </Link>
           </motion.div>
         </div>
@@ -872,7 +940,7 @@ const DigitalMarketingCourse = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
