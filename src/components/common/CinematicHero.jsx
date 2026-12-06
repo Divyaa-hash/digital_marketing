@@ -39,17 +39,18 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
           className="absolute top-0 left-0 w-full h-full"
           animate={{
             backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
+            opacity: [0.8, 1, 0.8]
           }}
           transition={{
-            duration: 20,
+            duration: 15,
             repeat: Infinity,
             ease: "easeInOut"
           }}
           style={{
             background: `
-              radial-gradient(ellipse at 20% 30%, rgba(138, 92, 246, 0.15) 0%, transparent 50%),
-              radial-gradient(ellipse at 80% 70%, rgba(106, 13, 173, 0.15) 0%, transparent 50%),
-              radial-gradient(ellipse at 50% 50%, rgba(167, 139, 250, 0.1) 0%, transparent 60%)
+              radial-gradient(ellipse at 20% 30%, rgba(138, 92, 246, 0.25) 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 70%, rgba(106, 13, 173, 0.25) 0%, transparent 50%),
+              radial-gradient(ellipse at 50% 50%, rgba(167, 139, 250, 0.2) 0%, transparent 60%)
             `,
             backgroundSize: '200% 200%',
           }}
