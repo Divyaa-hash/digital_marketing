@@ -21,7 +21,7 @@ const Home = () => {
         description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through innovative digital marketing, website development, AI and automation solutions. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities."
       />
 
-      <MovingBackground className="section-padding bg-white">
+      <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose BalaNex?"
@@ -48,7 +48,7 @@ const Home = () => {
             <p className="text-body md:text-body text-body-mobile text-accent">BM Academy – Learn • Build • Grow</p>
           </div>
         </div>
-      </MovingBackground>
+      </section>
 
       <Footer />
     </div>
