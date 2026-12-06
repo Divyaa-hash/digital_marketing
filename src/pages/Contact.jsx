@@ -9,6 +9,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import TiltCard from '../components/common/TiltCard';
 
+
 const Contact = () => {
   return (
     <div className="min-h-screen">

@@ -9,6 +9,7 @@ import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
 
+
 const SEO = () => {
   const services = [
     { title: 'Keyword Research', desc: 'We research the search terms that are relevant to your products and services, considering search intent, competition and business relevance.' },

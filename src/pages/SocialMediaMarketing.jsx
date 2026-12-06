@@ -9,6 +9,7 @@ import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
 
+
 const SocialMediaMarketing = () => {
   const services = [
     { title: 'Instagram Marketing', desc: 'We help create Instagram content such as posts, reels, stories, promotional creatives and informative captions. We also support profile presentation and content planning.' },

@@ -8,7 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import CinematicHero from '../components/common/CinematicHero';
 import TiltCard from '../components/common/TiltCard';
 import MagneticButton from '../components/common/MagneticButton';
-import MovingBackground from '../components/common/MovingBackground';
+
 
 const Home = () => {
   return (

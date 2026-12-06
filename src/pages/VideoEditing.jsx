@@ -9,6 +9,7 @@ import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
 
+
 const VideoEditing = () => {
   const shootingServices = [
     { title: 'Business and Corporate Video Shooting', desc: 'A corporate video gives customers, partners and potential employees a better understanding of your organisation. It can introduce your company, explain your services, present your team or show how your business operates.' },

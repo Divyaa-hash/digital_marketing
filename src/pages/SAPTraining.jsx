@@ -6,6 +6,7 @@ import Footer from '../components/layout/Footer';
 import Button from '../components/common/Button';
 import FAQAccordion from '../components/common/FAQAccordion';
 
+
 const SAPTraining = () => {
   const highlights = [
     { icon: Target, title: 'Module-Focused Learning Paths', desc: 'Choose from FICO, MM, SD, ABAP, HCM and SuccessFactors' },

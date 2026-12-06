@@ -6,6 +6,7 @@ import Footer from '../components/layout/Footer';
 import Button from '../components/common/Button';
 import FAQAccordion from '../components/common/FAQAccordion';
 
+
 const DigitalMarketingCourse = () => {
   const highlights = [
     { icon: Clock, title: '100 Hours of Training', desc: 'Structured learning over 10 weeks' },

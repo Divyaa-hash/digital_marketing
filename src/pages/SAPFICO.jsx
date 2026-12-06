@@ -7,6 +7,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
+
 import { courses } from '../data/courses';
 
 const SAPFICO = () => {

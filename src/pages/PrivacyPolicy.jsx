@@ -3,6 +3,7 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 
+
 const PrivacyPolicy = () => {
   const currentYear = new Date().getFullYear();
 

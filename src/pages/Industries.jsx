@@ -5,6 +5,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
+
 import { industries } from '../data/industries';
 
 const Industries = () => {
