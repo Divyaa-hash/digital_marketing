@@ -108,7 +108,7 @@ const Blog = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto mb-12">
+          <div className="max-w-4xl mx-auto mb-8">
             <div className="relative">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" size={20} />
               <input
@@ -121,7 +121,7 @@ const Blog = () => {
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-3 mb-12 justify-center">
+          <div className="flex flex-wrap gap-3 mb-8 justify-center">
             {categories.map((category) => (
               <button
                 key={category}

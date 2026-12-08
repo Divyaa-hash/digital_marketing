@@ -160,7 +160,7 @@ const GraphicDesign = () => {
             title="Professional Graphic Design Services for Growing Businesses"
             description="Your logo, website, advertisements, social media posts and printed materials all contribute to how customers recognise your brand."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -186,7 +186,7 @@ const GraphicDesign = () => {
             title="Latest Graphic Design Trends in 2026 for Indian Businesses"
             description="Graphic design continues to evolve as customer preferences, digital platforms and creative tools change."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
@@ -211,7 +211,7 @@ const GraphicDesign = () => {
             title="Graphic Design Solutions for Different Industries"
             description="Different industries communicate with customers in different ways."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
@@ -235,7 +235,7 @@ const GraphicDesign = () => {
             subtitle="Locations"
             title="Graphic Design Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             <motion.div
               className="bg-lightBg rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
@@ -279,7 +279,7 @@ const GraphicDesign = () => {
             title="Our Graphic Design Process"
             description="A clear design process helps keep projects organised and reduces confusion during development."
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
@@ -311,7 +311,7 @@ const GraphicDesign = () => {
             title="Why Choose Balanex Technologies for Graphic Design Services?"
             description="Choosing a graphic design partner is about finding a team that understands your business."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {[
               'Custom design solutions',
               'Consistent brand identity',
@@ -343,7 +343,7 @@ const GraphicDesign = () => {
             title="Graphic Design Pricing in India: What Affects the Cost?"
             description="The cost of graphic design services in India depends on the type of design, project complexity, number of creatives and customisation requirements."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <div className="bg-white rounded-xl shadow-lg overflow-hidden">
               <table className="w-full">
                 <thead className="bg-midnight text-white">

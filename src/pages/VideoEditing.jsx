@@ -161,7 +161,7 @@ const VideoEditing = () => {
             subtitle="Shooting Services"
             title="Our Video Shooting and Production Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {shootingServices.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -207,7 +207,7 @@ const VideoEditing = () => {
             subtitle="Editing Services"
             title="Our Professional Video Editing Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {editingServices.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -232,7 +232,7 @@ const VideoEditing = () => {
             subtitle="Video Trends"
             title="Video Content Trends Shaping Businesses in 2026"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend.title}
@@ -257,7 +257,7 @@ const VideoEditing = () => {
             subtitle="Industries"
             title="Video Solutions for Different Industries"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
@@ -281,7 +281,7 @@ const VideoEditing = () => {
             subtitle="Locations"
             title="Video Shooting and Editing Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
@@ -306,7 +306,7 @@ const VideoEditing = () => {
             subtitle="Our Process"
             title="Our Video Production Process"
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}

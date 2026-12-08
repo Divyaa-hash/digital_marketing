@@ -366,7 +366,7 @@ const DigitalMarketingCourse = () => {
             title="Digital Marketing Course Highlights"
             description="Learn important marketing concepts and apply them through practical training."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-8">
             {highlights.map((highlight, index) => (
               <TiltCard key={highlight.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <highlight.icon className="text-accent mb-4" size={32} />
@@ -385,7 +385,7 @@ const DigitalMarketingCourse = () => {
             title="Why Choose BM Academy by BalaNex for Digital Marketing Training?"
             description="Learning digital marketing requires more than understanding definitions and watching demonstrations. You need opportunities to practise, work with marketing tools and understand how different channels support business growth."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
@@ -447,7 +447,7 @@ const DigitalMarketingCourse = () => {
             title="Digital Marketing Course Curriculum"
             description="The course includes 16 modules designed to introduce you to different areas of digital marketing, from website development and SEO to AI automation and career preparation."
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-8">
+          <div className="max-w-4xl mx-auto mt-8 space-y-8">
             {modules.map((module, index) => (
               <motion.div
                 key={module.number}
@@ -487,7 +487,7 @@ const DigitalMarketingCourse = () => {
             title="Course Duration and Training Schedule"
             description="The programme is structured to help learners progress through the curriculum with regular lessons and practical activities."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <div className="bg-lightBg rounded-2xl card-padding overflow-hidden">
               <table className="w-full">
                 <tbody>
@@ -519,7 +519,7 @@ const DigitalMarketingCourse = () => {
             title="How Each Training Session Works"
             description="Each two-hour session balances learning, demonstration and practice."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {[
                 { time: '20 minutes', label: 'Concept explanation' },
@@ -554,7 +554,7 @@ const DigitalMarketingCourse = () => {
             title="Learn with Industry-Relevant Digital Marketing and AI Tools"
             description="Get exposure to tools used across different digital marketing activities."
           />
-          <div className="max-w-4xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="max-w-4xl mx-auto mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               { category: 'AI Assistants', tools: 'ChatGPT, Google Gemini and Claude' },
               { category: 'Website Development', tools: 'WordPress, Elementor and relevant plugins' },
@@ -591,7 +591,7 @@ const DigitalMarketingCourse = () => {
             title="Online and Offline Digital Marketing Classes"
             description="Choose the learning format that works best for your schedule."
           />
-          <div className="max-w-4xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="max-w-4xl mx-auto mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -651,7 +651,7 @@ const DigitalMarketingCourse = () => {
             title="Career Opportunities After a Digital Marketing Course"
             description="Digital marketing includes different specialisations, so you can explore career paths based on the skills you develop and the areas you enjoy."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {[
                 'Digital Marketing Executive',
@@ -693,7 +693,7 @@ const DigitalMarketingCourse = () => {
             title="Who Can Join This Digital Marketing Course?"
             description="This Digital Marketing Course for Beginners is designed for learners from different educational and professional backgrounds."
           />
-          <div className="max-w-4xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="max-w-4xl mx-auto mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               { title: 'College Students', desc: 'Develop practical skills alongside your academic studies.' },
               { title: 'Fresh Graduates', desc: 'Explore digital marketing career opportunities.' },
@@ -791,7 +791,7 @@ const DigitalMarketingCourse = () => {
             subtitle="FAQ"
             title="Frequently Asked Questions"
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <FAQAccordion faqs={faqs} />
           </div>
         </div>

@@ -73,7 +73,7 @@ const CaseStudies = () => {
             title="Digital Marketing Case Studies"
           />
           <motion.div
-            className="prose prose-lg max-w-none mb-12"
+            className="prose prose-lg max-w-none mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -93,7 +93,7 @@ const CaseStudies = () => {
             subtitle="Our Expertise"
             title="What We Do"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-8">
             <TiltCard delay={0} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Search Engine Optimization Projects</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">
@@ -152,7 +152,7 @@ const CaseStudies = () => {
             subtitle="Our Process"
             title="My Digital Marketing Process"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-8">
             <TiltCard delay={0} className="bg-white rounded-xl card-padding shadow-sm">
               <div className="text-accent font-bold text-section-h2 md:text-section-h2-tablet text-section-h2-mobile mb-3">01</div>
               <h4 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">Research & Analysis</h4>
@@ -180,7 +180,7 @@ const CaseStudies = () => {
             title="Explore My Work"
           />
           <motion.div
-            delay={0.5} className="prose prose-lg max-w-none mb-12"
+            delay={0.5} className="prose prose-lg max-w-none mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

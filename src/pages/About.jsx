@@ -45,7 +45,7 @@ const About = () => {
             subtitle="Our Two Divisions"
             title="One Vision. Two Divisions."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
             <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
               <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
@@ -139,7 +139,7 @@ const About = () => {
             title="We don't believe in one-size-fits-all solutions."
             description="Every business has different goals, and every learner has a different starting point. We take the time to understand those needs and focus on steady, meaningful progress."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
             <TiltCard className="bg-white rounded-xl card-padding shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">For Businesses</h4>
               <p className="text-gray-600 text-body md:text-body text-body-mobile font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
@@ -163,7 +163,7 @@ const About = () => {
             subtitle="Our Vision & Mission"
             title="Let's Build Something That Moves You Forward!"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
             <TiltCard className="bg-lightBg rounded-xl card-padding shadow-lg">
               <Eye className="text-accent mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Our Vision</h3>

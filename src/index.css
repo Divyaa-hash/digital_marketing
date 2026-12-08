@@ -56,11 +56,11 @@ html {
   }
 
   .section-padding {
-    @apply py-section-desktop md:py-section-desktop sm:py-section-mobile;
+    @apply py-12 md:py-16;
   }
 
   .card-padding {
-    @apply p-6 md:p-8;
+    @apply p-5 md:p-6;
   }
 }
 

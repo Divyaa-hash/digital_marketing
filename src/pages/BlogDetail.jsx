@@ -277,7 +277,7 @@ const BlogDetail = () => {
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
-            <div className="mt-12 pt-8 border-t border-gray-200">
+            <div className="mt-8 pt-8 border-t border-gray-200">
               <div className="flex items-center justify-between">
                 <Link to="/resources" className="inline-flex items-center text-accent font-medium hover:gap-2 transition-all">
                   <ArrowLeft size={16} className="mr-2" />

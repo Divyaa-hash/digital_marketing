@@ -108,7 +108,7 @@ const SocialMediaMarketing = () => {
             subtitle="Why Social Media"
             title="Why Does Your Business Need Social Media Marketing?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-8">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
@@ -132,7 +132,7 @@ const SocialMediaMarketing = () => {
             subtitle="Our Services"
             title="Our Social Media Marketing Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -157,7 +157,7 @@ const SocialMediaMarketing = () => {
             subtitle="Our Process"
             title="Our Social Media Marketing Process"
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
@@ -188,7 +188,7 @@ const SocialMediaMarketing = () => {
             subtitle="Industries"
             title="Which Businesses Can Benefit?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}

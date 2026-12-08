@@ -118,7 +118,7 @@ const PerformanceMarketing = () => {
             subtitle="Our Services"
             title="Our Lead Generation Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -143,7 +143,7 @@ const PerformanceMarketing = () => {
             subtitle="Industries"
             title="Lead Generation for Different Industries"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
@@ -167,7 +167,7 @@ const PerformanceMarketing = () => {
             subtitle="Our Process"
             title="Our Lead Generation Process"
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}

@@ -5,7 +5,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
 
   return (
     <motion.div
-      className={`text-center mb-12 ${className}`}
+      className={`text-center mb-8 ${className}`}
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
@@ -34,7 +34,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       
       {/* Word-by-word title reveal */}
       <motion.h2
-        className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-4"
+        className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-3"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}

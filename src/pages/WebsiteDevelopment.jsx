@@ -179,7 +179,7 @@ const WebsiteDevelopment = () => {
             title="Build a Professional Website That Helps Your Business Grow"
             description="Customers often search online before choosing a product or service. A professional website helps them understand your business, explore your offerings and find the information they need."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -205,7 +205,7 @@ const WebsiteDevelopment = () => {
             title="What Is Included in Our Website Design and Development Services?"
             description="A useful website needs design, functionality and technical elements working together."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {features.map((feature, index) => (
               <motion.div
                 key={feature.title}
@@ -231,7 +231,7 @@ const WebsiteDevelopment = () => {
             title="Modern Website Design and Development Trends in 2026"
             description="Website technology continues to evolve as customer expectations change."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
@@ -256,7 +256,7 @@ const WebsiteDevelopment = () => {
             title="Website Solutions for Different Industries"
             description="A manufacturing website has different requirements from a school or retail website."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
@@ -280,7 +280,7 @@ const WebsiteDevelopment = () => {
             subtitle="Locations"
             title="Website Design and Development Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             <motion.div
               className="bg-white rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
@@ -324,7 +324,7 @@ const WebsiteDevelopment = () => {
             title="Our Website Design and Development Process"
             description="We follow an organised process to keep website projects clear from planning to launch."
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
@@ -356,7 +356,7 @@ const WebsiteDevelopment = () => {
             title="Why Choose Balanex Technologies for Web Design and Development?"
             description="Choosing a website development partner means finding a team that understands your business requirements."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {[
               'Business-focused planning',
               'Design and development together',
@@ -388,7 +388,7 @@ const WebsiteDevelopment = () => {
             title="Website Design and Development Cost in India"
             description="Website development cost in India depends on the number of pages, design complexity, platform and required functionality."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <div className="bg-lightBg rounded-xl shadow-lg overflow-hidden">
               <table className="w-full">
                 <thead className="bg-midnight text-white">

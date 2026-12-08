@@ -27,7 +27,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
     <section
       ref={containerRef}
       onMouseMove={handleMouseMove}
-      className={`relative min-h-[650px] md:min-h-[720px] flex items-center overflow-hidden ${className}`}
+      className={`relative min-h-[500px] md:min-h-[580px] flex items-center overflow-hidden ${className}`}
       style={{
         background: 'linear-gradient(135deg, #1a1a2e 0%, #2C2C54 25%, #6A0DAD 50%, #2C2C54 75%, #1a1a2e 100%)'
       }}

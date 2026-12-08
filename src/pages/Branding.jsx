@@ -155,7 +155,7 @@ const Branding = () => {
             subtitle="Our Services"
             title="Our Branding Services for Businesses"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
               <motion.div
                 key={service.title}
@@ -214,7 +214,7 @@ const Branding = () => {
             subtitle="Branding Trends"
             title="Branding Trends Shaping Indian Businesses in 2026"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {trends.map((trend, index) => (
               <motion.div
                 key={trend.title}
@@ -239,7 +239,7 @@ const Branding = () => {
             subtitle="Industries"
             title="Branding Solutions for Different Industries"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
@@ -263,7 +263,7 @@ const Branding = () => {
             subtitle="Locations"
             title="Branding Services in Kallakurichi, Chennai and Coimbatore"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
@@ -288,7 +288,7 @@ const Branding = () => {
             subtitle="Our Process"
             title="Our Branding Process: From Business Idea to Brand Identity"
           />
-          <div className="max-w-4xl mx-auto mt-12 space-y-6">
+          <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
@@ -319,7 +319,7 @@ const Branding = () => {
             subtitle="Consistent Branding"
             title="Why Is Consistent Branding Important for Business Growth?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-8">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}

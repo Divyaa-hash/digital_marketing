@@ -276,7 +276,7 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -305,7 +305,7 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -342,7 +342,7 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text course-sub-h3 md:text-course-sub-h3-tablet text-course-sub-h3-mobile font-bold text-midnight text-center mb-12"
+            className="text course-sub-h3 md:text-course-sub-h3-tablet text-course-sub-h3-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -389,7 +389,7 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -452,14 +452,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Explore Our SAP Training Courses
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             BM Academy offers different SAP learning paths to help you specialise in a particular business function or technical area. Explore the available modules, understand their applications and select the course that matches your education and career interests.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
@@ -501,14 +501,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             More SAP Courses
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Along with our core SAP training programmes, BM Academy provides additional learning options for learners interested in production, warehouse operations, technical administration, cloud development and business analytics.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
@@ -536,14 +536,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Which SAP Module Should You Choose?
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Not sure which SAP course is right for your career? Start by understanding the type of work involved in each module.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
@@ -578,17 +578,17 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Our SAP Training Methodology
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Learning SAP requires more than understanding definitions and module features. You should become familiar with system navigation, business processes and practical activities.
           </p>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Our training methodology combines concept explanations, trainer demonstrations, guided practice and module-based assignments.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
@@ -613,14 +613,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Sample SAP Training Projects
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Practical projects help learners connect SAP concepts with business requirements. The following are sample project areas that can be included in module-based training.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
@@ -665,14 +665,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Who Can Join Our SAP Courses?
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Our SAP courses in Chennai are designed for learners from different educational and professional backgrounds.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
@@ -699,14 +699,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             Online and Offline SAP Training
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             Choose a training mode that fits your schedule and learning preference. Both options focus on trainer-led learning and practical understanding.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto">
@@ -754,14 +754,14 @@ const SAPTraining = () => {
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             ECC vs S/4HANA: What Should SAP Learners Know?
           </motion.h2>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12">
+          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-8">
             SAP ECC and SAP S/4HANA are enterprise software platforms used to manage business operations. Understanding their differences helps learners recognise how SAP technology has evolved.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
@@ -804,7 +804,7 @@ const SAPTraining = () => {
       <section className="section-padding bg-white">
         <div className="container-custom">
           <motion.h2
-            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-12"
+            className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

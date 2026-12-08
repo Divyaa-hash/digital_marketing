@@ -29,7 +29,7 @@ const Home = () => {
             title="One Vision. Two Divisions. One Destination: Growth."
             description="BalaNex Technologies – Innovate • Automate • Elevate"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-8">
             {[
               { icon: Sparkles, title: 'Two Specialized Divisions', desc: 'Business solutions and professional education under one brand.' },
               { icon: Zap, title: 'Innovation & Technology', desc: 'Modern technologies, AI tools and automation solutions.' },
@@ -43,7 +43,7 @@ const Home = () => {
               </TiltCard>
             ))}
           </div>
-          <div className="text-center mt-12">
+          <div className="text-center mt-8">
             <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
             <p className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-accent mt-3 tracking-wide">BALANEX TECHNOLOGIES – Innovate • Automate • Elevate</p>
             <p className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-secondary mt-2 tracking-wide">BM Academy by BalaNex – Learn • Build • Grow</p>

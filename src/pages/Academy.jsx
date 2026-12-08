@@ -37,7 +37,7 @@ const Academy = () => {
             title="Practical Learning for Real Careers"
             description="BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace through practical knowledge, hands-on projects and career guidance."
           />
-          <div className="max-w-4xl mx-auto mt-12">
+          <div className="max-w-4xl mx-auto mt-8">
             <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
@@ -62,7 +62,7 @@ const Academy = () => {
             title="Training Programs for Everyone"
             description="Our courses are designed for learners from different educational and professional backgrounds."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-8">
             {[
               { icon: '🎓', title: 'College Students', desc: 'Develop practical skills alongside your academic studies to strengthen your resume.' },
               { icon: '📚', title: 'Fresh Graduates', desc: 'Explore career opportunities in digital marketing and SAP with industry-ready training.' },

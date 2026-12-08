@@ -29,7 +29,7 @@ const Industries = () => {
             subtitle="Industry-Focused Digital Marketing Strategies for Business Growth"
             title="Industries We Serve"
           />
-          <div className="prose prose-lg max-w-none mb-12">
+          <div className="prose prose-lg max-w-none mb-8">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Every industry has its own audience, competition, customer behaviour, and marketing challenges. A strategy that works for an online store may not be suitable for a healthcare business or a real estate company. Successful digital marketing requires an understanding of how customers search, compare, interact, and make decisions within each industry.
             </p>
@@ -45,7 +45,7 @@ const Industries = () => {
             subtitle="Industry Solutions"
             title="Digital Marketing for Businesses"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-8">
             {industries.map((industry, index) => {
               const Icon = industry.icon;
               return (
@@ -63,7 +63,7 @@ const Industries = () => {
           </div>
 
           <motion.div
-            variant="fadeUp" delay={0.3} className="prose prose-lg max-w-none mb-12"
+            variant="fadeUp" delay={0.3} className="prose prose-lg max-w-none mb-8"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

@@ -31,7 +31,7 @@ const Contact = () => {
             subtitle="Let's Connect and Grow Your Digital Presence"
             title="Contact Us"
           />
-          <div className="prose prose-lg max-w-none mb-12">
+          <div className="prose prose-lg max-w-none mb-8">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Looking to improve your website's search visibility, build a stronger social media presence, or develop a digital marketing strategy for your business?
             </p>
@@ -44,7 +44,7 @@ const Contact = () => {
             subtitle="Our Services"
             title="How Can We Help You?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mb-8">
             <TiltCard delay={0} className="bg-lightBg rounded-xl card-padding">
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Search Engine Optimization</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
@@ -75,7 +75,7 @@ const Contact = () => {
             subtitle="Get In Touch"
             title="Tell Us About Your Project"
           />
-          <div className="prose prose-lg max-w-none mb-12">
+          <div className="prose prose-lg max-w-none mb-8">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Have a project idea, business requirement, or digital marketing challenge? Share the details using our contact form. Providing information about your business, goals, and services required will help us understand your needs better.
             </p>
