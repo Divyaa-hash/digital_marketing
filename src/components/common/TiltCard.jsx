@@ -1,8 +1,10 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 
-const TiltCard = ({ children, className = '', intensity = 20, delay = 0 }) => {
+const TiltCard = ({ children, className = '', intensity = 20, delay = 0, selectable = false }) => {
   const ref = useRef(null);
+  const [isSelected, setIsSelected] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
   
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -20,17 +22,30 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0 }) => {
   const handleMouseLeave = () => {
     x.set(0);
     y.set(0);
+    setIsHovered(false);
   };
 
-  const rotateX = useTransform(x, [-1, 1], [-15, 15]);
-  const rotateY = useTransform(y, [-1, 1], [15, -15]);
+  const handleMouseEnter = () => {
+    setIsHovered(true);
+  };
+
+  const handleClick = () => {
+    if (selectable) {
+      setIsSelected(!isSelected);
+    }
+  };
+
+  const rotateX = useTransform(x, [-1, 1], [-8, 8]);
+  const rotateY = useTransform(y, [-1, 1], [8, -8]);
 
   return (
     <motion.div
       ref={ref}
-      className={`relative ${className}`}
+      className={`relative cursor-pointer ${className}`}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
+      onMouseEnter={handleMouseEnter}
+      onClick={handleClick}
       style={{
         transformStyle: 'preserve-3d',
         rotateX,
@@ -40,9 +55,64 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0 }) => {
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, margin: "-100px", amount: 0.3 }}
       transition={{ delay, duration: 0.5, ease: "easeOut" }}
-      whileHover={{ scale: 1.02 }}
+      whileHover={{ 
+        scale: 1.03,
+        boxShadow: isHovered || isSelected ? '0 20px 40px rgba(139, 92, 246, 0.3)' : '0 10px 30px rgba(0, 0, 0, 0.1)'
+      }}
+      animate={{
+        background: isSelected 
+          ? 'linear-gradient(135deg, #6A0DAD 0%, #8B5CF6 50%, #A78BFA 100%)'
+          : isHovered
+          ? 'linear-gradient(135deg, #F7F8FC 0%, #E8EAF0 100%)'
+          : '',
+        borderColor: isSelected ? '#8B5CF6' : isHovered ? '#8B5CF6' : 'transparent',
+        borderWidth: isSelected || isHovered ? '2px' : '0px',
+        borderStyle: 'solid'
+      }}
+      transition={{
+        duration: 0.3,
+        ease: "easeInOut"
+      }}
     >
-      {children}
+      {/* Purple glow effect */}
+      {(isHovered || isSelected) && (
+        <motion.div
+          className="absolute inset-0 rounded-inherit pointer-events-none"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 0.6 }}
+          exit={{ opacity: 0 }}
+          style={{
+            background: 'radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(139, 92, 246, 0.15) 0%, transparent 70%)'
+          }}
+        />
+      )}
+
+      {/* Animated gradient sweep */}
+      {(isHovered || isSelected) && (
+        <motion.div
+          className="absolute inset-0 rounded-inherit pointer-events-none overflow-hidden"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 0.3 }}
+          exit={{ opacity: 0 }}
+        >
+          <motion.div
+            className="absolute inset-0 bg-gradient-to-r from-transparent via-purple-500/20 to-transparent"
+            animate={{ x: ['-100%', '200%'] }}
+            transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
+          />
+        </motion.div>
+      )}
+
+      {/* Content wrapper for color transitions */}
+      <motion.div
+        className="relative z-10 h-full"
+        animate={{
+          color: isSelected ? '#ffffff' : isHovered ? '#6A0DAD' : 'inherit'
+        }}
+        transition={{ duration: 0.3 }}
+      >
+        {children}
+      </motion.div>
     </motion.div>
   );
 };
