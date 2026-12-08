@@ -3,7 +3,7 @@ import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
-const CinematicHero = ({ title, subtitle, description, className = '' }) => {
+const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '' }) => {
   const containerRef = useRef(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { scrollY } = useScroll();
@@ -150,7 +150,7 @@ const CinematicHero = ({ title, subtitle, description, className = '' }) => {
           {/* Kinetic Typography - Subtitle */}
           {subtitle && (
             <motion.p
-              className="text-lightAccent font-bold text-label uppercase tracking-[0.3em] mb-6"
+              className={`text-lightAccent font-bold text-label uppercase tracking-[0.3em] mb-6 ${subtitleClassName}`}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.8, type: "spring" }}

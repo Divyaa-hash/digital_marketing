@@ -18,6 +18,7 @@ const Home = () => {
       <CinematicHero
         title="INNOVATE • AUTOMATE • ELEVATE"
         subtitle="BALANEX TECHNOLOGIES"
+        subtitleClassName="text-2xl md:text-3xl font-bold tracking-widest"
         description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through innovative digital marketing, website development, AI and automation solutions. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities."
       />
 
@@ -44,8 +45,8 @@ const Home = () => {
           </div>
           <div className="text-center mt-12">
             <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight">One Vision. Two Divisions. One Destination: Growth.</p>
-            <p className="text-body md:text-body text-body-mobile text-accent mt-2">BalaNex Technologies – Innovate • Automate • Elevate</p>
-            <p className="text-body md:text-body text-body-mobile text-accent">BM Academy – Learn • Build • Grow</p>
+            <p className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-accent mt-3 tracking-wide">BALANEX TECHNOLOGIES – Innovate • Automate • Elevate</p>
+            <p className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-secondary mt-2 tracking-wide">BM Academy by BalaNex – Learn • Build • Grow</p>
           </div>
         </div>
       </section>
