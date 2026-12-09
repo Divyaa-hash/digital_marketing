@@ -97,7 +97,7 @@ const About = () => {
             title="Balamurugan M. - Founder & Managing Director"
           />
           <div className="max-w-4xl mx-auto">
-            <motion.div
+            <TiltCard
               className="bg-lightBg rounded-2xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
