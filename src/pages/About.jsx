@@ -127,7 +127,7 @@ const About = () => {
                   </p>
                 </div>
               </div>
-            </motion.div>
+            </TiltCard>
           </div>
         </div>
       </section>
