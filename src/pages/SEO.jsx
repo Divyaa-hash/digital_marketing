@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 
 
 const SEO = () => {
@@ -125,18 +126,15 @@ const SEO = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
-              <motion.div
+              <TiltCard
                 key={service.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <Search className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-sm">{service.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -174,13 +172,10 @@ const SEO = () => {
           />
           <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
-              <motion.div
+              <TiltCard
                 key={item.step}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
@@ -191,7 +186,7 @@ const SEO = () => {
                     <p className="text-gray-600 text-sm">{item.desc}</p>
                   </div>
                 </div>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
