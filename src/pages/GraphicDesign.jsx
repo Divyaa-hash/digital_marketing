@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 
 
 const GraphicDesign = () => {
@@ -190,7 +191,7 @@ const GraphicDesign = () => {
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
-                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-lightBg rounded-xl card-padding"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
