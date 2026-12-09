@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 
 
 const VideoEditing = () => {
