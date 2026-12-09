@@ -182,18 +182,15 @@ const WebsiteDevelopment = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
-              <motion.div
+              <TiltCard
                 key={service.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-white rounded-xl card-padding shadow-lg"
               >
                 <service.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-sm">{service.description}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -208,18 +205,15 @@ const WebsiteDevelopment = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {features.map((feature, index) => (
-              <motion.div
+              <TiltCard
                 key={feature.title}
-                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding"
               >
                 <feature.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{feature.title}</h3>
                 <p className="text-gray-600 text-sm">{feature.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -234,17 +228,14 @@ const WebsiteDevelopment = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {trends.map((trend, index) => (
-              <motion.div
+              <TiltCard
                 key={trend}
-                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-white rounded-xl card-padding"
               >
                 <TrendingUp className="text-accent mb-3" size={24} />
                 <h3 className="font-semibold text-midnight">{trend}</h3>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -259,17 +250,14 @@ const WebsiteDevelopment = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
             {industries.map((industry, index) => (
-              <motion.div
+              <TiltCard
                 key={industry}
-                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding"
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
                 <h3 className="font-semibold text-midnight">{industry}</h3>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -282,38 +270,21 @@ const WebsiteDevelopment = () => {
             title="Website Design and Development Services in Kallakurichi, Chennai and Coimbatore"
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
-            <motion.div
-              className="bg-white rounded-xl card-padding"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
+            <TiltCard className="bg-white rounded-xl card-padding">
               <MapPin className="text-accent mb-4" size={32} />
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Kallakurichi</h3>
               <p className="text-gray-600 text-sm">Businesses in Kallakurichi need a clear online presence. We help with business websites, rice mill and manufacturing websites, educational institution websites, clinic websites, product catalogues and e-commerce platforms.</p>
-            </motion.div>
-            <motion.div
-              className="bg-white rounded-xl card-padding"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-            >
+            </TiltCard>
+            <TiltCard delay={0.2} className="bg-white rounded-xl card-padding">
               <MapPin className="text-accent mb-4" size={32} />
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Chennai</h3>
               <p className="text-gray-600 text-sm">Businesses in Chennai across technology, healthcare, education, manufacturing and professional services need websites. We support corporate websites, IT company websites, healthcare and educational websites, e-commerce platforms and landing pages.</p>
-            </motion.div>
-            <motion.div
-              className="bg-white rounded-xl card-padding"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.4 }}
-            >
+            </TiltCard>
+            <TiltCard delay={0.4} className="bg-white rounded-xl card-padding">
               <MapPin className="text-accent mb-4" size={32} />
               <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Coimbatore</h3>
               <p className="text-gray-600 text-sm">Coimbatore has businesses across manufacturing, engineering, textiles, education, healthcare and retail. We plan manufacturing websites, textile business websites, product catalogues, educational websites and e-commerce platforms.</p>
-            </motion.div>
+            </TiltCard>
           </div>
         </div>
       </section>
@@ -327,13 +298,10 @@ const WebsiteDevelopment = () => {
           />
           <div className="max-w-4xl mx-auto mt-8 space-y-6">
             {process.map((item, index) => (
-              <motion.div
+              <TiltCard
                 key={item.step}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
@@ -344,7 +312,7 @@ const WebsiteDevelopment = () => {
                     <p className="text-gray-600 text-sm">{item.desc}</p>
                   </div>
                 </div>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
