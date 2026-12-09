@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
 import Button from '../components/common/Button';
+import TiltCard from '../components/common/TiltCard';
 
 
 const Branding = () => {
@@ -157,18 +158,15 @@ const Branding = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {services.map((service, index) => (
-              <motion.div
+              <TiltCard
                 key={service.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <Sparkles className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
                 <p className="text-gray-600 text-sm">{service.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
@@ -216,18 +214,15 @@ const Branding = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {trends.map((trend, index) => (
-              <motion.div
+              <TiltCard
                 key={trend.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <TrendingUp className="text-accent mb-4" size={32} />
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{trend.title}</h3>
                 <p className="text-gray-600 text-sm">{trend.desc}</p>
-              </motion.div>
+              </TiltCard>
             ))}
           </div>
         </div>
