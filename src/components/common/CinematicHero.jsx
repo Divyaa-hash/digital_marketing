@@ -3,7 +3,7 @@ import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
-const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', heroImage = null }) => {
+const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { scrollY } = useScroll();
@@ -32,8 +32,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
         background: 'linear-gradient(135deg, #1a1a2e 0%, #2C2C54 25%, #6A0DAD 50%, #2C2C54 75%, #1a1a2e 100%)'
       }}
     >
-      {/* Hero Image Background */}
-      {heroImage && (
+      {/* Hero Image Background for center layout */}
+      {heroImage && heroLayout === 'center' && (
         <div className="absolute inset-0 overflow-hidden">
           <img
             src={heroImage}
@@ -155,12 +155,129 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
       />
 
       <div className="container-custom relative z-10 py-16 md:py-20">
-        <motion.div
-          className="max-w-4xl mx-auto text-center"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1 }}
-        >
+        {heroLayout === 'side' ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            {/* Left Side - Content */}
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 1 }}
+            >
+              {/* Kinetic Typography - Subtitle */}
+              {subtitle && (
+                <motion.p
+                  className={`text-lightAccent font-bold text-label uppercase tracking-[0.3em] mb-6 ${subtitleClassName}`}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.2, duration: 0.8, type: "spring" }}
+                >
+                  {subtitle}
+                </motion.p>
+              )}
+
+              {/* Kinetic Typography - Main Heading with word reveal */}
+              <motion.h1
+                className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.4, duration: 0.5 }}
+              >
+                {titleWords.map((word, wordIndex) => (
+                  <motion.span
+                    key={wordIndex}
+                    className="inline-block mr-3"
+                    initial={{ opacity: 0, y: 40, rotateX: -15 }}
+                    animate={{ opacity: 1, y: 0, rotateX: 0 }}
+                    transition={{
+                      delay: 0.5 + wordIndex * 0.15,
+                      duration: 0.8,
+                      type: "spring",
+                      stiffness: 100,
+                      damping: 15
+                    }}
+                  >
+                    {word}
+                  </motion.span>
+                ))}
+              </motion.h1>
+
+              {/* Description with smooth reveal */}
+              {description && (
+                <motion.p
+                  className="text-body md:text-body text-body-mobile text-gray-200 leading-relaxed mb-8"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 1.2, duration: 0.8 }}
+                >
+                  {description}
+                </motion.p>
+              )}
+
+              {/* Premium Button Interactions */}
+              <motion.div
+                className="flex flex-col sm:flex-row gap-4"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 1.5, duration: 0.8 }}
+              >
+                <Link to="/contact">
+                  <motion.button
+                    className="group relative px-8 py-4 bg-gradient-to-r from-accent to-secondary text-white font-semibold rounded-lg overflow-hidden"
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.98 }}
+                  >
+                    <span className="relative z-10 flex items-center gap-2">
+                      Get Started
+                      <motion.span
+                        animate={{ x: [0, 5, 0] }}
+                        transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
+                      >
+                        <ArrowRight size={18} />
+                      </motion.span>
+                    </span>
+                    <motion.div
+                      className="absolute inset-0 bg-gradient-to-r from-lightAccent to-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                    />
+                  </motion.button>
+                </Link>
+                <Link to="/about">
+                  <motion.button
+                    className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-all duration-300"
+                    whileHover={{ scale: 1.05, borderColor: 'rgba(255,255,255,0.5)' }}
+                    whileTap={{ scale: 0.98 }}
+                  >
+                    Learn More
+                  </motion.button>
+                </Link>
+              </motion.div>
+            </motion.div>
+
+            {/* Right Side - Hero Image */}
+            <motion.div
+              className="relative"
+              initial={{ opacity: 0, x: 50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 1, delay: 0.3 }}
+            >
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                <img
+                  src={heroImage}
+                  alt="Hero"
+                  className="w-full h-auto object-cover"
+                  style={{ maxHeight: '500px' }}
+                />
+                {/* Subtle purple overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
+              </div>
+            </motion.div>
+          </div>
+        ) : (
+          <motion.div
+            className="max-w-4xl mx-auto text-center"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1 }}
+          >
           {/* Kinetic Typography - Subtitle */}
           {subtitle && (
             <motion.p
@@ -263,6 +380,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
             </Link>
           </motion.div>
         </motion.div>
+        )}
       </div>
     </section>
   );
