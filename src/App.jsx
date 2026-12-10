@@ -29,6 +29,14 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsConditions = lazy(() => import('./pages/TermsConditions'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
+// Prefetch commonly visited pages
+const prefetchCommonPages = () => {
+  void import('./pages/About');
+  void import('./pages/Services');
+  void import('./pages/Contact');
+  void import('./pages/Academy');
+};
+
 const PageWrapper = ({ children }) => {
   const location = useLocation();
 
@@ -53,8 +61,16 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowLoading(false);
-    }, 2500);
+    }, 1500);
     return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    // Prefetch commonly visited pages after initial load
+    const prefetchTimer = setTimeout(() => {
+      prefetchCommonPages();
+    }, 2000);
+    return () => clearTimeout(prefetchTimer);
   }, []);
 
   return (
