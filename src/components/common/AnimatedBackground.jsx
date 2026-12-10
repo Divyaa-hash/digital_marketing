@@ -27,7 +27,8 @@ const AnimatedBackground = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [prefersReducedMotion]);
 
-  const parallaxOffset = prefersReducedMotion ? 0 : scrollY * 0.3;
+  const parallaxOffset = prefersReducedMotion ? 0 : scrollY * 0.5;
+  const parallaxX = prefersReducedMotion ? 0 : scrollY * 0.1;
 
   return (
     <div
@@ -46,7 +47,7 @@ const AnimatedBackground = () => {
           backgroundSize: 'cover',
           transform: prefersReducedMotion
             ? 'none'
-            : `translateY(${parallaxOffset}px)`,
+            : `translateY(${parallaxOffset}px) translateX(${parallaxX}px)`,
         }}
         animate={
           prefersReducedMotion

@@ -64,8 +64,6 @@ const CaseStudies = () => {
         title="Digital Marketing Case Studies"
         subtitle="SEO & Marketing Portfolio"
         description="Explore digital marketing projects featuring SEO strategy, website optimization, social media marketing, content creation, and digital campaign planning."
-        heroImage="/images/hero-digital-marketing-team.jpg"
-        heroLayout="side"
       />
 
       <section className="section-padding bg-white">
