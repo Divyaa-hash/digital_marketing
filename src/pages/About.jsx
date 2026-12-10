@@ -53,6 +53,7 @@ const About = () => {
                 <img
                   src="/images/balanex-logo-official.png"
                   alt="BalaNex Technologies Logo"
+                  loading="lazy"
                   className="h-20 w-auto mb-4"
                 />
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
@@ -79,6 +80,7 @@ const About = () => {
                 <img
                   src="/images/bm-academy-logo-official.png"
                   alt="BM Academy Logo"
+                  loading="lazy"
                   className="h-20 w-auto mb-4"
                 />
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>

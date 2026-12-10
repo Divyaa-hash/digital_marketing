@@ -263,6 +263,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 <img
                   src={heroImage}
                   alt="Hero"
+                  loading="eager"
                   className="w-full h-auto object-cover"
                   style={{ maxHeight: '500px' }}
                 />

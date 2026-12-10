@@ -49,6 +49,7 @@ const Academy = () => {
               <img
                 src="/images/bm-academy-logo-official.png"
                 alt="BM Academy Logo"
+                loading="lazy"
                 className="h-24 w-auto mb-6"
               />
             </motion.div>
@@ -112,6 +113,7 @@ const Academy = () => {
                   <img
                     src={course.image}
                     alt={course.title}
+                    loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 to-transparent"></div>

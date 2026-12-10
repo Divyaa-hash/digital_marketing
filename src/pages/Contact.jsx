@@ -125,6 +125,7 @@ const Contact = () => {
                 <img
                   src="/images/whatsapp-contact.jpeg"
                   alt="WhatsApp Contact"
+                  loading="lazy"
                   className="w-full h-auto object-cover"
                 />
               </motion.div>
