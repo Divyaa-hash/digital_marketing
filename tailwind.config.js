@@ -20,21 +20,21 @@ export default {
       },
       fontSize: {
         // Custom font sizes for responsive typography
-        'hero-h1': ['56px', { lineHeight: '1.15', letterSpacing: '-0.02em' }],
-        'hero-h1-tablet': ['48px', { lineHeight: '1.2', letterSpacing: '-0.015em' }],
-        'hero-h1-mobile': ['36px', { lineHeight: '1.25', letterSpacing: '-0.01em' }],
+        'hero-h1': ['42px', { lineHeight: '1.2', letterSpacing: '-0.015em' }],
+        'hero-h1-tablet': ['36px', { lineHeight: '1.25', letterSpacing: '-0.01em' }],
+        'hero-h1-mobile': ['28px', { lineHeight: '1.3', letterSpacing: '-0.005em' }],
 
-        'section-h2': ['42px', { lineHeight: '1.25', letterSpacing: '-0.015em' }],
-        'section-h2-tablet': ['36px', { lineHeight: '1.3', letterSpacing: '-0.01em' }],
-        'section-h2-mobile': ['30px', { lineHeight: '1.35', letterSpacing: '-0.005em' }],
+        'section-h2': ['36px', { lineHeight: '1.3', letterSpacing: '-0.01em' }],
+        'section-h2-tablet': ['30px', { lineHeight: '1.35', letterSpacing: '-0.005em' }],
+        'section-h2-mobile': ['26px', { lineHeight: '1.4', letterSpacing: '0em' }],
 
-        'sub-h3': ['28px', { lineHeight: '1.35', letterSpacing: '-0.01em' }],
-        'sub-h3-tablet': ['24px', { lineHeight: '1.4', letterSpacing: '-0.005em' }],
-        'sub-h3-mobile': ['22px', { lineHeight: '1.45', letterSpacing: '0em' }],
+        'sub-h3': ['24px', { lineHeight: '1.4', letterSpacing: '-0.005em' }],
+        'sub-h3-tablet': ['22px', { lineHeight: '1.45', letterSpacing: '0em' }],
+        'sub-h3-mobile': ['20px', { lineHeight: '1.5', letterSpacing: '0em' }],
 
-        'card-h4': ['22px', { lineHeight: '1.45', letterSpacing: '0em' }],
-        'card-h4-tablet': ['20px', { lineHeight: '1.5', letterSpacing: '0em' }],
-        'card-h4-mobile': ['20px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        'card-h4': ['20px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        'card-h4-tablet': ['18px', { lineHeight: '1.5', letterSpacing: '0em' }],
+        'card-h4-mobile': ['18px', { lineHeight: '1.5', letterSpacing: '0em' }],
 
         'body': ['16px', { lineHeight: '1.75', letterSpacing: '0em' }],
         'body-mobile': ['15px', { lineHeight: '1.7', letterSpacing: '0em' }],
