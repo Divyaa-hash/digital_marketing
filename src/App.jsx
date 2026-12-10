@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect, lazy, Suspense } from 'react';
 import LoadingScreen from './components/common/LoadingScreen';
 import CustomCursor from './components/common/CustomCursor';
+import AnimatedBackground from './components/common/AnimatedBackground';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -75,6 +76,7 @@ function App() {
 
   return (
     <HelmetProvider>
+      <AnimatedBackground />
       <Router>
         <CustomCursor />
         {showLoading && <LoadingScreen />}

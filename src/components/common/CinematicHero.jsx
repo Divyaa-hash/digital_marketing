@@ -29,7 +29,9 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
       onMouseMove={handleMouseMove}
       className={`relative min-h-[500px] md:min-h-[580px] flex items-center overflow-hidden ${className}`}
       style={{
-        background: 'linear-gradient(135deg, #1a1a2e 0%, #2C2C54 25%, #6A0DAD 50%, #2C2C54 75%, #1a1a2e 100%)'
+        background: heroImage && heroLayout === 'center'
+          ? 'linear-gradient(135deg, #1a1a2e 0%, #2C2C54 25%, #6A0DAD 50%, #2C2C54 75%, #1a1a2e 100%)'
+          : 'transparent'
       }}
     >
       {/* Hero Image Background for center layout */}
@@ -44,6 +46,11 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
           {/* Dark overlay for text readability */}
           <div className="absolute inset-0 bg-gradient-to-br from-midnight/90 via-secondary/80 to-accent/90" />
         </div>
+      )}
+
+      {/* Subtle overlay for text readability when no hero image */}
+      {!heroImage && (
+        <div className="absolute inset-0 bg-gradient-to-br from-midnight/60 via-secondary/40 to-midnight/60" />
       )}
 
       {/* Dynamic Aurora Background */}
