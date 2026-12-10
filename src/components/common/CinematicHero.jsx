@@ -156,7 +156,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
       <div className="container-custom relative z-10 py-20 md:py-24">
         {heroLayout === 'side' ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             {/* Left Side - Content */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
@@ -166,7 +166,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               {/* Kinetic Typography - Subtitle */}
               {subtitle && (
                 <motion.p
-                  className={`text-lightAccent font-bold text-lg md:text-xl uppercase tracking-[0.2em] mb-4 ${subtitleClassName}`}
+                  className={`text-lightAccent font-bold text-label uppercase tracking-[0.3em] mb-6 ${subtitleClassName}`}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.8, type: "spring" }}
@@ -177,7 +177,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
               {/* Kinetic Typography - Main Heading with word reveal */}
               <motion.h1
-                className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6 leading-tight"
+                className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.5 }}
@@ -204,7 +204,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               {/* Description with smooth reveal */}
               {description && (
                 <motion.p
-                  className="text-body md:text-body text-body-mobile text-gray-200 leading-relaxed mb-6"
+                  className="text-body md:text-body text-body-mobile text-gray-200 leading-relaxed mb-8"
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 1.2, duration: 0.8 }}
@@ -265,7 +265,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   alt="Hero"
                   loading="eager"
                   className="w-full h-auto object-cover"
-                  style={{ maxHeight: '450px' }}
+                  style={{ maxHeight: '500px' }}
                 />
                 {/* Subtle purple overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
