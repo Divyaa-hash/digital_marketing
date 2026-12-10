@@ -104,6 +104,8 @@ const Blog = () => {
         title="Ideas and Insights for the Digital World"
         subtitle="Blog"
         description="Stay updated with the latest trends, tips, and insights in digital marketing, technology, and business growth."
+        heroImage="/images/hero-digital-marketing-team.jpg"
+        heroLayout="side"
       />
 
       <section className="section-padding bg-white">

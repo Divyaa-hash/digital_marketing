@@ -17,6 +17,8 @@ const Services = () => {
         title="Our Services"
         subtitle="What We Do"
         description="Comprehensive digital solutions designed to help your business thrive in the modern digital landscape."
+        heroImage="/images/hero-digital-marketing-team.jpg"
+        heroLayout="side"
       />
 
       <section className="section-padding bg-white">
