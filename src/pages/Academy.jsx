@@ -39,6 +39,18 @@ const Academy = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
+              className="flex flex-col items-center text-center mb-8"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <img
+                src="/images/bm-academy-logo-official.png"
+                alt="BM Academy Logo"
+                className="h-24 w-auto mb-6"
+              />
+            </motion.div>
+            <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

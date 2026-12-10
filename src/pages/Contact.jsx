@@ -112,6 +112,20 @@ const Contact = () => {
                   </div>
                 </div>
               </div>
+
+              {/* WhatsApp Contact Image */}
+              <motion.div
+                className="rounded-xl overflow-hidden shadow-lg"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+              >
+                <img
+                  src="/images/whatsapp-contact.jpeg"
+                  alt="WhatsApp Contact"
+                  className="w-full h-auto object-cover"
+                />
+              </motion.div>
             </div>
 
             <EnquiryForm title="Send Your Enquiry" />

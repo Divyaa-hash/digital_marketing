@@ -47,8 +47,15 @@ const About = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
             <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
-              <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
+              <div className="flex flex-col items-center text-center mb-4">
+                <img
+                  src="/images/balanex-logo-official.png"
+                  alt="BalaNex Technologies Logo"
+                  className="h-20 w-auto mb-4"
+                />
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
+                <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
+              </div>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
                 From marketing and website development to AI solutions and automation, we focus on understanding each business's needs and finding practical ways to help it grow.
@@ -66,8 +73,15 @@ const About = () => {
               </div>
             </TiltCard>
             <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
-              <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Practical Learning & Career Development</p>
+              <div className="flex flex-col items-center text-center mb-4">
+                <img
+                  src="/images/bm-academy-logo-official.png"
+                  alt="BM Academy Logo"
+                  className="h-20 w-auto mb-4"
+                />
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
+                <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Practical Learning & Career Development</p>
+              </div>
               <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
                 BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
                 We believe learning becomes more valuable when people get the chance to practise what they learn. That's why our focus goes beyond theory, with an emphasis on practical knowledge, hands-on projects and career guidance.
