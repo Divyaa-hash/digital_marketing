@@ -20,6 +20,7 @@ const Home = () => {
         subtitle="BALANEX TECHNOLOGIES"
         subtitleClassName="text-2xl md:text-3xl font-bold tracking-widest"
         description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through innovative digital marketing, website development, AI and automation solutions. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities."
+        heroImage="/images/hero-digital-marketing-team.jpg"
       />
 
       <section className="section-padding bg-white">

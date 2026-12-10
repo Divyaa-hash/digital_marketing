@@ -3,7 +3,7 @@ import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
-const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '' }) => {
+const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', heroImage = null }) => {
   const containerRef = useRef(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { scrollY } = useScroll();
@@ -32,8 +32,22 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
         background: 'linear-gradient(135deg, #1a1a2e 0%, #2C2C54 25%, #6A0DAD 50%, #2C2C54 75%, #1a1a2e 100%)'
       }}
     >
+      {/* Hero Image Background */}
+      {heroImage && (
+        <div className="absolute inset-0 overflow-hidden">
+          <img
+            src={heroImage}
+            alt="Hero Background"
+            className="w-full h-full object-cover"
+            style={{ objectPosition: 'center center' }}
+          />
+          {/* Dark overlay for text readability */}
+          <div className="absolute inset-0 bg-gradient-to-br from-midnight/90 via-secondary/80 to-accent/90" />
+        </div>
+      )}
+
       {/* Dynamic Aurora Background */}
-      <div className="absolute inset-0 overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden z-10">
         {/* Layered aurora gradients */}
         <motion.div
           className="absolute top-0 left-0 w-full h-full"
