@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import TextReveal from './TextReveal';
 
-const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', heroImage = null, heroLayout = 'center' }) => {
+const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', titleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const { scrollY } = useScroll();
@@ -185,7 +185,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
               {/* Kinetic Typography - Main Heading with word reveal */}
               <motion.h1
-                className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight"
+                className={`text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight ${titleClassName}`}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.5 }}
@@ -285,7 +285,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
           {/* Kinetic Typography - Main Heading with word reveal */}
           <motion.h1
-            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight"
+            className={`text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight ${titleClassName}`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.5 }}
