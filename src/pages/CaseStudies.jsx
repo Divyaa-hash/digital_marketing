@@ -7,6 +7,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
+import ScrollReveal from '../components/common/ScrollReveal';
 
 const CaseStudies = () => {
   return (
@@ -25,25 +26,18 @@ const CaseStudies = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <motion.div
-            className="prose prose-lg max-w-none mb-12"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
-              Our digital marketing case studies showcase campaign performance, affordable advertising strategies, organic lead generation, and customer success stories.
-            </p>
-          </motion.div>
+          <ScrollReveal direction="up" delay={0.2}>
+            <div className="prose prose-lg max-w-none mb-12">
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                Our digital marketing case studies showcase campaign performance, affordable advertising strategies, organic lead generation, and customer success stories.
+              </p>
+            </div>
+          </ScrollReveal>
 
           {/* Case Study 01: Kore Engineering */}
-          <motion.div
-            className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <div className="mb-8">
+          <ScrollReveal direction="up" delay={0.3}>
+            <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
+              <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
                 Case Study 01
               </span>
@@ -187,17 +181,13 @@ const CaseStudies = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
+            </div>
+          </ScrollReveal>
 
           {/* Case Study 02: Photography Business */}
-          <motion.div
-            className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            <div className="mb-8">
+          <ScrollReveal direction="up" delay={0.4}>
+            <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
+              <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
                 Case Study 02
               </span>
@@ -337,24 +327,25 @@ const CaseStudies = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
+            </div>
+          </ScrollReveal>
 
           {/* Why Choose Us Section */}
-          <SectionHeading
-            subtitle="Our Expertise"
-            title="Why Choose Our Digital Marketing Services?"
-          />
-          <motion.div
-            className="prose prose-lg max-w-none mb-8"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
-              We focus on helping businesses grow through practical and result-oriented digital marketing strategies.
-            </p>
-          </motion.div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+          <ScrollReveal direction="up" delay={0.5}>
+            <SectionHeading
+              subtitle="Our Expertise"
+              title="Why Choose Our Digital Marketing Services?"
+            />
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={0.6}>
+            <div className="prose prose-lg max-w-none mb-8">
+              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                We focus on helping businesses grow through practical and result-oriented digital marketing strategies.
+              </p>
+            </div>
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={0.7}>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             {[
               'Search Engine Optimization (SEO)',
               'Social Media Marketing (SMM)',
@@ -370,31 +361,25 @@ const CaseStudies = () => {
               </TiltCard>
             ))}
           </div>
+          </ScrollReveal>
 
           {/* CTA Section */}
-          <motion.div
-            className="bg-gradient-to-br from-midnight via-secondary to-midnight rounded-2xl p-8 md:p-12 text-center"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-4">
-              Looking for a Digital Marketing Partner to Grow Your Business?
-            </h2>
-            <p className="text-body md:text-body text-body-mobile text-gray-200 mb-8 max-w-3xl mx-auto">
-              Let's create a digital marketing strategy that helps your business reach the right audience, generate quality enquiries, and increase customer conversions.
-            </p>
-            <Link to="/contact">
-              <motion.button
-                className="bg-gradient-to-r from-accent to-lightAccent text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg hover:shadow-accent/30 hover:scale-105 transition-all inline-flex items-center gap-2"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.98 }}
-              >
-                GET IN TOUCH WITH US TODAY!
-                <ArrowRight size={20} />
-              </motion.button>
-            </Link>
-          </motion.div>
+          <ScrollReveal direction="up" delay={0.8}>
+            <div className="bg-gradient-to-br from-midnight via-secondary to-midnight rounded-2xl p-8 md:p-12 text-center">
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-4">
+                Looking for a Digital Marketing Partner to Grow Your Business?
+              </h2>
+              <p className="text-body md:text-body text-body-mobile text-gray-200 mb-8 max-w-3xl mx-auto">
+                Let's create a digital marketing strategy that helps your business reach the right audience, generate quality enquiries, and increase customer conversions.
+              </p>
+              <Link to="/contact">
+                <button className="bg-gradient-to-r from-accent to-lightAccent text-white px-8 py-4 rounded-lg font-semibold hover:shadow-lg hover:shadow-accent/30 hover:scale-105 transition-all inline-flex items-center gap-2">
+                  GET IN TOUCH WITH US TODAY!
+                  <ArrowRight size={20} />
+                </button>
+              </Link>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 

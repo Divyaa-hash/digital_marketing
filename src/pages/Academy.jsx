@@ -7,6 +7,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
+import ScrollReveal from '../components/common/ScrollReveal';
 
 import { courses } from '../data/courses';
 

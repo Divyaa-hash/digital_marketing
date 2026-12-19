@@ -7,6 +7,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
+import ScrollReveal from '../components/common/ScrollReveal';
 
 const About = () => {
   return (
@@ -20,33 +21,33 @@ const About = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <motion.div
-              className="prose prose-lg max-w-none"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-            >
-              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
-                At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
-                We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision — helping businesses move forward and helping individuals build skills for their future.
-              </p>
-              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
-                Through our two divisions, BalaNex Technologies and BM Academy by BalaNex, we work towards two important goals: supporting business growth and developing future-ready professionals.
-              </p>
-            </motion.div>
-          </div>
+          <ScrollReveal direction="up" delay={0.2}>
+            <div className="max-w-4xl mx-auto">
+              <div className="prose prose-lg max-w-none">
+                <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                  At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
+                  We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision — helping businesses move forward and helping individuals build skills for their future.
+                </p>
+                <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+                  Through our two divisions, BalaNex Technologies and BM Academy by BalaNex, we work towards two important goals: supporting business growth and developing future-ready professionals.
+                </p>
+              </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="Our Two Divisions"
-            title="One Vision. Two Divisions."
-          />
+          <ScrollReveal direction="up" delay={0.3}>
+            <SectionHeading
+              subtitle="Our Two Divisions"
+              title="One Vision. Two Divisions."
+            />
+          </ScrollReveal>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
-            <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
+            <ScrollReveal direction="left" delay={0.4}>
+              <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
                   src="/images/balanex-logo-official.png"
@@ -73,7 +74,9 @@ const About = () => {
                 </ul>
               </div>
             </TiltCard>
-            <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
+            </ScrollReveal>
+            <ScrollReveal direction="right" delay={0.5}>
+              <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
                   src="/images/bm-academy-logo-official.png"
@@ -102,6 +105,7 @@ const About = () => {
                 </ul>
               </div>
             </TiltCard>
+            </ScrollReveal>
           </div>
         </div>
       </section>

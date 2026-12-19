@@ -7,6 +7,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
+import ScrollReveal from '../components/common/ScrollReveal';
 
 
 const Blog = () => {

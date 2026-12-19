@@ -55,9 +55,10 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0, selecta
       whileInView={{ opacity: 1, y: 0, scale: 1 }}
       viewport={{ once: true, margin: "-100px", amount: 0.3 }}
       transition={{ delay, duration: 0.5, ease: "easeOut" }}
-      whileHover={{ 
-        scale: 1.03,
-        boxShadow: isHovered || isSelected ? '0 20px 40px rgba(139, 92, 246, 0.3)' : '0 10px 30px rgba(0, 0, 0, 0.1)'
+      whileHover={{
+        scale: 1.02,
+        y: -8,
+        boxShadow: isHovered || isSelected ? '0 25px 50px rgba(139, 92, 246, 0.4)' : '0 10px 30px rgba(0, 0, 0, 0.1)'
       }}
       animate={{
         background: isSelected 

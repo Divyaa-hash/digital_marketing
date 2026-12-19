@@ -5,6 +5,7 @@ import { useState, useEffect, lazy, Suspense } from 'react';
 import LoadingScreen from './components/common/LoadingScreen';
 import CustomCursor from './components/common/CustomCursor';
 import AnimatedBackground from './components/common/AnimatedBackground';
+import Global3DEffect from './components/common/Global3DEffect';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -77,11 +78,12 @@ function App() {
   return (
     <HelmetProvider>
       <AnimatedBackground />
-      <Router>
-        <CustomCursor />
-        {showLoading && <LoadingScreen />}
-        <Suspense fallback={<LoadingScreen />}>
-          <Routes>
+      <Global3DEffect>
+        <Router>
+          <CustomCursor />
+          {showLoading && <LoadingScreen />}
+          <Suspense fallback={<LoadingScreen />}>
+            <Routes>
             <Route path="/" element={<PageWrapper><Home /></PageWrapper>} />
             <Route path="/about" element={<PageWrapper><About /></PageWrapper>} />
             <Route path="/services" element={<PageWrapper><Services /></PageWrapper>} />
@@ -107,6 +109,7 @@ function App() {
           </Routes>
         </Suspense>
       </Router>
+      </Global3DEffect>
     </HelmetProvider>
   );
 }

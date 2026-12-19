@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import TextReveal from './TextReveal';
 
 const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
@@ -189,23 +190,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 0.5 }}
               >
-                {titleWords.map((word, wordIndex) => (
-                  <motion.span
-                    key={wordIndex}
-                    className="inline-block mr-3"
-                    initial={{ opacity: 0, y: 40, rotateX: -15 }}
-                    animate={{ opacity: 1, y: 0, rotateX: 0 }}
-                    transition={{
-                      delay: 0.5 + wordIndex * 0.15,
-                      duration: 0.8,
-                      type: "spring",
-                      stiffness: 100,
-                      damping: 15
-                    }}
-                  >
-                    {word}
-                  </motion.span>
-                ))}
+                <TextReveal text={title} type="word" delay={0.5} stagger={0.08} duration={0.6} />
               </motion.h1>
 
               {/* Description with smooth reveal */}
@@ -305,23 +290,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.5 }}
           >
-            {titleWords.map((word, wordIndex) => (
-              <motion.span
-                key={wordIndex}
-                className="inline-block mr-3"
-                initial={{ opacity: 0, y: 40, rotateX: -15 }}
-                animate={{ opacity: 1, y: 0, rotateX: 0 }}
-                transition={{
-                  delay: 0.5 + wordIndex * 0.15,
-                  duration: 0.8,
-                  type: "spring",
-                  stiffness: 100,
-                  damping: 15
-                }}
-              >
-                {word}
-              </motion.span>
-            ))}
+            <TextReveal text={title} type="word" delay={0.5} stagger={0.08} duration={0.6} />
           </motion.h1>
 
           {/* Gradient light sweep across heading */}

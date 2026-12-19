@@ -5,6 +5,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
+import ScrollReveal from '../components/common/ScrollReveal';
 
 import { industries } from '../data/industries';
 
@@ -25,10 +26,14 @@ const Industries = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="Industry-Focused Digital Marketing Strategies for Business Growth"
-            title="Industries We Serve"
-          />
+          <ScrollReveal direction="up" delay={0.2}>
+            <SectionHeading
+              subtitle="Industry-Focused Digital Marketing Strategies for Business Growth"
+              title="Industries We Serve"
+            />
+          </ScrollReveal>
+          <ScrollReveal direction="up" delay={0.3}>
+            </ScrollReveal>
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
               Every industry has its own audience, competition, customer behaviour, and marketing challenges. A strategy that works for an online store may not be suitable for a healthcare business or a real estate company. Successful digital marketing requires an understanding of how customers search, compare, interact, and make decisions within each industry.
