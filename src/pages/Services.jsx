@@ -33,16 +33,29 @@ const Services = () => {
               <ScrollReveal key={service.id} direction="up" delay={0.3 + index * 0.08}>
                 <TiltCard
                   delay={index * 0.1}
-                  className="bg-gradient-to-br from-midnight to-secondary rounded-2xl card-padding text-white hover:shadow-xl transition-all duration-300 group"
+                  className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group"
                 >
-                  <div className={`w-16 h-16 rounded-xl bg-gradient-to-br ${service.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
-                    <ArrowRight className="text-white" size={32} />
+                  <div className="relative h-48 overflow-hidden">
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      loading="lazy"
+                    />
+                    <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-80 group-hover:opacity-60 transition-opacity`}></div>
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className={`w-16 h-16 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/30`}>
+                        <ArrowRight className="text-white" size={32} />
+                      </div>
+                    </div>
                   </div>
-                  <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold mb-4">{service.title}</h3>
-                  <p className="text-gray-300 text-body md:text-body text-body-mobile mb-6">{service.description}</p>
-                  <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
-                    Learn More <ArrowRight size={16} className="ml-1" />
-                  </Link>
+                  <div className="p-6">
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
+                    <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">{service.description}</p>
+                    <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
+                      Learn More <ArrowRight size={16} className="ml-1" />
+                    </Link>
+                  </div>
                 </TiltCard>
               </ScrollReveal>
             ))}

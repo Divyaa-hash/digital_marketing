@@ -24,6 +24,8 @@ const Contact = () => {
         title="Contact BalaNex"
         subtitle="Contact Us"
         description="Contact BalaNex to discuss SEO, digital marketing, website optimization, social media marketing, content strategy, and your business growth goals."
+        heroImage="/images/whatsapp-contact.jpeg"
+        heroLayout="side"
       />
 
       <section className="section-padding bg-white">
