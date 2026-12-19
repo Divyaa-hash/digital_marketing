@@ -71,6 +71,46 @@ const Academy = () => {
         </div>
       </section>
 
+      {/* Interactive Learning Journey */}
+      <section className="section-padding bg-gradient-to-br from-secondary via-midnight to-secondary">
+        <div className="container-custom">
+          <ScrollReveal direction="up" delay={0.2}>
+            <SectionHeading
+              subtitle="Your Path to Success"
+              title="Learning Journey"
+              description="Follow the path from learning to gaining real experience and growing your career."
+              className="text-white"
+            />
+          </ScrollReveal>
+          
+          <div className="mt-12 relative">
+            <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-accent via-secondary to-accent"></div>
+            <div className="space-y-8">
+              {learningJourney.map((step, index) => (
+                <ScrollReveal key={step} direction="up" delay={0.3 + index * 0.1}>
+                  <div className={`flex flex-col md:flex-row items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+                    <div className="flex-1 w-full">
+                      <div className={`bg-white/10 backdrop-blur-sm rounded-2xl p-6 ${index % 2 === 0 ? 'md:mr-8' : 'md:ml-8'} border border-white/20`}>
+                        <div className="flex items-center gap-4">
+                          <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-lightAccent flex items-center justify-center text-white font-bold text-xl shrink-0">
+                            {index + 1}
+                          </div>
+                          <h3 className="text-2xl font-bold text-white">{step}</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="hidden md:flex w-12 h-12 rounded-full bg-accent items-center justify-center z-10 shrink-0">
+                      <ArrowRight className="text-white" size={24} />
+                    </div>
+                    <div className="flex-1"></div>
+                  </div>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
           <SectionHeading
@@ -99,40 +139,43 @@ const Academy = () => {
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="Our Courses"
-            title="Available Training Programs"
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto">
+          <ScrollReveal direction="up" delay={0.2}>
+            <SectionHeading
+              subtitle="Our Courses"
+              title="Available Training Programs"
+            />
+          </ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
             {courses.map((course, index) => (
-              <TiltCard
-                key={course.id}
-                delay={index * 0.1}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
-              >
-                <div className="relative h-48 overflow-hidden">
-                  <img
-                    src={course.image}
-                    alt={course.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 to-transparent"></div>
-                  <div className="absolute bottom-4 left-4">
-                    <span className="text-white text-small-desc font-medium bg-accent/90 px-3 py-1 rounded-full">
-                      {course.modules.length} Modules
-                    </span>
+              <ScrollReveal key={course.id} direction="up" delay={0.3 + index * 0.1}>
+                <TiltCard
+                  delay={index * 0.1}
+                  className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+                >
+                  <div className="relative h-48 overflow-hidden">
+                    <img
+                      src={course.image}
+                      alt={course.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 to-transparent"></div>
+                    <div className="absolute bottom-4 left-4">
+                      <span className="text-white text-small-desc font-medium bg-accent/90 px-3 py-1 rounded-full">
+                        {course.modules.length} Modules
+                      </span>
+                    </div>
                   </div>
-                </div>
-                <div className="card-padding">
-                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
-                  <p className="text-accent font-medium text-small-desc mb-3">{course.tagline}</p>
-                  <p className="text-gray-600 text-small-desc mb-4 line-clamp-2">{course.description}</p>
-                  <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
-                    View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </div>
-              </TiltCard>
+                  <div className="card-padding">
+                    <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2 group-hover:text-accent transition-colors">{course.title}</h3>
+                    <p className="text-accent font-medium text-small-desc mb-3">{course.tagline}</p>
+                    <p className="text-gray-600 text-small-desc mb-4 line-clamp-2">{course.description}</p>
+                    <Link to={course.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
+                      View Course <ArrowRight size={16} className="ml-1 group-hover:translate-x-1 transition-transform" />
+                    </Link>
+                  </div>
+                </TiltCard>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -140,17 +183,21 @@ const Academy = () => {
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <SectionHeading
-            subtitle="Why Choose Us"
-            title="Academy Features"
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile">
+          <ScrollReveal direction="up" delay={0.2}>
+            <SectionHeading
+              subtitle="Why Choose Us"
+              title="Academy Features"
+            />
+          </ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {features.map((feature, index) => (
-              <TiltCard key={feature.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
-                <feature.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
-                <p className="text-gray-600 text-small-desc">{feature.desc}</p>
-              </TiltCard>
+              <ScrollReveal key={feature.title} direction="up" delay={0.3 + index * 0.1}>
+                <TiltCard delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+                  <feature.icon className="text-accent mb-4" size={32} />
+                  <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
+                  <p className="text-gray-600 text-small-desc">{feature.desc}</p>
+                </TiltCard>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -158,33 +205,17 @@ const Academy = () => {
 
       <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
-          <motion.h2
-            className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            Ready to Start Learning?
-          </motion.h2>
-          <motion.p
-            className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            Explore our courses and take the first step towards building practical skills.
-          </motion.p>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.3 }}
-          >
+          <ScrollReveal direction="up" delay={0.2}>
+            <h2 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6">
+              Ready to Start Learning?
+            </h2>
+            <p className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto">
+              Explore our courses and take the first step towards building practical skills.
+            </p>
             <a href="#courses" className="inline-block bg-white text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
               Browse Courses
             </a>
-          </motion.div>
+          </ScrollReveal>
         </div>
       </section>
 

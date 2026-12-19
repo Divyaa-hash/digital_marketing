@@ -5,7 +5,7 @@ export const courses = [
     tagline: '100 Hours of Practical Training',
     description: 'Want to build a career in digital marketing or learn how to grow a business online? The Digital Marketing Course at BM Academy helps you develop practical skills in website creation, search engine optimisation, social media marketing, paid advertising, content creation, analytics and AI-powered marketing automation.',
     route: '/academy/digital-marketing',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop',
+    image: '/images/bm-academy-logo.jpg',
     modules: [
       'Digital Marketing Fundamentals',
       'Website Development Using WordPress',
@@ -31,7 +31,7 @@ export const courses = [
     tagline: 'Comprehensive SAP S/4HANA Training',
     description: 'Master SAP modules including FICO, ABAP, and SuccessFactors with practical implementation and real-world projects.',
     route: '/academy/sap-training',
-    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop',
+    image: '/images/balanex-logo.png',
     modules: [
       'SAP S/4HANA Overview',
       'SAP FICO (Financial Accounting & Controlling)',
