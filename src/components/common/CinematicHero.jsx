@@ -7,6 +7,7 @@ import OrbitingRings from './OrbitingRings';
 import FloatingIcons from './FloatingIcons';
 import ParticleEffect from './ParticleEffect';
 import MagneticButton from './MagneticButton';
+import MarketingDashboard from './MarketingDashboard';
 
 const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', titleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
@@ -265,6 +266,10 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   />
                   {/* Subtle purple overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
+                  {/* Marketing Dashboard Overlay */}
+                  <div className="absolute bottom-4 left-4 right-4">
+                    <MarketingDashboard />
+                  </div>
                 </div>
                 <FloatingIcons className="pointer-events-none" />
               </OrbitingRings>
