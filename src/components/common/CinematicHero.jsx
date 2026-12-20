@@ -3,6 +3,10 @@ import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import TextReveal from './TextReveal';
+import OrbitingRings from './OrbitingRings';
+import FloatingIcons from './FloatingIcons';
+import ParticleEffect from './ParticleEffect';
+import MagneticButton from './MagneticButton';
 
 const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', titleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
@@ -56,6 +60,9 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
       {/* Dynamic Aurora Background */}
       <div className="absolute inset-0 overflow-hidden z-10">
+        {/* Particle Effects */}
+        <ParticleEffect count={30} />
+        
         {/* Layered aurora gradients */}
         <motion.div
           className="absolute top-0 left-0 w-full h-full"
@@ -213,10 +220,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 transition={{ delay: 1.5, duration: 0.8 }}
               >
                 <Link to="/contact">
-                  <motion.button
-                    className="group relative px-8 py-4 bg-gradient-to-r from-accent to-secondary text-white font-semibold rounded-lg overflow-hidden"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.98 }}
+                  <MagneticButton
+                    className="group relative px-8 py-4 bg-gradient-to-r from-accent to-secondary text-white font-semibold rounded-lg overflow-hidden w-full sm:w-auto"
                   >
                     <span className="relative z-10 flex items-center gap-2">
                       Get Started
@@ -230,16 +235,14 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                     <motion.div
                       className="absolute inset-0 bg-gradient-to-r from-lightAccent to-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     />
-                  </motion.button>
+                  </MagneticButton>
                 </Link>
                 <Link to="/about">
-                  <motion.button
-                    className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-all duration-300"
-                    whileHover={{ scale: 1.05, borderColor: 'rgba(255,255,255,0.5)' }}
-                    whileTap={{ scale: 0.98 }}
+                  <MagneticButton
+                    className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-all duration-300 w-full sm:w-auto"
                   >
                     Learn More
-                  </motion.button>
+                  </MagneticButton>
                 </Link>
               </motion.div>
             </motion.div>
@@ -251,17 +254,20 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 1, delay: 0.3 }}
             >
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                <img
-                  src={heroImage}
-                  alt="Hero"
-                  loading="eager"
-                  className="w-full h-auto object-cover"
-                  style={{ maxHeight: '500px' }}
-                />
-                {/* Subtle purple overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
-              </div>
+              <OrbitingRings className="relative max-w-md mx-auto">
+                <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+                  <img
+                    src={heroImage}
+                    alt="Hero"
+                    loading="eager"
+                    className="w-full h-auto object-cover"
+                    style={{ maxHeight: '500px' }}
+                  />
+                  {/* Subtle purple overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
+                </div>
+                <FloatingIcons className="pointer-events-none" />
+              </OrbitingRings>
             </motion.div>
           </div>
         ) : (
