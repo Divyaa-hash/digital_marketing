@@ -7,13 +7,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Updated color theme based on logo
-        primary: '#2C2C54',
-        secondary: '#6A0DAD',
-        accent: '#8B5CF6',
-        lightAccent: '#A78BFA',
-        lightBg: '#F7F8FC',
-        midnight: '#1a1a2e',
+        // Premium modern color theme
+        primary: '#1E3A8A',
+        secondary: '#4F46E5',
+        accent: '#6366F1',
+        lightAccent: '#818CF8',
+        lightBg: '#F8FAFC',
+        midnight: '#0F172A',
+        surface: '#FFFFFF',
+        card: '#F1F5F9',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],

@@ -5,10 +5,10 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
   const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 relative overflow-hidden';
 
   const variants = {
-    primary: 'bg-gradient-to-r from-secondary via-accent to-teal text-white hover:shadow-xl hover:shadow-accent/40 focus:ring-2 focus:ring-accent focus:ring-offset-2',
-    secondary: 'bg-white text-midnight border-2 border-midnight hover:bg-midnight hover:text-white focus:ring-2 focus:ring-midnight focus:ring-offset-2',
-    outline: 'bg-transparent border-2 border-white text-white hover:bg-white hover:text-midnight focus:ring-2 focus:ring-white focus:ring-offset-2',
-    text: 'text-accent hover:text-secondary focus:ring-2 focus:ring-accent focus:ring-offset-2'
+    primary: 'bg-gradient-to-r from-primary via-secondary to-accent text-white hover:shadow-xl hover:shadow-secondary/40 focus:ring-2 focus:ring-secondary focus:ring-offset-2',
+    secondary: 'bg-white text-primary border-2 border-primary hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary focus:ring-offset-2',
+    outline: 'bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white focus:ring-2 focus:ring-secondary focus:ring-offset-2',
+    text: 'text-secondary hover:text-primary focus:ring-2 focus:ring-secondary focus:ring-offset-2'
   };
 
   const sizes = {
@@ -21,7 +21,7 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
     <motion.button
       ref={ref}
       className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`}
-      whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px -5px rgba(138, 92, 246, 0.4)" }}
+      whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px -5px rgba(79, 70, 229, 0.4)" }}
       whileTap={{ scale: 0.97, y: 0 }}
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
@@ -37,7 +37,7 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
       </motion.span>
       {variant === 'primary' && (
         <motion.div
-          className="absolute inset-0 bg-gradient-to-r from-accent to-teal opacity-0"
+          className="absolute inset-0 bg-gradient-to-r from-secondary to-accent opacity-0"
           whileHover={{ opacity: 0.4 }}
           transition={{ duration: 0.3 }}
         />
