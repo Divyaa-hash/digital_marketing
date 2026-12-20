@@ -24,8 +24,7 @@ const CaseStudies = () => {
         title="DIGITAL MARKETING CASE STUDIES"
         subtitle="Real Results • Real Business Growth"
         description="Discover how our digital marketing strategies help businesses generate quality leads, improve online visibility, and increase sales. From Meta Ads lead generation to Google Business Profile optimization, we deliver result-oriented digital marketing solutions that help businesses grow online."
-        heroImage="/images/hero-digital-marketing-team.jpg"
-        heroLayout="side"
+        heroLayout="center"
       />
 
       <section className="section-padding bg-white">

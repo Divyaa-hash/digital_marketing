@@ -31,8 +31,7 @@ const Academy = () => {
         subtitle="BM Academy by BalaNex"
         subtitleClassName="text-2xl md:text-3xl font-bold tracking-widest"
         description="Practical training in Digital Marketing and SAP that prepares you for real-world challenges. Develop skills through hands-on projects, expert guidance, and industry-relevant curriculum."
-        heroImage="/images/bm-academy-logo.jpg"
-        heroLayout="side"
+        heroLayout="center"
       />
 
       <section className="section-padding bg-white">

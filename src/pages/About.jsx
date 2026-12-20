@@ -19,8 +19,7 @@ const About = () => {
         title="One Vision. Two Divisions. Endless Opportunities to Grow."
         subtitle="Innovate • Guide • Grow • Succeed"
         description="At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning."
-        heroImage="/images/balanex-logo.png"
-        heroLayout="side"
+        heroLayout="center"
       />
 
       <section className="section-padding bg-white">

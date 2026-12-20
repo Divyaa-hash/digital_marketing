@@ -24,8 +24,7 @@ const Industries = () => {
         title="Digital Marketing Solutions for Industries"
         subtitle="Industries We Serve"
         description="Discover digital marketing strategies for e-commerce, education, healthcare, real estate, restaurants, startups, and professional businesses."
-        heroImage="/images/balanex-logo.png"
-        heroLayout="side"
+        heroLayout="center"
       />
 
       <section className="section-padding bg-white">
