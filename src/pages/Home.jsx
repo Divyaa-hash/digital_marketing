@@ -24,7 +24,7 @@ const Home = () => {
           title="INNOVATE • AUTOMATE • ELEVATE"
           subtitle="BALANEX TECHNOLOGIES"
           subtitleClassName="text-xl md:text-2xl font-bold tracking-widest text-secondary"
-          titleClassName="text-2xl md:text-3xl lg:text-4xl"
+          titleClassName="text-xl md:text-2xl lg:text-3xl"
           description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through Social Media Marketing, SEO, Google Ads, Meta Ads, Lead Generation, and Website Design & Development. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities through BM Academy."
           heroLayout="center"
         />
