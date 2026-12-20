@@ -40,6 +40,73 @@ const About = () => {
         </div>
       </section>
 
+      <section className="section-padding bg-lightBg">
+        <div className="container-custom">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
+            <ScrollTriggerSection animation="fade-left" delay={0.4}>
+              <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
+              <div className="flex flex-col items-center text-center mb-4">
+                <img
+                  src="/images/balanex-logo-official.png"
+                  alt="BalaNex Technologies Logo"
+                  loading="lazy"
+                  className="h-20 w-auto mb-4"
+                />
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">1. BalaNex Technologies</h3>
+                <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Digital Growth & Technology Solutions</p>
+              </div>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
+                We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.
+                From marketing and website development to AI solutions and automation, we focus on understanding each business's needs and finding practical ways to help it grow.
+              </p>
+              <div className="border-t border-gray-200 pt-5 mt-5">
+                <h4 className="font-semibold text-midnight mb-4 text-body md:text-body text-body-mobile">What we do:</h4>
+                <ul className="space-y-3 text-small-desc text-gray-600">
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Digital Marketing: SEO, Local SEO, Google Ads, Meta Ads and Social Media Marketing.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Lead Generation & Performance Marketing: Campaigns designed to attract relevant enquiries and improve results.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Website Design & Development: Business websites, landing pages and website improvements.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />AI Solutions: AI-powered tools, chatbots and marketing automation.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Workflow Automation: n8n automation, API integration and process improvements.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Digital Strategy & Analytics: Marketing strategy, performance tracking and business growth consulting.</li>
+                </ul>
+              </div>
+            </TiltCard>
+            </ScrollTriggerSection>
+            <ScrollTriggerSection animation="fade-right" delay={0.5}>
+              <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
+              <div className="flex flex-col items-center text-center mb-4">
+                <img
+                  src="/images/bm-academy-logo-official.png"
+                  alt="BM Academy Logo"
+                  loading="lazy"
+                  className="h-20 w-auto mb-4"
+                />
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">2. BM Academy by BalaNex</h3>
+                <p className="text-accent font-semibold text-body md:text-body text-body-mobile mb-4">Practical Learning & Career Development</p>
+              </div>
+              <p className="text-gray-600 text-body md:text-body text-body-mobile mb-5">
+                BM Academy is the learning and career development division of BalaNex. We help students, freshers, job seekers and aspiring professionals develop skills that are useful in today's workplace.
+                We believe learning becomes more valuable when people get the chance to practise what they learn. That's why our focus goes beyond theory, with an emphasis on practical knowledge, hands-on projects and career guidance.
+              </p>
+              <div className="border-t border-gray-200 pt-5 mt-5">
+                <h4 className="font-semibold text-midnight mb-4 text-body md:text-body text-body-mobile">Our learning areas include:</h4>
+                <ul className="space-y-3 text-small-desc text-gray-600">
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Digital Marketing, SEO and Local SEO.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Google Ads, Meta Ads and Social Media Marketing.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Lead Generation, Content Strategy and Marketing Analytics.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />AI Tools, Prompt Engineering and AI-powered Marketing.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />n8n Automation and Productivity Tools.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Freelancing, Personal Branding and Professional Skills.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Practical Projects, Internships and Workshops.</li>
+                  <li className="flex items-start"><CheckCircle className="text-accent mr-3 mt-0.5 flex-shrink-0" size={16} />Career Guidance, Mentorship and Interview Preparation.</li>
+                </ul>
+              </div>
+            </TiltCard>
+            </ScrollTriggerSection>
+          </div>
+        </div>
+      </section>
+
       <section className="section-padding bg-white">
         <div className="container-custom">
           <SectionHeading
