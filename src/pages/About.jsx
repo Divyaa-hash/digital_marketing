@@ -7,7 +7,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
-import ScrollReveal from '../components/common/ScrollReveal';
+import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 const About = () => {
   return (
@@ -23,7 +23,7 @@ const About = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg max-w-none">
                 <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
@@ -35,20 +35,20 @@ const About = () => {
                 </p>
               </div>
             </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
         </div>
       </section>
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.3}>
+          <ScrollTriggerSection direction="up" delay={0.3}>
             <SectionHeading
               subtitle="Our Two Divisions"
               title="One Vision. Two Divisions."
             />
-          </ScrollReveal>
+          </ScrollTriggerSection>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
-            <ScrollReveal direction="left" delay={0.4}>
+            <ScrollTriggerSection animation="fade-left" delay={0.4}>
               <TiltCard delay={0} className="bg-white rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
@@ -76,8 +76,8 @@ const About = () => {
                 </ul>
               </div>
             </TiltCard>
-            </ScrollReveal>
-            <ScrollReveal direction="right" delay={0.5}>
+            </ScrollTriggerSection>
+            <ScrollTriggerSection animation="fade-right" delay={0.5}>
               <TiltCard delay={0.2} className="bg-white rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
@@ -107,7 +107,7 @@ const About = () => {
                 </ul>
               </div>
             </TiltCard>
-            </ScrollReveal>
+            </ScrollTriggerSection>
           </div>
         </div>
       </section>

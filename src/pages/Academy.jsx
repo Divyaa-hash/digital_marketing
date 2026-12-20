@@ -7,7 +7,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
-import ScrollReveal from '../components/common/ScrollReveal';
+import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 import { courses } from '../data/courses';
 
@@ -74,20 +74,20 @@ const Academy = () => {
       {/* Interactive Learning Journey */}
       <section className="section-padding bg-gradient-to-br from-secondary via-midnight to-secondary">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
               subtitle="Your Path to Success"
               title="Learning Journey"
               description="Follow the path from learning to gaining real experience and growing your career."
               className="text-white"
             />
-          </ScrollReveal>
+          </ScrollTriggerSection>
           
           <div className="mt-12 relative">
             <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-accent via-secondary to-accent"></div>
             <div className="space-y-8">
               {learningJourney.map((step, index) => (
-                <ScrollReveal key={step} direction="up" delay={0.3 + index * 0.1}>
+                <ScrollTriggerSection key={step} direction="up" delay={0.3 + index * 0.1}>
                   <div className={`flex flex-col md:flex-row items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                     <div className="flex-1 w-full">
                       <div className={`bg-white/10 backdrop-blur-sm rounded-2xl p-6 ${index % 2 === 0 ? 'md:mr-8' : 'md:ml-8'} border border-white/20`}>
@@ -104,7 +104,7 @@ const Academy = () => {
                     </div>
                     <div className="flex-1"></div>
                   </div>
-                </ScrollReveal>
+                </ScrollTriggerSection>
               ))}
             </div>
           </div>
@@ -139,15 +139,15 @@ const Academy = () => {
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
               subtitle="Our Courses"
               title="Available Training Programs"
             />
-          </ScrollReveal>
+          </ScrollTriggerSection>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
             {courses.map((course, index) => (
-              <ScrollReveal key={course.id} direction="up" delay={0.3 + index * 0.1}>
+              <ScrollTriggerSection key={course.id} direction="up" delay={0.3 + index * 0.1}>
                 <TiltCard
                   delay={index * 0.1}
                   className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
@@ -175,7 +175,7 @@ const Academy = () => {
                     </Link>
                   </div>
                 </TiltCard>
-              </ScrollReveal>
+              </ScrollTriggerSection>
             ))}
           </div>
         </div>
@@ -183,21 +183,21 @@ const Academy = () => {
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
               subtitle="Why Choose Us"
               title="Academy Features"
             />
-          </ScrollReveal>
+          </ScrollTriggerSection>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {features.map((feature, index) => (
-              <ScrollReveal key={feature.title} direction="up" delay={0.3 + index * 0.1}>
+              <ScrollTriggerSection key={feature.title} direction="up" delay={0.3 + index * 0.1}>
                 <TiltCard delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                   <feature.icon className="text-accent mb-4" size={32} />
                   <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
                   <p className="text-gray-600 text-small-desc">{feature.desc}</p>
                 </TiltCard>
-              </ScrollReveal>
+              </ScrollTriggerSection>
             ))}
           </div>
         </div>
@@ -205,7 +205,7 @@ const Academy = () => {
 
       <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-accent">
         <div className="container-custom text-center">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <h2 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6">
               Ready to Start Learning?
             </h2>
@@ -215,7 +215,7 @@ const Academy = () => {
             <a href="#courses" className="inline-block bg-white text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
               Browse Courses
             </a>
-          </ScrollReveal>
+          </ScrollTriggerSection>
         </div>
       </section>
 

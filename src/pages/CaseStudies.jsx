@@ -7,7 +7,7 @@ import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
-import ScrollReveal from '../components/common/ScrollReveal';
+import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 const CaseStudies = () => {
   return (
@@ -28,16 +28,16 @@ const CaseStudies = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="prose prose-lg max-w-none mb-12">
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 Our digital marketing case studies showcase campaign performance, affordable advertising strategies, organic lead generation, and customer success stories.
               </p>
             </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
 
           {/* Case Study 01: Kore Engineering */}
-          <ScrollReveal direction="up" delay={0.3}>
+          <ScrollTriggerSection direction="up" delay={0.3}>
             <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
               <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
@@ -184,10 +184,10 @@ const CaseStudies = () => {
               </div>
             </div>
             </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
 
           {/* Case Study 02: Photography Business */}
-          <ScrollReveal direction="up" delay={0.4}>
+          <ScrollTriggerSection direction="up" delay={0.4}>
             <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
               <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
@@ -330,23 +330,23 @@ const CaseStudies = () => {
               </div>
             </div>
             </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
 
           {/* Why Choose Us Section */}
-          <ScrollReveal direction="up" delay={0.5}>
+          <ScrollTriggerSection direction="up" delay={0.5}>
             <SectionHeading
               subtitle="Our Expertise"
               title="Why Choose Our Digital Marketing Services?"
             />
-          </ScrollReveal>
-          <ScrollReveal direction="up" delay={0.6}>
+          </ScrollTriggerSection>
+          <ScrollTriggerSection direction="up" delay={0.6}>
             <div className="prose prose-lg max-w-none mb-8">
               <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
                 We focus on helping businesses grow through practical and result-oriented digital marketing strategies.
               </p>
             </div>
-          </ScrollReveal>
-          <ScrollReveal direction="up" delay={0.7}>
+          </ScrollTriggerSection>
+          <ScrollTriggerSection direction="up" delay={0.7}>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             {[
               'Search Engine Optimization (SEO)',
@@ -363,10 +363,10 @@ const CaseStudies = () => {
               </TiltCard>
             ))}
           </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
 
           {/* CTA Section */}
-          <ScrollReveal direction="up" delay={0.8}>
+          <ScrollTriggerSection direction="up" delay={0.8}>
             <div className="bg-gradient-to-br from-midnight via-secondary to-midnight rounded-2xl p-8 md:p-12 text-center">
               <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-4">
                 Looking for a Digital Marketing Partner to Grow Your Business?
@@ -381,7 +381,7 @@ const CaseStudies = () => {
                 </button>
               </Link>
             </div>
-          </ScrollReveal>
+          </ScrollTriggerSection>
         </div>
       </section>
 

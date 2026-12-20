@@ -8,7 +8,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import TiltCard from '../components/common/TiltCard';
-import ScrollReveal from '../components/common/ScrollReveal';
+import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 
 const Contact = () => {
