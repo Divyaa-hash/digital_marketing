@@ -7,6 +7,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollReveal from '../components/common/ScrollReveal';
+import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 import { services } from '../data/services';
 
@@ -22,15 +23,15 @@ const Services = () => {
 
       <section className="section-padding bg-white">
         <div className="container-custom">
-          <ScrollReveal direction="up" delay={0.2}>
+          <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
               subtitle="Our Solutions"
               title="Everything You Need to Grow"
             />
-          </ScrollReveal>
+          </ScrollTriggerSection>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto">
             {services.map((service, index) => (
-              <ScrollReveal key={service.id} direction="up" delay={0.3 + index * 0.08}>
+              <ScrollTriggerSection key={service.id} animation="fade-up" delay={0.3 + index * 0.08}>
                 <TiltCard
                   delay={index * 0.1}
                   className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group"
@@ -57,7 +58,7 @@ const Services = () => {
                     </Link>
                   </div>
                 </TiltCard>
-              </ScrollReveal>
+              </ScrollTriggerSection>
             ))}
           </div>
         </div>
@@ -65,13 +66,13 @@ const Services = () => {
 
       <section className="section-padding bg-lightBg">
         <div className="container-custom text-center">
-          <ScrollReveal direction="up" delay={0.4}>
+          <ScrollTriggerSection animation="fade-up" delay={0.4}>
             <SectionHeading
               subtitle="Get Started"
               title="Ready to Transform Your Business?"
             />
-          </ScrollReveal>
-          <ScrollReveal direction="up" delay={0.5}>
+          </ScrollTriggerSection>
+          <ScrollTriggerSection animation="fade-up" delay={0.5}>
             <p className="text-gray-600 text-body md:text-body text-body-mobile max-w-2xl mx-auto mb-10">
               Let's discuss how our services can help you achieve your business goals. Contact us for a free consultation.
             </p>
@@ -80,7 +81,7 @@ const Services = () => {
                 Get in Touch
               </button>
             </Link>
-          </ScrollReveal>
+          </ScrollTriggerSection>
         </div>
       </section>
 
