@@ -8,6 +8,7 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 
 const Blog = () => {
@@ -99,7 +100,8 @@ const Blog = () => {
   });
 
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="blog">
+      <div className="min-h-screen">
       <Header />
       <CinematicHero
         title="Ideas and Insights for the Digital World"
@@ -179,7 +181,8 @@ const Blog = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

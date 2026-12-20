@@ -8,6 +8,7 @@ import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 import { courses } from '../data/courses';
 
@@ -22,7 +23,8 @@ const Academy = () => {
   ];
 
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="academy">
+      <div className="min-h-screen">
       <Header />
       <CinematicHero
         title="Learn • Build • Grow"
@@ -220,7 +222,8 @@ const Academy = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

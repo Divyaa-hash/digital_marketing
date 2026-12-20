@@ -6,12 +6,14 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 import { industries } from '../data/industries';
 
 const Industries = () => {
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="industries">
+      <div className="min-h-screen">
       <Helmet>
         <title>Digital Marketing Solutions for Industries | BalaNex</title>
         <meta name="description" content="Discover digital marketing strategies for e-commerce, education, healthcare, real estate, restaurants, startups, and professional businesses." />
@@ -118,7 +120,8 @@ const Industries = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

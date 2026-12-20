@@ -9,11 +9,13 @@ import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 
 const Contact = () => {
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="contact">
+      <div className="min-h-screen">
       <Helmet>
         <title>Contact BalaNex | Digital Marketing & SEO Enquiries</title>
         <meta name="description" content="Contact BalaNex to discuss SEO, digital marketing, website optimization, social media marketing, content strategy, and your business growth goals." />
@@ -190,7 +192,8 @@ const Contact = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

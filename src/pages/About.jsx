@@ -8,10 +8,12 @@ import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 const About = () => {
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="about">
+      <div className="min-h-screen">
       <Header />
       <CinematicHero
         title="One Vision. Two Divisions. Endless Opportunities to Grow."
@@ -250,7 +252,8 @@ const About = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

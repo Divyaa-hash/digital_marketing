@@ -8,12 +8,14 @@ import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollReveal from '../components/common/ScrollReveal';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 import { services } from '../data/services';
 
 const Services = () => {
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="services">
+      <div className="min-h-screen">
       <Header />
       <CinematicHero
         title="Our Services"
@@ -86,7 +88,8 @@ const Services = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 

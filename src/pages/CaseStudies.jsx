@@ -8,10 +8,12 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
+import AnimatedBackground from '../components/common/AnimatedBackground';
 
 const CaseStudies = () => {
   return (
-    <div className="min-h-screen">
+    <AnimatedBackground backgroundType="case-studies">
+      <div className="min-h-screen">
       <Helmet>
         <title>Digital Marketing Case Studies | Real Results & Business Growth</title>
         <meta name="description" content="Discover how our digital marketing strategies help businesses generate quality leads, improve online visibility, and increase sales. Real results from Meta Ads, SEO, and Google Business Profile optimization." />
@@ -386,7 +388,8 @@ const CaseStudies = () => {
       </section>
 
       <Footer />
-    </div>
+      </div>
+    </AnimatedBackground>
   );
 };
 
