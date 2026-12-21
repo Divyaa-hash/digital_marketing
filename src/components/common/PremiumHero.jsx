@@ -1,0 +1,140 @@
+import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { ArrowRight, TrendingUp, Users, BarChart3, Zap, Target, Globe, Sparkles } from 'lucide-react';
+
+const PremiumHero = () => {
+  return (
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Animated background gradient */}
+      <motion.div
+        className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10"
+        animate={{
+          backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
+        }}
+        transition={{
+          duration: 20,
+          repeat: Infinity,
+          ease: "linear"
+        }}
+        style={{
+          backgroundSize: '400% 400%'
+        }}
+      />
+
+      {/* Floating elements */}
+      <motion.div
+        className="absolute top-20 left-10 text-primary/20"
+        animate={{ y: [0, -20, 0], rotate: [0, 360, 0] }}
+        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+      >
+        <Globe size={80} />
+      </motion.div>
+
+      <motion.div
+        className="absolute top-40 right-20 text-accent/20"
+        animate={{ y: [0, 20, 0], rotate: [0, -360, 0] }}
+        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+      >
+        <TrendingUp size={60} />
+      </motion.div>
+
+      <motion.div
+        className="absolute bottom-40 left-20 text-secondary/20"
+        animate={{ y: [0, -30, 0], rotate: [0, 360, 0] }}
+        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+      >
+        <BarChart3 size={70} />
+      </motion.div>
+
+      <motion.div
+        className="absolute bottom-20 right-10 text-lightAccent/20"
+        animate={{ y: [0, 30, 0], rotate: [0, -360, 0] }}
+        transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
+      >
+        <Users size={65} />
+      </motion.div>
+
+      {/* Particles */}
+      {[...Array(20)].map((_, i) => (
+        <motion.div
+          key={i}
+          className="absolute w-2 h-2 rounded-full bg-primary/30"
+          initial={{
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            scale: 0
+          }}
+          animate={{
+            y: [0, -100, 0],
+            scale: [0, 1, 0],
+            opacity: [0, 1, 0]
+          }}
+          transition={{
+            duration: 5 + Math.random() * 5,
+            repeat: Infinity,
+            delay: Math.random() * 2,
+            ease: "easeInOut"
+          }}
+        />
+      ))}
+
+      {/* Content */}
+      <div className="relative z-10 text-center px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.2 }}
+        >
+          <motion.h1
+            className="text-5xl md:text-7xl font-bold text-gray-900 mb-6"
+            initial={{ scale: 0.9 }}
+            animate={{ scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+          >
+            <span className="bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
+              INNOVATE • AUTOMATE • ELEVATE
+            </span>
+          </motion.h1>
+
+          <motion.p
+            className="text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 0.5 }}
+          >
+            Building Digital Solutions. Empowering Future Careers.
+          </motion.p>
+
+          <motion.div
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+          >
+            <Link to="/contact">
+              <motion.button
+                className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl hover:scale-105 transition-all"
+                whileHover={{ scale: 1.05, boxShadow: "0 20px 40px -10px rgba(107, 33, 168, 0.4)" }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Get Started
+                <ArrowRight className="inline ml-2" size={20} />
+              </motion.button>
+            </Link>
+            <Link to="/academy">
+              <motion.button
+                className="border-2 border-primary text-primary px-8 py-4 rounded-full font-semibold hover:bg-primary hover:text-white transition-all"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Explore Academy
+              </motion.button>
+            </Link>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
+export default PremiumHero;

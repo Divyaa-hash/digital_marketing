@@ -1,13 +1,11 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Search, BarChart3, Globe, TrendingUp, Target, Zap, MessageSquare, Users, Megaphone } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import CinematicHero from '../components/common/CinematicHero';
+import PremiumHero from '../components/common/PremiumHero';
+import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
-import TiltCard from '../components/common/TiltCard';
-import ScrollReveal from '../components/common/ScrollReveal';
-import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
 
 import { services } from '../data/services';
 
@@ -15,73 +13,65 @@ const Services = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <CinematicHero
-        title="Our Services"
-        subtitle="What We Do"
-        description="Comprehensive digital solutions designed to help your business thrive in the modern digital landscape."
-      />
-
+      <PremiumHero />
+      
+      {/* Services Section */}
       <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
-          <ScrollTriggerSection animation="fade-up" delay={0.2}>
-            <SectionHeading
-              subtitle="Our Solutions"
-              title="Everything You Need to Grow"
-            />
-          </ScrollTriggerSection>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto">
+          <SectionHeading
+            subtitle="What We Do"
+            title="Premium Digital Services"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
-              <ScrollTriggerSection key={service.id} animation="fade-up" delay={0.3 + index * 0.08}>
-                <TiltCard
-                  delay={index * 0.1}
-                  className="bg-white/50 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group"
+              <PremiumCard key={service.id} delay={index * 0.1} className="bg-white rounded-2xl overflow-hidden shadow-xl border border-purple-100">
+                <motion.div
+                  className="relative h-48 overflow-hidden"
+                  whileHover={{ scale: 1.05 }}
+                  transition={{ duration: 0.3 }}
                 >
-                  <div className="relative h-48 overflow-hidden">
-                    <img
-                      src={service.image}
-                      alt={service.title}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                      loading="lazy"
-                    />
-                    <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-80 group-hover:opacity-60 transition-opacity`}></div>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className={`w-16 h-16 rounded-xl bg-white/50 backdrop-blur-sm/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/30`}>
-                        <ArrowRight className="text-white" size={32} />
-                      </div>
+                  <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-90`}></div>
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/30">
+                      <ArrowRight className="text-white" size={32} />
                     </div>
                   </div>
-                  <div className="p-6">
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                    <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">{service.description}</p>
-                    <Link to={service.route} className="text-accent font-medium inline-flex items-center group-hover:gap-2 transition-all">
-                      Learn More <ArrowRight size={16} className="ml-1" />
-                    </Link>
-                  </div>
-                </TiltCard>
-              </ScrollTriggerSection>
+                </motion.div>
+                <div className="p-6">
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                  <p className="text-gray-600 mb-4">{service.description}</p>
+                  <Link to={service.route} className="text-primary font-semibold inline-flex items-center hover:gap-2 transition-all">
+                    Learn More <ArrowRight size={16} className="ml-1" />
+                  </Link>
+                </div>
+              </PremiumCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/60 backdrop-blur-sm">
+      {/* CTA Section */}
+      <section className="section-padding bg-gradient-to-r from-primary/10 via-accent/10 to-secondary/10 backdrop-blur-sm">
         <div className="container-custom text-center">
-          <ScrollTriggerSection animation="fade-up" delay={0.4}>
-            <SectionHeading
-              subtitle="Get Started"
-              title="Ready to Transform Your Business?"
-            />
-          </ScrollTriggerSection>
-          <ScrollTriggerSection animation="fade-up" delay={0.5}>
-            <p className="text-gray-600 text-body md:text-body text-body-mobile max-w-2xl mx-auto mb-10">
-              Let's discuss how our services can help you achieve your business goals. Contact us for a free consultation.
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">Ready to Transform Your Business?</h2>
+            <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+              Let's discuss how our services can help you achieve your business goals.
             </p>
             <Link to="/contact">
-              <button className="bg-gradient-to-r from-secondary via-accent to-lightAccent text-white px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:shadow-accent/30 hover:scale-105 transition-all">
+              <motion.button
+                className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-10 py-4 rounded-full font-semibold shadow-xl hover:shadow-2xl hover:scale-105 transition-all"
+                whileHover={{ scale: 1.05, boxShadow: "0 20px 40px -10px rgba(107, 33, 168, 0.4)" }}
+                whileTap={{ scale: 0.95 }}
+              >
                 Get in Touch
-              </button>
+              </motion.button>
             </Link>
-          </ScrollTriggerSection>
+          </motion.div>
         </div>
       </section>
 
