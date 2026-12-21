@@ -89,8 +89,18 @@ const PremiumHero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
         >
+          {/* Company Name */}
+          <motion.h2
+            className="text-3xl md:text-5xl font-bold text-white mb-4"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.1 }}
+          >
+            BalaNex Technologies
+          </motion.h2>
+
           <motion.h1
-            className="text-5xl md:text-7xl font-bold text-gray-900 mb-6"
+            className="text-5xl md:text-7xl font-bold text-white mb-6"
             initial={{ scale: 0.9 }}
             animate={{ scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
@@ -101,7 +111,7 @@ const PremiumHero = () => {
           </motion.h1>
 
           <motion.p
-            className="text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
@@ -122,7 +132,7 @@ const PremiumHero = () => {
               </MagneticButton>
             </Link>
             <Link to="/academy">
-              <MagneticButton className="border-2 border-primary text-primary px-8 py-4 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
+              <MagneticButton className="border-2 border-primary text-white px-8 py-4 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
                 Explore Academy
               </MagneticButton>
             </Link>
