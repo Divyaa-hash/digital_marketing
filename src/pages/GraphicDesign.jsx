@@ -131,7 +131,7 @@ const GraphicDesign = () => {
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -154,27 +154,23 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Professional Graphic Design Services for Growing Businesses"
-            description="Your logo, website, advertisements, social media posts and printed materials all contribute to how customers recognise your brand."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
-              <motion.div
+              <TiltCard
                 key={service.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
-                <service.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.description}</p>
-              </motion.div>
+                <service.icon className="text-primary mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                <p className="text-gray-700 text-sm">{service.description}</p>
+              </TiltCard>
             ))}
           </div>
         </div>
