@@ -80,10 +80,10 @@ const Blog = () => {
             {articles.map((article, index) => (
               <PremiumCard key={article.id} delay={index * 0.1} className="bg-white rounded-2xl overflow-hidden shadow-xl border border-purple-100">
                 <div className="p-6">
-                  <span className="text-xs font-semibold text-primary uppercase tracking-wider">{article.category}</span>
-                  <h3 className="text-xl font-bold text-gray-900 mt-2 mb-3">{article.title}</h3>
-                  <p className="text-gray-600 mb-4">{article.excerpt}</p>
-                  <div className="flex items-center justify-between text-sm text-gray-500">
+                  <span className="text-xs font-semibold text-white uppercase tracking-wider">{article.category}</span>
+                  <h3 className="text-xl font-bold text-white mt-2 mb-3">{article.title}</h3>
+                  <p className="text-gray-200 mb-4">{article.excerpt}</p>
+                  <div className="flex items-center justify-between text-sm text-gray-300">
                     <span>{article.date}</span>
                     <span>{article.readTime}</span>
                   </div>

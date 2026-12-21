@@ -38,9 +38,9 @@ const Services = () => {
                   </div>
                 </motion.div>
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                  <p className="text-gray-600 mb-4">{service.description}</p>
-                  <Link to={service.route} className="text-primary font-semibold inline-flex items-center hover:gap-2 transition-all">
+                  <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                  <p className="text-gray-200 mb-4">{service.description}</p>
+                  <Link to={service.route} className="text-white font-semibold inline-flex items-center hover:gap-2 transition-all">
                     Learn More <ArrowRight size={16} className="ml-1" />
                   </Link>
                 </div>

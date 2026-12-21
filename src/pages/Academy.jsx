@@ -22,7 +22,7 @@ const Academy = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-lg text-gray-700 leading-relaxed mb-6"
+              className="text-lg text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -49,8 +49,8 @@ const Academy = () => {
               >
                 <BookOpen className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Practical Learning</h3>
-              <p className="text-gray-600">Hands-on training with real-world projects and case studies.</p>
+              <h3 className="text-xl font-bold text-white mb-3">Practical Learning</h3>
+              <p className="text-gray-200">Hands-on training with real-world projects and case studies.</p>
             </PremiumCard>
             <PremiumCard delay={0.4} className="bg-white rounded-2xl p-8 shadow-xl border border-purple-100">
               <motion.div
@@ -60,8 +60,8 @@ const Academy = () => {
               >
                 <Users className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Expert Guidance</h3>
-              <p className="text-gray-600">Learn from experienced instructors with industry knowledge.</p>
+              <h3 className="text-xl font-bold text-white mb-3">Expert Guidance</h3>
+              <p className="text-gray-200">Learn from experienced instructors with industry knowledge.</p>
             </PremiumCard>
           </div>
         </div>

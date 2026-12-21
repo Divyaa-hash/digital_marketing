@@ -33,8 +33,8 @@ const Contact = () => {
                     <Mail className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-gray-900 mb-1">Email</h3>
-                    <p className="text-gray-600">balanextechnologies@gmail.com</p>
+                    <h3 className="font-bold text-white mb-1">Email</h3>
+                    <p className="text-gray-200">balanextechnologies@gmail.com</p>
                   </div>
                 </div>
               </PremiumCard>
@@ -49,8 +49,8 @@ const Contact = () => {
                     <Phone className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-gray-900 mb-1">Phone</h3>
-                    <p className="text-gray-600">+91 98765 43210</p>
+                    <h3 className="font-bold text-white mb-1">Phone</h3>
+                    <p className="text-gray-200">+91 98765 43210</p>
                   </div>
                 </div>
               </PremiumCard>
@@ -65,8 +65,8 @@ const Contact = () => {
                     <MapPin className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-gray-900 mb-1">Location</h3>
-                    <p className="text-gray-600">India</p>
+                    <h3 className="font-bold text-white mb-1">Location</h3>
+                    <p className="text-gray-200">India</p>
                   </div>
                 </div>
               </PremiumCard>

@@ -47,8 +47,8 @@ const Home = () => {
                     >
                       <feature.icon className="text-white" size={32} />
                     </motion.div>
-                    <AnimatedText text={feature.title} className="text-xl font-bold text-gray-900 mb-3" delay={index * 0.1} />
-                    <p className="text-gray-600">{feature.desc}</p>
+                    <AnimatedText text={feature.title} className="text-xl font-bold text-white mb-3" delay={index * 0.1} />
+                    <p className="text-gray-200">{feature.desc}</p>
                   </GlassCard>
                 </GlowingBorder>
               </ParallaxWrapper>
@@ -82,8 +82,8 @@ const Home = () => {
                     >
                       <stat.icon className="text-white" size={40} />
                     </motion.div>
-                    <AnimatedCounter end={stat.end} suffix={stat.suffix} className="text-4xl font-bold text-gray-900 mb-2" />
-                    <AnimatedText text={stat.label} className="text-gray-600" delay={index * 0.1} />
+                    <AnimatedCounter end={stat.end} suffix={stat.suffix} className="text-4xl font-bold text-white mb-2" />
+                    <AnimatedText text={stat.label} className="text-gray-200" delay={index * 0.1} />
                   </GlassCard>
                 </GlowingBorder>
               </ParallaxWrapper>
@@ -102,8 +102,8 @@ const Home = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <AnimatedText text="Ready to Transform Your Business?" className="text-4xl font-bold text-gray-900 mb-6" delay={0.2} />
-              <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+              <AnimatedText text="Ready to Transform Your Business?" className="text-4xl font-bold text-white mb-6" delay={0.2} />
+              <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
                 Let's discuss how we can help you achieve your goals with innovative digital solutions.
               </p>
               <Link to="/contact">

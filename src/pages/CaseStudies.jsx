@@ -29,7 +29,7 @@ const CaseStudies = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-lg text-gray-700 leading-relaxed mb-6"
+              className="text-lg text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
