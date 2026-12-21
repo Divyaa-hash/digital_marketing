@@ -150,7 +150,7 @@ const WebsiteDevelopment = () => {
         description="Looking for web design and development services in Kallakurichi? Balanex builds responsive, SEO-friendly business websites, e-commerce stores and custom websites."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -173,14 +173,13 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Build a Professional Website That Helps Your Business Grow"
-            description="Customers often search online before choosing a product or service. A professional website helps them understand your business, explore your offerings and find the information they need."
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <TiltCard
                 key={service.title}
