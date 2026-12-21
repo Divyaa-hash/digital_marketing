@@ -156,39 +156,42 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Shooting Services"
             title="Our Video Shooting and Production Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {shootingServices.map((service, index) => (
-              <motion.div
+              <TiltCard
                 key={service.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                delay={index * 0.1}
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
-                <Camera className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-small-desc">{service.desc}</p>
-              </motion.div>
+                <Camera className="text-primary mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                <p className="text-gray-700 text-sm">{service.desc}</p>
+              </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Discuss Your Video Requirements"
-            description="Contact BalaNex Technologies to discuss your video shooting and editing needs in Kallakurichi."
-            className="text-white"
           />
+          <motion.p
+            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Contact BalaNex Technologies to discuss your video shooting and editing needs in Kallakurichi.
+          </motion.p>
           <motion.div
             className="mt-8"
             initial={{ opacity: 0, y: 20 }}
