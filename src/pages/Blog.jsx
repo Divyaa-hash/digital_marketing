@@ -39,7 +39,7 @@ const Blog = () => {
       <BlogHero />
       
       {/* Blog Section */}
-      <section className="section-padding bg-black/50 backdrop-blur-sm">
+      <section className="section-padding bg-black/20 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Insights"

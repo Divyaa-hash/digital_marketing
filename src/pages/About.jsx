@@ -14,7 +14,7 @@ const About = () => {
       <AboutHero />
       
       {/* About Section */}
-      <section className="section-padding bg-black/50 backdrop-blur-sm">
+      <section className="section-padding bg-black/20 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="About Us"
@@ -35,7 +35,7 @@ const About = () => {
       </section>
 
       {/* Two Divisions */}
-      <section className="section-padding bg-black/50 backdrop-blur-sm">
+      <section className="section-padding bg-black/20 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Divisions"

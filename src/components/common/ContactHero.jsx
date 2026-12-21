@@ -25,7 +25,7 @@ const ContactHero = () => {
       />
       
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/30" />
+      <div className="absolute inset-0 bg-black/10" />
 
       {/* Floating contact icons */}
       {contactIcons.map((Icon, index) => (

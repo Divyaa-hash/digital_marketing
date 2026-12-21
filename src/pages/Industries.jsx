@@ -22,7 +22,7 @@ const Industries = () => {
       </Helmet>
       
       {/* Industries Section */}
-      <section className="section-padding bg-black/50 backdrop-blur-sm">
+      <section className="section-padding bg-black/20 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
@@ -30,7 +30,7 @@ const Industries = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {industries.map((industry, index) => (
-              <PremiumCard key={industry.id} delay={index * 0.1} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
+              <PremiumCard key={industry.id} delay={index * 0.1} className="bg-white/95 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
                 <motion.div
                   className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
                   whileHover={{ scale: 1.1, rotate: 360 }}
