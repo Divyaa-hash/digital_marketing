@@ -10,7 +10,7 @@ const CaseStudiesHero = () => {
     <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-secondary/15 via-accent/10 to-primary/15"
+        className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-accent/10 to-primary/20"
         animate={{
           backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
         }}
@@ -23,6 +23,9 @@ const CaseStudiesHero = () => {
           backgroundSize: '400% 400%'
         }}
       />
+      
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Floating case study icons */}
       {caseIcons.map((Icon, index) => (

@@ -10,7 +10,7 @@ const BlogHero = () => {
     <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-primary/10 via-lightAccent/10 to-secondary/10"
+        className="absolute inset-0 bg-gradient-to-br from-primary/20 via-lightAccent/10 to-secondary/20"
         animate={{
           backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
         }}
@@ -23,6 +23,9 @@ const BlogHero = () => {
           backgroundSize: '400% 400%'
         }}
       />
+      
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Floating blog icons */}
       {blogIcons.map((Icon, index) => (

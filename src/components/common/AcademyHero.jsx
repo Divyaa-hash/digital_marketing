@@ -10,7 +10,7 @@ const AcademyHero = () => {
     <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-lightAccent/15 via-primary/10 to-accent/15"
+        className="absolute inset-0 bg-gradient-to-br from-lightAccent/20 via-primary/10 to-accent/20"
         animate={{
           backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
         }}
@@ -23,6 +23,9 @@ const AcademyHero = () => {
           backgroundSize: '400% 400%'
         }}
       />
+      
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Floating academy icons */}
       {academyIcons.map((Icon, index) => (

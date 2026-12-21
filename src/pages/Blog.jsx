@@ -39,7 +39,7 @@ const Blog = () => {
       <BlogHero />
       
       {/* Blog Section */}
-      <section className="section-padding bg-white/50 backdrop-blur-sm">
+      <section className="section-padding bg-black/50 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Insights"
@@ -53,7 +53,7 @@ const Blog = () => {
                 placeholder="Search articles..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 border border-purple-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                className="w-full pl-12 pr-4 py-4 border border-purple-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all bg-white"
               />
             </div>
           </div>

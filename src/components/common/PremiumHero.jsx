@@ -8,7 +8,7 @@ const PremiumHero = () => {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-primary/10 via-accent/5 to-secondary/10"
+        className="absolute inset-0 bg-gradient-to-br from-primary/20 via-accent/10 to-secondary/20"
         animate={{
           backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
         }}
@@ -21,6 +21,9 @@ const PremiumHero = () => {
           backgroundSize: '400% 400%'
         }}
       />
+      
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Floating elements */}
       <motion.div

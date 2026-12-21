@@ -10,7 +10,7 @@ const ContactHero = () => {
     <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-accent/10 via-secondary/10 to-primary/10"
+        className="absolute inset-0 bg-gradient-to-br from-accent/20 via-secondary/10 to-primary/20"
         animate={{
           backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
         }}
@@ -23,6 +23,9 @@ const ContactHero = () => {
           backgroundSize: '400% 400%'
         }}
       />
+      
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Floating contact icons */}
       {contactIcons.map((Icon, index) => (
