@@ -15,7 +15,7 @@ const Academy = () => {
       <AcademyHero />
 
       {/* Academy Section */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="BM Academy"
@@ -44,7 +44,7 @@ const Academy = () => {
       </section>
 
       {/* Courses */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Courses"
@@ -89,7 +89,7 @@ const Academy = () => {
       </section>
 
       {/* Features */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"

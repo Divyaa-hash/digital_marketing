@@ -78,14 +78,27 @@ const SEO = () => {
         description="At BalaNex Technologies, we provide SEO services in Kallakurichi to help businesses improve their organic search visibility, attract relevant visitors and build a stronger online presence."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
+          <SectionHeading
+            subtitle="What We Do"
+            title="Our SEO Services"
+          />
+          <div className="max-w-4xl mx-auto mt-8">
+            <motion.p
+              className="text-2xl font-bold text-gray-900 text-center mb-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Industry-specific digital marketing solutions for every business
+            </motion.p>
             <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
             >
               <p className="text-gray-700 leading-relaxed mb-6">
                 Imagine someone searching Google for a product or service that your business offers. Your website should have a chance to appear when that person is looking for a solution.
@@ -99,8 +112,12 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
+          <SectionHeading
+            subtitle="About SEO"
+            title="What is SEO?"
+          />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
               className="text-gray-700 leading-relaxed"
@@ -114,9 +131,13 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <SectionHeading
+            subtitle="Services"
+            title="SEO Services We Offer"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <TiltCard
                 key={service.title}
@@ -132,19 +153,23 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-8">
+          <SectionHeading
+            subtitle="Benefits"
+            title="Why Choose Our SEO Services?"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start"
+                className="flex items-start bg-white rounded-xl p-4 shadow-md"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
+                <CheckCircle className="text-primary mr-3 flex-shrink-0 mt-1" size={20} />
                 <span className="text-gray-700">{benefit}</span>
               </motion.div>
             ))}
@@ -152,9 +177,13 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto mt-8 space-y-6">
+          <SectionHeading
+            subtitle="Process"
+            title="Our SEO Process"
+          />
+          <div className="max-w-4xl mx-auto mt-12 space-y-6">
             {process.map((item, index) => (
               <TiltCard
                 key={item.step}

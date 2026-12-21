@@ -21,7 +21,7 @@ const CaseStudies = () => {
       </Helmet>
 
       {/* Case Studies Section */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Work"
@@ -59,7 +59,7 @@ const CaseStudies = () => {
       </section>
 
       {/* Case Study 01 */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Case Study 01"
@@ -219,7 +219,7 @@ const CaseStudies = () => {
       </section>
 
       {/* Case Study 02 */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Case Study 02"
@@ -382,7 +382,7 @@ const CaseStudies = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -426,7 +426,7 @@ const CaseStudies = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"

@@ -36,7 +36,7 @@ const Industries = () => {
       </Helmet>
 
       {/* Industries Section */}
-      <section className="section-padding bg-black/40 backdrop-blur-sm">
+      <section className="section-padding bg-white backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"

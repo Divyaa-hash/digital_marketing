@@ -29,6 +29,16 @@ const Services = () => {
             subtitle="What We Do"
             title="Premium Digital Services"
           />
+          <div className="max-w-4xl mx-auto mt-8 mb-12">
+            <motion.p
+              className="text-2xl font-bold text-white text-center"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Industry-specific digital marketing solutions for every business
+            </motion.p>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <PremiumCard key={service.id} delay={index * 0.1} className="bg-white/90 backdrop-blur-md rounded-2xl overflow-hidden shadow-xl border border-purple-100">
