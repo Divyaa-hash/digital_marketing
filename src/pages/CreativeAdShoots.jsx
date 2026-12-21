@@ -72,7 +72,7 @@ const CreativeAdShoots = () => {
         description="At BalaNex Technologies, we provide creative ad shoot services in Kallakurichi including product photography, brand videos, and commercial content creation."
       />
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -92,7 +92,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -114,7 +114,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Benefits"
@@ -138,7 +138,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -166,7 +166,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -186,7 +186,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -198,7 +198,7 @@ const CreativeAdShoots = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Contact Form"

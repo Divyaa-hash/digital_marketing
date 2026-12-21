@@ -156,7 +156,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Shooting Services"
@@ -178,7 +178,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"

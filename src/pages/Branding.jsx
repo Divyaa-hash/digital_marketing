@@ -131,7 +131,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Build Strong Brand"
@@ -150,7 +150,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"

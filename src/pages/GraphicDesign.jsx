@@ -131,7 +131,7 @@ const GraphicDesign = () => {
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."
       />
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -154,7 +154,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"

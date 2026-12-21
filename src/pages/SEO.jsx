@@ -78,7 +78,7 @@ const SEO = () => {
         description="At BalaNex Technologies, we provide SEO services in Kallakurichi to help businesses improve their organic search visibility, attract relevant visitors and build a stronger online presence."
       />
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="What We Do"
@@ -86,7 +86,7 @@ const SEO = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-2xl font-bold text-gray-900 text-center mb-6"
+              className="text-2xl font-bold text-white text-center mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -100,11 +100,11 @@ const SEO = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 Imagine someone searching Google for a product or service that your business offers. Your website should have a chance to appear when that person is looking for a solution.
                 But simply having a website is not enough. Your pages need to be properly structured, relevant to customer searches and easy for search engines to understand.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 Our approach focuses on understanding your business, researching the right keywords and improving your website step by step. We aim to make your website useful for customers while following search engine best practices.
               </p>
             </motion.div>
@@ -112,7 +112,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="About SEO"
@@ -120,7 +120,7 @@ const SEO = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-200 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -131,7 +131,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Services"
@@ -153,7 +153,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Benefits"
@@ -170,14 +170,14 @@ const SEO = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-primary mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{benefit}</span>
+                <span className="text-gray-200">{benefit}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Process"
@@ -191,7 +191,7 @@ const SEO = () => {
                 className="bg-lightBg rounded-xl card-padding shadow-lg"
               >
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-gray-200 font-bold flex-shrink-0">
                     {item.step}
                   </div>
                   <div>
@@ -209,7 +209,7 @@ const SEO = () => {
         <div className="container-custom">
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-200 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -226,7 +226,7 @@ const SEO = () => {
             subtitle="Get Started"
             title="Make Your Website Easier to Discover!"
             description="Your potential customers are already searching online. Give your website the opportunity to reach them with a clear and consistent SEO strategy."
-            className="text-white"
+            className="text-gray-200"
           />
           <motion.div
             className="mt-8"

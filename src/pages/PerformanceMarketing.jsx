@@ -74,7 +74,7 @@ const PerformanceMarketing = () => {
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."
       />
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="About Lead Generation"
@@ -87,10 +87,10 @@ const PerformanceMarketing = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 Performance marketing focuses on driving measurable results such as leads, sales and conversions. Instead of just building brand awareness, performance marketing aims to generate specific actions from potential customers.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 We help businesses reach relevant audiences through platforms like Google Ads, Facebook and Instagram, focusing on campaigns that deliver actual business value.
               </p>
             </motion.div>
@@ -98,7 +98,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Lead Generation"
@@ -111,10 +111,10 @@ const PerformanceMarketing = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 Getting attention online is a good start, but businesses also need opportunities to connect with potential customers. You may have a great product, a useful service or an attractive offer. But if the right people don't discover it, generating enquiries can become difficult.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 We use digital advertising, audience research and conversion-focused marketing activities to support your lead generation goals.
               </p>
             </motion.div>
@@ -122,7 +122,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="What Is Lead Generation"
@@ -130,7 +130,7 @@ const PerformanceMarketing = () => {
           />
           <div className="max-w-4xl mx-auto mt-12">
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-200 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -141,7 +141,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -155,15 +155,15 @@ const PerformanceMarketing = () => {
                 className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <BarChart3 className="text-primary mb-4" size={32} />
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-700 text-sm">{service.desc}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -177,14 +177,14 @@ const PerformanceMarketing = () => {
                 className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
               >
                 <CheckCircle className="text-primary mb-3" size={24} />
-                <h3 className="font-semibold text-gray-900">{industry}</h3>
+                <h3 className="font-semibold text-white">{industry}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -202,8 +202,8 @@ const PerformanceMarketing = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-gray-700 text-sm">{item.desc}</p>
+                    <h3 className="text-xl font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </TiltCard>
@@ -212,14 +212,14 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Let's Connect Your Business With Potential Customers!"
           />
           <motion.p
-            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -239,7 +239,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -251,7 +251,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
@@ -260,7 +260,7 @@ const PerformanceMarketing = () => {
                 title="Ready to Discuss Your Lead Generation Requirements?"
               />
               <motion.p
-                className="text-gray-700 mt-4"
+                className="text-gray-200 mt-4"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

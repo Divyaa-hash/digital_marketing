@@ -83,7 +83,7 @@ const SocialMediaMarketing = () => {
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."
       />
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="About SMM"
@@ -96,10 +96,10 @@ const SocialMediaMarketing = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 Today, customers often visit social media before deciding whether to contact a business. They look at photos, videos, customer feedback, offers and the way a company communicates online. This makes social media an important part of business marketing.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 Whether you are a small shop owner, startup, service provider or established company, we help you use social media with a clear plan instead of posting randomly.
               </p>
             </motion.div>
@@ -107,7 +107,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Social Media"
@@ -124,14 +124,14 @@ const SocialMediaMarketing = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-primary mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{benefit}</span>
+                <span className="text-gray-200">{benefit}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -145,15 +145,15 @@ const SocialMediaMarketing = () => {
                 className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <MessageSquare className="text-primary mb-4" size={32} />
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-700 text-sm">{service.desc}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -174,8 +174,8 @@ const SocialMediaMarketing = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-gray-700 text-sm">{item.desc}</p>
+                    <h3 className="text-xl font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -184,7 +184,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -198,21 +198,21 @@ const SocialMediaMarketing = () => {
                 className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
               >
                 <CheckCircle className="text-primary mb-3" size={24} />
-                <h3 className="font-semibold text-gray-900">{industry}</h3>
+                <h3 className="font-semibold text-white">{industry}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Let's Make Your Social Media Work for Your Business!"
           />
           <motion.p
-            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -232,7 +232,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -244,7 +244,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
@@ -253,7 +253,7 @@ const SocialMediaMarketing = () => {
                 title="Ready to Discuss Your Social Media Strategy?"
               />
               <motion.p
-                className="text-gray-700 mt-4"
+                className="text-gray-200 mt-4"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
