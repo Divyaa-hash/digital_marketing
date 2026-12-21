@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PremiumHero from '../components/common/PremiumHero';
+import IndustriesHero from '../components/common/IndustriesHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -13,7 +13,7 @@ const Industries = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PremiumHero />
+      <IndustriesHero />
       
       <Helmet>
         <title>Digital Marketing Solutions for Industries | BalaNex</title>

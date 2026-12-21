@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { Search, Calendar, ArrowRight, Filter } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PremiumHero from '../components/common/PremiumHero';
+import BlogHero from '../components/common/BlogHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -36,7 +36,7 @@ const Blog = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PremiumHero />
+      <BlogHero />
       
       {/* Blog Section */}
       <section className="section-padding bg-white/50 backdrop-blur-sm">

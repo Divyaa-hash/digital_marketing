@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Target, Users, Zap, Heart, Eye, Lightbulb, ArrowRight, CheckCircle } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PremiumHero from '../components/common/PremiumHero';
+import AboutHero from '../components/common/AboutHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -11,7 +11,7 @@ const About = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PremiumHero />
+      <AboutHero />
       
       {/* About Section */}
       <section className="section-padding bg-white/50 backdrop-blur-sm">

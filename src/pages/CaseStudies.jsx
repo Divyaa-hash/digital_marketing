@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { CheckCircle, TrendingUp, Target, ArrowRight } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import PremiumHero from '../components/common/PremiumHero';
+import CaseStudiesHero from '../components/common/CaseStudiesHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
 
@@ -12,7 +12,7 @@ const CaseStudies = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <PremiumHero />
+      <CaseStudiesHero />
       
       <Helmet>
         <title>Digital Marketing Case Studies | Real Results & Business Growth</title>
@@ -24,7 +24,7 @@ const CaseStudies = () => {
       <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
-            subtitle="Real Results"
+            subtitle="Our Work"
             title="Success Stories"
           />
           <div className="max-w-4xl mx-auto mt-8">
