@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, TrendingUp, Users, BarChart3, Zap, Target, Globe, Sparkles } from 'lucide-react';
+import MagneticButton from './MagneticButton';
 
 const PremiumHero = () => {
   return (
@@ -112,23 +113,15 @@ const PremiumHero = () => {
             transition={{ duration: 0.8, delay: 0.7 }}
           >
             <Link to="/contact">
-              <motion.button
-                className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl hover:scale-105 transition-all"
-                whileHover={{ scale: 1.05, boxShadow: "0 20px 40px -10px rgba(107, 33, 168, 0.4)" }}
-                whileTap={{ scale: 0.95 }}
-              >
+              <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
                 Get Started
                 <ArrowRight className="inline ml-2" size={20} />
-              </motion.button>
+              </MagneticButton>
             </Link>
             <Link to="/academy">
-              <motion.button
-                className="border-2 border-primary text-primary px-8 py-4 rounded-full font-semibold hover:bg-primary hover:text-white transition-all"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-              >
+              <MagneticButton className="border-2 border-primary text-primary px-8 py-4 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">
                 Explore Academy
-              </motion.button>
+              </MagneticButton>
             </Link>
           </motion.div>
         </motion.div>
