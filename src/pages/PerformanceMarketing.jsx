@@ -74,9 +74,37 @@ const PerformanceMarketing = () => {
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
+          <SectionHeading
+            subtitle="About Lead Generation"
+            title="What is Performance Marketing?"
+          />
+          <div className="max-w-4xl mx-auto mt-8">
+            <motion.div
+              className="prose prose-lg max-w-none"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <p className="text-gray-700 leading-relaxed mb-6">
+                Performance marketing focuses on driving measurable results such as leads, sales and conversions. Instead of just building brand awareness, performance marketing aims to generate specific actions from potential customers.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                We help businesses reach relevant audiences through platforms like Google Ads, Facebook and Instagram, focusing on campaigns that deliver actual business value.
+              </p>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
+        <div className="container-custom">
+          <SectionHeading
+            subtitle="Why Lead Generation"
+            title="Why Does Your Business Need Lead Generation?"
+          />
+          <div className="max-w-4xl mx-auto mt-12">
             <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
@@ -94,13 +122,13 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What Is Lead Generation"
             title="What Is Lead Generation?"
           />
-          <div className="max-w-4xl mx-auto mt-8">
+          <div className="max-w-4xl mx-auto mt-12">
             <motion.p
               className="text-gray-700 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
@@ -113,69 +141,69 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Our Lead Generation Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
-                <Target className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.desc}</p>
+                <BarChart3 className="text-primary mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                <p className="text-gray-700 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
             title="Lead Generation for Different Industries"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
             {industries.map((industry, index) => (
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-white rounded-xl card-padding"
+                className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
               >
-                <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{industry}</h3>
+                <CheckCircle className="text-primary mb-3" size={24} />
+                <h3 className="font-semibold text-gray-900">{industry}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
             title="Our Lead Generation Process"
           />
-          <div className="max-w-4xl mx-auto mt-8 space-y-6">
+          <div className="max-w-4xl mx-auto mt-12 space-y-6">
             {process.map((item, index) => (
               <TiltCard
                 key={item.step}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold flex-shrink-0">
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
+                    <p className="text-gray-700 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </TiltCard>
@@ -184,14 +212,20 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Let's Connect Your Business With Potential Customers!"
-            description="The right marketing campaign can create opportunities for meaningful conversations with potential buyers."
-            className="text-white"
           />
+          <motion.p
+            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            The right marketing campaign can create opportunities for meaningful conversations with potential buyers.
+          </motion.p>
           <motion.div
             className="mt-8"
             initial={{ opacity: 0, y: 20 }}
@@ -205,29 +239,36 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
             title="Frequently Asked Questions"
           />
-          <div className="max-w-4xl mx-auto mt-8">
+          <div className="max-w-4xl mx-auto mt-12">
             <FAQAccordion faqs={faqs} />
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <SectionHeading
                 subtitle="Enquiry"
                 title="Ready to Discuss Your Lead Generation Requirements?"
-                description="Contact BalaNex Technologies today for lead generation services in Kallakurichi."
               />
+              <motion.p
+                className="text-gray-700 mt-4"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+              >
+                Contact BalaNex Technologies today for lead generation services in Kallakurichi.
+              </motion.p>
               <div className="mt-8">
-                <Link to="/contact" className="inline-flex items-center text-accent font-medium hover:gap-2 transition-all">
+                <Link to="/contact" className="inline-flex items-center text-primary font-medium hover:gap-2 transition-all">
                   Contact Us <ArrowRight size={16} className="ml-1" />
                 </Link>
               </div>
