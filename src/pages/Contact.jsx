@@ -23,7 +23,7 @@ const Contact = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
             {/* Contact Info */}
             <div className="space-y-6">
-              <PremiumCard delay={0.2} className="bg-white rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.2} className="bg-white/90 backdrop-blur-md rounded-2xl p-6 shadow-xl border border-purple-100">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg flex-shrink-0"
@@ -33,13 +33,13 @@ const Contact = () => {
                     <Mail className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-white mb-1">Email</h3>
-                    <p className="text-gray-200">balanextechnologies@gmail.com</p>
+                    <h3 className="font-bold text-gray-900 mb-1">Email</h3>
+                    <p className="text-gray-700">balanextechnologies@gmail.com</p>
                   </div>
                 </div>
               </PremiumCard>
 
-              <PremiumCard delay={0.3} className="bg-white rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.3} className="bg-white/90 backdrop-blur-md rounded-2xl p-6 shadow-xl border border-purple-100">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-secondary flex items-center justify-center shadow-lg flex-shrink-0"
@@ -49,13 +49,13 @@ const Contact = () => {
                     <Phone className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-white mb-1">Phone</h3>
-                    <p className="text-gray-200">+91 98765 43210</p>
+                    <h3 className="font-bold text-gray-900 mb-1">Phone</h3>
+                    <p className="text-gray-700">+91 98765 43210</p>
                   </div>
                 </div>
               </PremiumCard>
 
-              <PremiumCard delay={0.4} className="bg-white rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.4} className="bg-white/90 backdrop-blur-md rounded-2xl p-6 shadow-xl border border-purple-100">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary to-primary flex items-center justify-center shadow-lg flex-shrink-0"
@@ -65,15 +65,15 @@ const Contact = () => {
                     <MapPin className="text-white" size={24} />
                   </motion.div>
                   <div>
-                    <h3 className="font-bold text-white mb-1">Location</h3>
-                    <p className="text-gray-200">India</p>
+                    <h3 className="font-bold text-gray-900 mb-1">Location</h3>
+                    <p className="text-gray-700">India</p>
                   </div>
                 </div>
               </PremiumCard>
             </div>
 
             {/* Contact Form */}
-            <PremiumCard delay={0.5} className="bg-white rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.5} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
               <EnquiryForm />
             </PremiumCard>
           </div>

@@ -41,7 +41,7 @@ const Academy = () => {
             title="Premium Training Programs"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
-            <PremiumCard delay={0.2} className="bg-white rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.2} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
               <motion.div
                 className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
                 whileHover={{ scale: 1.1, rotate: 360 }}
@@ -49,10 +49,10 @@ const Academy = () => {
               >
                 <BookOpen className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-white mb-3">Practical Learning</h3>
-              <p className="text-gray-200">Hands-on training with real-world projects and case studies.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Practical Learning</h3>
+              <p className="text-gray-700">Hands-on training with real-world projects and case studies.</p>
             </PremiumCard>
-            <PremiumCard delay={0.4} className="bg-white rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.4} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
               <motion.div
                 className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-accent to-secondary flex items-center justify-center shadow-xl"
                 whileHover={{ scale: 1.1, rotate: 360 }}
@@ -60,8 +60,8 @@ const Academy = () => {
               >
                 <Users className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-white mb-3">Expert Guidance</h3>
-              <p className="text-gray-200">Learn from experienced instructors with industry knowledge.</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Expert Guidance</h3>
+              <p className="text-gray-700">Learn from experienced instructors with industry knowledge.</p>
             </PremiumCard>
           </div>
         </div>
