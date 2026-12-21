@@ -22,10 +22,19 @@ const About = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
+              className="text-2xl font-bold text-white text-center mb-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Building Digital Solutions & Empowering Careers
+            </motion.p>
+            <motion.p
               className="text-lg text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
             >
               At BalaNex, we believe growth comes from the right ideas, the right technology and the willingness to keep learning.
               We bring together digital marketing, technology solutions, AI-powered automation and practical education under one vision.
