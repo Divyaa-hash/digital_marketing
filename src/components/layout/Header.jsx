@@ -45,7 +45,7 @@ const Header = () => {
   return (
     <motion.header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/60 backdrop-blur-md shadow-lg' : 'bg-white/50 backdrop-blur-md shadow-md'
+        isScrolled ? 'bg-white shadow-lg' : 'bg-white shadow-md'
       }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
