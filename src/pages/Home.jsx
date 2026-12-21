@@ -6,7 +6,6 @@ import Footer from '../components/layout/Footer';
 import PremiumHero from '../components/common/PremiumHero';
 import PremiumCard from '../components/common/PremiumCard';
 import GlassCard from '../components/common/GlassCard';
-import AnimatedGradientBackground from '../components/common/AnimatedGradientBackground';
 import MagneticButton from '../components/common/MagneticButton';
 import AnimatedText from '../components/common/AnimatedText';
 import SectionHeading from '../components/common/SectionHeading';
@@ -30,95 +29,89 @@ const Home = () => {
 
       {/* Features Section */}
       <section className="section-padding relative overflow-hidden">
-        <AnimatedGradientBackground>
-          <div className="container-custom relative z-10">
-            <SectionHeading
-              subtitle="Why Choose Us"
-              title="Premium Digital Solutions"
-            />
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
-              {features.map((feature, index) => (
-                <ParallaxWrapper key={feature.title} speed={0.2 + index * 0.1}>
-                  <GlowingBorder color="primary" className="h-full">
-                    <GlassCard delay={index * 0.1} className="h-full p-8">
-                      <motion.div
-                        className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${feature.color} flex items-center justify-center mb-6 shadow-xl`}
-                        whileHover={{ scale: 1.1, rotate: 360 }}
-                        transition={{ duration: 0.5 }}
-                      >
-                        <feature.icon className="text-white" size={32} />
-                      </motion.div>
-                      <AnimatedText text={feature.title} className="text-xl font-bold text-gray-900 mb-3" delay={index * 0.1} />
-                      <p className="text-gray-600">{feature.desc}</p>
-                    </GlassCard>
-                  </GlowingBorder>
-                </ParallaxWrapper>
-              ))}
-            </div>
+        <div className="container-custom relative z-10">
+          <SectionHeading
+            subtitle="Why Choose Us"
+            title="Premium Digital Solutions"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+            {features.map((feature, index) => (
+              <ParallaxWrapper key={feature.title} speed={0.2 + index * 0.1}>
+                <GlowingBorder color="primary" className="h-full">
+                  <GlassCard delay={index * 0.1} className="h-full p-8">
+                    <motion.div
+                      className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${feature.color} flex items-center justify-center mb-6 shadow-xl`}
+                      whileHover={{ scale: 1.1, rotate: 360 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      <feature.icon className="text-white" size={32} />
+                    </motion.div>
+                    <AnimatedText text={feature.title} className="text-xl font-bold text-gray-900 mb-3" delay={index * 0.1} />
+                    <p className="text-gray-600">{feature.desc}</p>
+                  </GlassCard>
+                </GlowingBorder>
+              </ParallaxWrapper>
+            ))}
           </div>
-        </AnimatedGradientBackground>
+        </div>
       </section>
 
       {/* Stats Section */}
       <section className="section-padding relative overflow-hidden">
-        <AnimatedGradientBackground>
-          <div className="container-custom relative z-10">
-            <SectionHeading
-              subtitle="Our Impact"
-              title="Numbers That Matter"
-            />
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
-              {[
-                { icon: TrendingUp, end: 500, suffix: '+', label: 'Campaigns' },
-                { icon: Users, end: 200, suffix: '+', label: 'Clients' },
-                { icon: BarChart3, end: 150, suffix: '%', label: 'ROI' },
-                { icon: Target, end: 98, suffix: '%', label: 'Satisfaction' }
-              ].map((stat, index) => (
-                <ParallaxWrapper key={stat.label} speed={0.15 + index * 0.05}>
-                  <GlowingBorder color="accent" className="h-full">
-                    <GlassCard delay={index * 0.1} className="h-full p-8 text-center">
-                      <motion.div
-                        className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
-                        whileHover={{ scale: 1.1, rotate: 15 }}
-                        transition={{ duration: 0.3 }}
-                      >
-                        <stat.icon className="text-white" size={40} />
-                      </motion.div>
-                      <AnimatedCounter end={stat.end} suffix={stat.suffix} className="text-4xl font-bold text-gray-900 mb-2" />
-                      <AnimatedText text={stat.label} className="text-gray-600" delay={index * 0.1} />
-                    </GlassCard>
-                  </GlowingBorder>
-                </ParallaxWrapper>
-              ))}
-            </div>
+        <div className="container-custom relative z-10">
+          <SectionHeading
+            subtitle="Our Impact"
+            title="Numbers That Matter"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
+            {[
+              { icon: TrendingUp, end: 500, suffix: '+', label: 'Campaigns' },
+              { icon: Users, end: 200, suffix: '+', label: 'Clients' },
+              { icon: BarChart3, end: 150, suffix: '%', label: 'ROI' },
+              { icon: Target, end: 98, suffix: '%', label: 'Satisfaction' }
+            ].map((stat, index) => (
+              <ParallaxWrapper key={stat.label} speed={0.15 + index * 0.05}>
+                <GlowingBorder color="accent" className="h-full">
+                  <GlassCard delay={index * 0.1} className="h-full p-8 text-center">
+                    <motion.div
+                      className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
+                      whileHover={{ scale: 1.1, rotate: 15 }}
+                      transition={{ duration: 0.3 }}
+                    >
+                      <stat.icon className="text-white" size={40} />
+                    </motion.div>
+                    <AnimatedCounter end={stat.end} suffix={stat.suffix} className="text-4xl font-bold text-gray-900 mb-2" />
+                    <AnimatedText text={stat.label} className="text-gray-600" delay={index * 0.1} />
+                  </GlassCard>
+                </GlowingBorder>
+              </ParallaxWrapper>
+            ))}
           </div>
-        </AnimatedGradientBackground>
+        </div>
       </section>
 
       {/* CTA Section */}
       <section className="section-padding relative overflow-hidden">
-        <AnimatedGradientBackground>
-          <div className="container-custom text-center relative z-10">
-            <ParallaxWrapper speed={0.3}>
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-              >
-                <AnimatedText text="Ready to Transform Your Business?" className="text-4xl font-bold text-gray-900 mb-6" delay={0.2} />
-                <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
-                  Let's discuss how we can help you achieve your goals with innovative digital solutions.
-                </p>
-                <Link to="/contact">
-                  <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-10 py-4 rounded-full font-semibold shadow-xl hover:shadow-2xl transition-all">
-                    Start Your Journey
-                    <ArrowRight className="inline ml-2" size={20} />
-                  </MagneticButton>
-                </Link>
-              </motion.div>
-            </ParallaxWrapper>
-          </div>
-        </AnimatedGradientBackground>
+        <div className="container-custom text-center relative z-10">
+          <ParallaxWrapper speed={0.3}>
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              <AnimatedText text="Ready to Transform Your Business?" className="text-4xl font-bold text-gray-900 mb-6" delay={0.2} />
+              <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+                Let's discuss how we can help you achieve your goals with innovative digital solutions.
+              </p>
+              <Link to="/contact">
+                <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-10 py-4 rounded-full font-semibold shadow-xl hover:shadow-2xl transition-all">
+                  Start Your Journey
+                  <ArrowRight className="inline ml-2" size={20} />
+                </MagneticButton>
+              </Link>
+            </motion.div>
+          </ParallaxWrapper>
+        </div>
       </section>
 
       <Footer />

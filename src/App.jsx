@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useState, useEffect, lazy, Suspense } from 'react';
 import LoadingScreen from './components/common/LoadingScreen';
 import CustomCursor from './components/common/CustomCursor';
-import AnimatedBackground from './components/common/AnimatedBackground';
+import ScrollingBackground from './components/common/ScrollingBackground';
 import Global3DEffect from './components/common/Global3DEffect';
 
 // Lazy load all page components for code splitting
@@ -77,7 +77,7 @@ function App() {
 
   return (
     <HelmetProvider>
-      <AnimatedBackground />
+      <ScrollingBackground />
       <Global3DEffect>
         <Router>
           <CustomCursor />
