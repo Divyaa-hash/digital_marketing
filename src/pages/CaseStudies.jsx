@@ -29,10 +29,19 @@ const CaseStudies = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
+              className="text-2xl font-bold text-white text-center mb-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Real Results from Real Clients - See Our Success Stories
+            </motion.p>
+            <motion.p
               className="text-lg text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
             >
               Discover how our digital marketing strategies help businesses generate quality leads, improve online visibility, and increase sales. From Meta Ads lead generation to Google Business Profile optimization, we deliver result-oriented digital marketing solutions.
             </motion.p>

@@ -23,10 +23,19 @@ const Academy = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
+              className="text-2xl font-bold text-white text-center mb-6"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Practical Training for Digital Marketing & SAP
+            </motion.p>
+            <motion.p
               className="text-lg text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
             >
               Practical training in Digital Marketing and SAP that prepares you for real-world challenges. Develop skills through hands-on projects, expert guidance, and industry-relevant curriculum.
             </motion.p>

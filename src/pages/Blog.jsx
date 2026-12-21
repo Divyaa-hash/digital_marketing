@@ -93,6 +93,16 @@ const Blog = () => {
             subtitle="Insights"
             title="Latest Articles"
           />
+          <div className="max-w-4xl mx-auto mt-8 mb-8">
+            <motion.p
+              className="text-2xl font-bold text-white text-center"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Insights, Tips, and Strategies for Digital Marketing Success
+            </motion.p>
+          </div>
           <div className="max-w-4xl mx-auto mb-8">
             <div className="relative">
               <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" size={20} />

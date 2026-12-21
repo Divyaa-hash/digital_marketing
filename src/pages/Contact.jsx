@@ -20,6 +20,16 @@ const Contact = () => {
             subtitle="Get in Touch"
             title="Let's Talk"
           />
+          <div className="max-w-4xl mx-auto mt-8 mb-12">
+            <motion.p
+              className="text-2xl font-bold text-white text-center"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Let's discuss how we can help you achieve your goals
+            </motion.p>
+          </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
             {/* Contact Info */}
             <div className="space-y-6">

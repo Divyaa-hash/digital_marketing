@@ -42,6 +42,16 @@ const Industries = () => {
             subtitle="Industries We Serve"
             title="Industry-Specific Solutions"
           />
+          <div className="max-w-4xl mx-auto mt-8 mb-12">
+            <motion.p
+              className="text-2xl font-bold text-white text-center"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+            >
+              Industry-specific digital marketing solutions for every business
+            </motion.p>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {industries.map((industry, index) => {
               const IconComponent = iconMap[industry.icon] || Building;
