@@ -12,7 +12,7 @@ const Footer = () => {
   const isAcademyPage = location.pathname.startsWith('/academy');
 
   return (
-    <footer className="relative bg-midnight text-white overflow-hidden">
+    <footer className="relative bg-black/80 backdrop-blur-md text-white overflow-hidden border-t border-white/10">
       {/* Animated gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-midnight via-secondary to-midnight opacity-95"></div>
       

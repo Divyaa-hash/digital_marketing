@@ -8,12 +8,10 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import TiltCard from '../components/common/TiltCard';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
-import AnimatedBackground from '../components/common/AnimatedBackground';
 
 const CaseStudies = () => {
   return (
-    <AnimatedBackground backgroundType="case-studies">
-      <div className="min-h-screen">
+    <div className="min-h-screen">
       <Helmet>
         <title>Digital Marketing Case Studies | Real Results & Business Growth</title>
         <meta name="description" content="Discover how our digital marketing strategies help businesses generate quality leads, improve online visibility, and increase sales. Real results from Meta Ads, SEO, and Google Business Profile optimization." />
@@ -27,7 +25,7 @@ const CaseStudies = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="prose prose-lg max-w-none mb-12">
@@ -39,7 +37,7 @@ const CaseStudies = () => {
 
           {/* Case Study 01: Kore Engineering */}
           <ScrollTriggerSection direction="up" delay={0.3}>
-            <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
+            <div className="bg-black/70 backdrop-blur-sm rounded-2xl card-padding lg:p-12 mb-16">
               <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
                 Case Study 01
@@ -53,19 +51,19 @@ const CaseStudies = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Industry</p>
                 <p className="font-semibold text-midnight">Industrial Engineering</p>
               </TiltCard>
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Client</p>
                 <p className="font-semibold text-midnight">Kore Engineering</p>
               </TiltCard>
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Business Products</p>
                 <p className="font-semibold text-midnight">Electric Motors, Pumps & Compressors</p>
               </TiltCard>
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Services Provided</p>
                 <p className="font-semibold text-midnight text-small-desc">Social Media Marketing, Meta Ads, Google Business Profile</p>
               </TiltCard>
@@ -105,19 +103,19 @@ const CaseStudies = () => {
                   Our Digital Marketing Strategy
                 </h3>
                 <div className="space-y-4">
-                  <div className="bg-white rounded-lg p-6">
+                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6">
                     <h4 className="font-semibold text-midnight mb-2">1. Social Media Marketing for Brand Awareness</h4>
                     <p className="text-gray-600 text-body md:text-body text-body-mobile">
                       We managed social media marketing activities to improve the company's online presence, showcase its industrial products, and build brand awareness among potential customers.
                     </p>
                   </div>
-                  <div className="bg-white rounded-lg p-6">
+                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6">
                     <h4 className="font-semibold text-midnight mb-2">2. Google Business Profile Optimization for Organic Leads</h4>
                     <p className="text-gray-600 text-body md:text-body text-body-mobile">
                       We optimized the client's Google Business Profile to improve local search visibility and help potential customers discover the business through Google. Our organic marketing efforts helped generate enquiries through Google Search, including a customer enquiry that converted into an electric motor sale.
                     </p>
                   </div>
-                  <div className="bg-white rounded-lg p-6">
+                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6">
                     <h4 className="font-semibold text-midnight mb-2">3. Meta Ads Campaign Management for Industrial Lead Generation</h4>
                     <p className="text-gray-600 text-body md:text-body text-body-mobile">
                       We created and managed targeted Meta Ads campaigns to generate product enquiries while maintaining an affordable advertising budget. The campaign focused on attracting potential customers interested in industrial pumps and related products.
@@ -134,19 +132,19 @@ const CaseStudies = () => {
                 <div className="bg-gradient-to-br from-accent/10 to-secondary/10 rounded-xl p-6">
                   <p className="font-semibold text-midnight mb-4">Campaign: Pumps Leads Offers 1010</p>
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Messaging Conversations</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">73</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Total Advertising Spend</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">₹386.78</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Cost Per Conversation</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">₹5.30</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Total Impressions</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">10,795</p>
                     </div>
@@ -189,7 +187,7 @@ const CaseStudies = () => {
 
           {/* Case Study 02: Photography Business */}
           <ScrollTriggerSection direction="up" delay={0.4}>
-            <div className="bg-lightBg rounded-2xl card-padding lg:p-12 mb-16">
+            <div className="bg-black/70 backdrop-blur-sm rounded-2xl card-padding lg:p-12 mb-16">
               <div className="mb-8">
               <span className="px-4 py-2 bg-accent/10 text-accent text-label font-semibold rounded-full mb-4 inline-block">
                 Case Study 02
@@ -203,15 +201,15 @@ const CaseStudies = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Industry</p>
                 <p className="font-semibold text-midnight">Photography & Creative Services</p>
               </TiltCard>
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Location</p>
                 <p className="font-semibold text-midnight">Coimbatore, Tamil Nadu</p>
               </TiltCard>
-              <TiltCard className="bg-white rounded-lg p-4">
+              <TiltCard className="bg-black/60 backdrop-blur-sm rounded-lg p-4">
                 <p className="text-label text-gray-500 mb-1">Service Provided</p>
                 <p className="font-semibold text-midnight">Meta Ads Campaign Management</p>
               </TiltCard>
@@ -268,19 +266,19 @@ const CaseStudies = () => {
                 </h3>
                 <div className="bg-gradient-to-br from-accent/10 to-secondary/10 rounded-xl p-6">
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Total Advertising Budget</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">₹300</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Leads Generated</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">10</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Lead Conversion</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">✓ Success</p>
                     </div>
-                    <div className="bg-white rounded-lg p-4 text-center">
+                    <div className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                       <p className="text-label text-gray-500 mb-1">Client Satisfaction</p>
                       <p className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-accent">High</p>
                     </div>
@@ -306,7 +304,7 @@ const CaseStudies = () => {
 
               <div>
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Client Testimonial</h3>
-                <div className="bg-white rounded-lg p-6 border-l-4 border-accent">
+                <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6 border-l-4 border-accent">
                   <p className="text-gray-700 text-body md:text-body text-body-mobile italic mb-4">
                     "I'm really happy with the service provided by your team. They handled our Meta Ads campaign very professionally and helped us get quality leads at a very affordable price.
                   </p>
@@ -359,7 +357,7 @@ const CaseStudies = () => {
               'Local SEO Services',
               'Digital Marketing for Small Businesses'
             ].map((service, index) => (
-              <TiltCard key={index} delay={index * 0.05} className="bg-white rounded-lg p-4 text-center">
+              <TiltCard key={index} delay={index * 0.05} className="bg-black/60 backdrop-blur-sm rounded-lg p-4 text-center">
                 <p className="text-body md:text-body text-body-mobile text-midnight font-medium">{service}</p>
               </TiltCard>
             ))}
@@ -387,8 +385,7 @@ const CaseStudies = () => {
       </section>
 
       <Footer />
-      </div>
-    </AnimatedBackground>
+    </div>
   );
 };
 

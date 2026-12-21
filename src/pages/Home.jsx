@@ -11,25 +11,23 @@ import MagneticButton from '../components/common/MagneticButton';
 import ScrollReveal from '../components/common/ScrollReveal';
 import AnimatedCounter from '../components/common/AnimatedCounter';
 import ScrollTriggerSection from '../components/common/ScrollTriggerSection';
-import AnimatedBackground from '../components/common/AnimatedBackground';
 
 
 const Home = () => {
   return (
-    <AnimatedBackground backgroundType="home">
-      <div className="min-h-screen">
-        <Header />
+    <div className="min-h-screen">
+      <Header />
 
-        <CinematicHero
-          title="INNOVATE • AUTOMATE • ELEVATE"
-          subtitle="BALANEX TECHNOLOGIES"
-          subtitleClassName="text-xl md:text-2xl font-bold tracking-widest text-secondary"
-          titleClassName="text-xl md:text-2xl lg:text-3xl"
-          description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through Social Media Marketing, SEO, Google Ads, Meta Ads, Lead Generation, and Website Design & Development. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities through BM Academy."
-          heroLayout="center"
-        />
+      <CinematicHero
+        title="INNOVATE • AUTOMATE • ELEVATE"
+        subtitle="BALANEX TECHNOLOGIES"
+        subtitleClassName="text-xl md:text-2xl font-bold tracking-widest text-secondary"
+        titleClassName="text-xl md:text-2xl lg:text-3xl"
+        description="Building Digital Solutions. Empowering Future Careers. We help businesses grow through Social Media Marketing, SEO, Google Ads, Meta Ads, Lead Generation, and Website Design & Development. We also empower students and professionals with practical skills, industry-oriented training and career development opportunities through BM Academy."
+        heroLayout="center"
+      />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -46,7 +44,7 @@ const Home = () => {
               { icon: BookOpen, title: 'Practical Learning', desc: 'Skill development, hands-on projects and career guidance.' }
             ].map((item, index) => (
               <ScrollTriggerSection key={item.title} animation="fade-up" delay={0.3 + index * 0.1}>
-                <TiltCard delay={index * 0.15} className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+                <TiltCard delay={index * 0.15} className="bg-white/90 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                   <item.icon className="text-accent mb-4" size={32} />
                   <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
                   <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -65,7 +63,7 @@ const Home = () => {
       </section>
 
       {/* Business Growth Visuals Section */}
-      <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-midnight">
+      <section className="section-padding bg-black/70 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="flex flex-col md:flex-row items-center gap-8 mb-12">
@@ -144,8 +142,7 @@ const Home = () => {
       </section>
 
       <Footer />
-      </div>
-    </AnimatedBackground>
+    </div>
   );
 };
 
