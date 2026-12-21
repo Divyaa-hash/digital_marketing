@@ -20,7 +20,7 @@ const About = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white/80 backdrop-blur-sm">
+      <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="max-w-4xl mx-auto">
@@ -38,11 +38,11 @@ const About = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/90 backdrop-blur-sm">
+      <section className="section-padding bg-white/60 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-5xl mx-auto mt-8">
             <ScrollTriggerSection animation="fade-left" delay={0.4}>
-              <TiltCard delay={0} className="bg-white/95 backdrop-blur-sm rounded-2xl card-padding shadow-lg">
+              <TiltCard delay={0} className="bg-white/70 backdrop-blur-sm rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
                   src="/images/balanex-logo-official.png"
@@ -71,7 +71,7 @@ const About = () => {
             </TiltCard>
             </ScrollTriggerSection>
             <ScrollTriggerSection animation="fade-right" delay={0.5}>
-              <TiltCard delay={0.2} className="bg-white/95 backdrop-blur-sm rounded-2xl card-padding shadow-lg">
+              <TiltCard delay={0.2} className="bg-white/70 backdrop-blur-sm rounded-2xl card-padding shadow-lg">
               <div className="flex flex-col items-center text-center mb-4">
                 <img
                   src="/images/bm-academy-logo-official.png"
@@ -105,7 +105,7 @@ const About = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-white/70 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Leadership"
@@ -113,7 +113,7 @@ const About = () => {
           />
           <div className="max-w-4xl mx-auto">
             <TiltCard
-              className="bg-white/90 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
+              className="bg-white/60 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -147,7 +147,7 @@ const About = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/90 backdrop-blur-sm">
+      <section className="section-padding bg-white/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Approach"
@@ -155,11 +155,11 @@ const About = () => {
             description="Every business has different goals, and every learner has a different starting point. We take the time to understand those needs and focus on steady, meaningful progress."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
-            <TiltCard className="bg-white/95 backdrop-blur-sm rounded-xl card-padding shadow-lg">
+            <TiltCard className="bg-white/70 backdrop-blur-sm rounded-xl card-padding shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">For Businesses</h4>
               <p className="text-gray-600 text-body md:text-body text-body-mobile font-semibold">Research → Strategy → Execute → Measure → Optimize → Scale</p>
             </TiltCard>
-            <TiltCard className="bg-white/95 backdrop-blur-sm rounded-xl card-padding shadow-lg">
+            <TiltCard className="bg-white/70 backdrop-blur-sm rounded-xl card-padding shadow-lg">
               <h4 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">For Learners</h4>
               <p className="text-gray-600 text-body md:text-body text-body-mobile font-semibold">Learn → Practice → Build → Gain Experience → Grow</p>
             </TiltCard>
@@ -172,21 +172,21 @@ const About = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/95 backdrop-blur-sm">
+      <section className="section-padding bg-white/70 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Vision & Mission"
             title="Let's Build Something That Moves You Forward!"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-4xl mx-auto mt-8">
-            <TiltCard className="bg-white/90 backdrop-blur-sm rounded-xl card-padding shadow-lg">
+            <TiltCard className="bg-white/60 backdrop-blur-sm rounded-xl card-padding shadow-lg">
               <Eye className="text-accent mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Our Vision</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">
                 To build a trusted brand that brings together digital innovation, business growth and professional education — creating better opportunities for businesses and individuals.
               </p>
             </TiltCard>
-            <TiltCard className="bg-white/90 backdrop-blur-sm rounded-xl card-padding shadow-lg">
+            <TiltCard className="bg-white/60 backdrop-blur-sm rounded-xl card-padding shadow-lg">
               <Target className="text-secondary mb-4" size={40} />
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Our Mission</h3>
               <p className="text-gray-600 text-body md:text-body text-body-mobile">

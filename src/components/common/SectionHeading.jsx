@@ -13,7 +13,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
     >
       {/* Decorative Line */}
       <motion.div
-        className="w-20 h-1 bg-gradient-to-r from-accent to-secondary mx-auto mb-4"
+        className="w-20 h-1 bg-gradient-to-r from-lightAccent to-primary mx-auto mb-4"
         initial={{ width: 0, opacity: 0 }}
         whileInView={{ width: 80, opacity: 1 }}
         viewport={{ once: true }}
@@ -22,7 +22,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
 
       {subtitle && (
         <motion.p
-          className="text-accent font-semibold text-label uppercase tracking-wider mb-2"
+          className="text-primary font-semibold text-label uppercase tracking-wider mb-2"
           initial={{ opacity: 0, y: -10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -34,7 +34,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       
       {/* Word-by-word title reveal */}
       <motion.h2
-        className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight mb-3"
+        className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-gray-900 mb-3"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -56,7 +56,7 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
       
       {description && (
         <motion.p
-          className="text-body md:text-body text-body-mobile text-small-desc text-gray-600 max-w-3xl mx-auto"
+          className="text-body md:text-body text-body-mobile text-gray-600 max-w-3xl mx-auto"
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

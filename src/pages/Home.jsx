@@ -27,7 +27,7 @@ const Home = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white/80 backdrop-blur-sm">
+      <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -44,7 +44,7 @@ const Home = () => {
               { icon: BookOpen, title: 'Practical Learning', desc: 'Skill development, hands-on projects and career guidance.' }
             ].map((item, index) => (
               <ScrollTriggerSection key={item.title} animation="fade-up" delay={0.3 + index * 0.1}>
-                <TiltCard delay={index * 0.15} className="bg-white/90 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+                <TiltCard delay={index * 0.15} className="bg-white/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                   <item.icon className="text-accent mb-4" size={32} />
                   <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
                   <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -63,7 +63,7 @@ const Home = () => {
       </section>
 
       {/* Business Growth Visuals Section */}
-      <section className="section-padding bg-white/80 backdrop-blur-sm">
+      <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="flex flex-col md:flex-row items-center gap-8 mb-12">

@@ -7,15 +7,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Premium modern color theme
-        primary: '#1E3A8A',
-        secondary: '#4F46E5',
-        accent: '#6366F1',
-        lightAccent: '#818CF8',
-        lightBg: '#F8FAFC',
-        midnight: '#0F172A',
-        surface: '#FFFFFF',
-        card: '#F1F5F9',
+        // Colors extracted from BalaNex logo
+        primary: '#6B21A8', // Deep purple from logo
+        secondary: '#7C3AED', // Indigo-purple
+        accent: '#8B5CF6', // Light purple
+        lightAccent: '#A78BFA', // Light lavender
+        brandPurple: '#9333EA', // Brand purple
+        white: '#FFFFFF',
+        dark: '#1E1B4B', // Dark indigo
+        surface: '#F5F3FF', // Light purple tint
+        card: '#FFFFFF',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],

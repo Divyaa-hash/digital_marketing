@@ -5,7 +5,7 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
   const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 relative overflow-hidden';
 
   const variants = {
-    primary: 'bg-gradient-to-r from-primary via-secondary to-accent text-white hover:shadow-xl hover:shadow-secondary/40 focus:ring-2 focus:ring-secondary focus:ring-offset-2',
+    primary: 'bg-gradient-to-r from-primary via-secondary to-accent text-white hover:shadow-xl hover:shadow-purple-500/40 focus:ring-2 focus:ring-primary focus:ring-offset-2',
     secondary: 'bg-white text-primary border-2 border-primary hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary focus:ring-offset-2',
     outline: 'bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white focus:ring-2 focus:ring-secondary focus:ring-offset-2',
     text: 'text-secondary hover:text-primary focus:ring-2 focus:ring-secondary focus:ring-offset-2'
@@ -21,7 +21,7 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
     <motion.button
       ref={ref}
       className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`}
-      whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px -5px rgba(79, 70, 229, 0.4)" }}
+      whileHover={{ scale: 1.03, y: -3, boxShadow: "0 10px 25px -5px rgba(107, 33, 168, 0.4)" }}
       whileTap={{ scale: 0.97, y: 0 }}
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}

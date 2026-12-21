@@ -108,7 +108,7 @@ const Blog = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white/80 backdrop-blur-sm">
+      <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto mb-8">
             <div className="relative">

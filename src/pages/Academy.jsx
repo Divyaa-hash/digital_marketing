@@ -32,7 +32,7 @@ const Academy = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white/80 backdrop-blur-sm">
+      <section className="section-padding bg-white/50 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="About BM Academy"
@@ -89,7 +89,7 @@ const Academy = () => {
                 <ScrollTriggerSection key={step} direction="up" delay={0.3 + index * 0.1}>
                   <div className={`flex flex-col md:flex-row items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                     <div className="flex-1 w-full">
-                      <div className={`bg-white/80 backdrop-blur-sm/10 backdrop-blur-sm rounded-2xl p-6 ${index % 2 === 0 ? 'md:mr-8' : 'md:ml-8'} border border-white/20`}>
+                      <div className={`bg-white/50 backdrop-blur-sm/10 backdrop-blur-sm rounded-2xl p-6 ${index % 2 === 0 ? 'md:mr-8' : 'md:ml-8'} border border-white/20`}>
                         <div className="flex items-center gap-4">
                           <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-lightAccent flex items-center justify-center text-white font-bold text-xl shrink-0">
                             {index + 1}
@@ -110,7 +110,7 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/90 backdrop-blur-sm">
+      <section className="section-padding bg-white/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Who Can Join"
@@ -126,7 +126,7 @@ const Academy = () => {
               { icon: '🏪', title: 'Business Owners', desc: 'Understand how to promote your products and services online effectively.' },
               { icon: '💻', title: 'Freelancers', desc: 'Learn different services and client acquisition fundamentals to grow your freelance business.' }
             ].map((item, index) => (
-              <TiltCard key={item.title} delay={index * 0.1} className="bg-white/80 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={item.title} delay={index * 0.1} className="bg-white/50 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <div className="text-4xl mb-4">{item.icon}</div>
                 <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
                 <p className="text-gray-600 text-small-desc">{item.desc}</p>
@@ -136,7 +136,7 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/90 backdrop-blur-sm">
+      <section className="section-padding bg-white/60 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -149,7 +149,7 @@ const Academy = () => {
               <ScrollTriggerSection key={course.id} direction="up" delay={0.3 + index * 0.1}>
                 <TiltCard
                   delay={index * 0.1}
-                  className="bg-white/80 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+                  className="bg-white/50 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer"
                 >
                   <div className="relative h-48 overflow-hidden">
                     <img
@@ -180,7 +180,7 @@ const Academy = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white/90 backdrop-blur-sm">
+      <section className="section-padding bg-white/60 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -191,7 +191,7 @@ const Academy = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             {features.map((feature, index) => (
               <ScrollTriggerSection key={feature.title} direction="up" delay={0.3 + index * 0.1}>
-                <TiltCard delay={index * 0.1} className="bg-white/80 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+                <TiltCard delay={index * 0.1} className="bg-white/50 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                   <feature.icon className="text-accent mb-4" size={32} />
                   <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{feature.title}</h3>
                   <p className="text-gray-600 text-small-desc">{feature.desc}</p>
@@ -211,7 +211,7 @@ const Academy = () => {
             <p className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-2xl mx-auto">
               Explore our courses and take the first step towards building practical skills.
             </p>
-            <a href="#courses" className="inline-block bg-white/80 backdrop-blur-sm text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
+            <a href="#courses" className="inline-block bg-white/50 backdrop-blur-sm text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
               Browse Courses
             </a>
           </ScrollTriggerSection>
