@@ -83,9 +83,13 @@ const SocialMediaMarketing = () => {
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
+          <SectionHeading
+            subtitle="About SMM"
+            title="What is Social Media Marketing?"
+          />
+          <div className="max-w-4xl mx-auto mt-8">
             <motion.div
               className="prose prose-lg max-w-none"
               initial={{ opacity: 0, y: 20 }}
@@ -103,23 +107,23 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Social Media"
             title="Why Does Your Business Need Social Media Marketing?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 gacard-padding max-w-4xl mx-auto mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start"
+                className="flex items-start bg-white rounded-xl p-4 shadow-md"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
+                <CheckCircle className="text-primary mr-3 flex-shrink-0 mt-1" size={20} />
                 <span className="text-gray-700">{benefit}</span>
               </motion.div>
             ))}
@@ -127,51 +131,51 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Our Social Media Marketing Services"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
-                <MessageSquare className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.desc}</p>
+                <MessageSquare className="text-primary mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                <p className="text-gray-700 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
             title="Our Social Media Marketing Process"
           />
-          <div className="max-w-4xl mx-auto mt-8 space-y-6">
+          <div className="max-w-4xl mx-auto mt-12 space-y-6">
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-100"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold flex-shrink-0">
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3>
+                    <p className="text-gray-700 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -180,35 +184,41 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
             title="Which Businesses Can Benefit?"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gacard-padding max-w-5xl mx-auto mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto mt-12">
             {industries.map((industry, index) => (
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding"
+                className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
               >
-                <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{industry}</h3>
+                <CheckCircle className="text-primary mb-3" size={24} />
+                <h3 className="font-semibold text-gray-900">{industry}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
             title="Let's Make Your Social Media Work for Your Business!"
-            description="Your customers are spending time online. Give them a reason to discover your business, follow your updates and connect with you."
-            className="text-white"
           />
+          <motion.p
+            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            Your customers are spending time online. Give them a reason to discover your business, follow your updates and connect with you.
+          </motion.p>
           <motion.div
             className="mt-8"
             initial={{ opacity: 0, y: 20 }}
@@ -222,7 +232,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -234,17 +244,24 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
               <SectionHeading
                 subtitle="Enquiry"
                 title="Ready to Discuss Your Social Media Strategy?"
-                description="Contact BalaNex Technologies for social media marketing services in Kallakurichi."
               />
+              <motion.p
+                className="text-gray-700 mt-4"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+              >
+                Contact BalaNex Technologies for social media marketing services in Kallakurichi.
+              </motion.p>
               <div className="mt-8">
-                <Link to="/contact" className="inline-flex items-center text-accent font-medium hover:gap-2 transition-all">
+                <Link to="/contact" className="inline-flex items-center text-primary font-medium hover:gap-2 transition-all">
                   Contact Us <ArrowRight size={16} className="ml-1" />
                 </Link>
               </div>
