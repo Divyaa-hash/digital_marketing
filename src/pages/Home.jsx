@@ -29,7 +29,7 @@ const Home = () => {
 
       {/* Features Section */}
       <section className="section-padding relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/20 backdrop-blur-sm" />
+        <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" />
         <div className="container-custom relative z-10">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -59,7 +59,7 @@ const Home = () => {
 
       {/* Stats Section */}
       <section className="section-padding relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/20 backdrop-blur-sm" />
+        <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" />
         <div className="container-custom relative z-10">
           <SectionHeading
             subtitle="Our Impact"
@@ -94,7 +94,7 @@ const Home = () => {
 
       {/* CTA Section */}
       <section className="section-padding relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/20 backdrop-blur-sm" />
+        <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" />
         <div className="container-custom text-center relative z-10">
           <ParallaxWrapper speed={0.3}>
             <motion.div

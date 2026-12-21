@@ -23,7 +23,7 @@ const Services = () => {
       </Helmet>
       
       {/* Services Section */}
-      <section className="section-padding bg-black/20 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What We Do"
@@ -58,15 +58,15 @@ const Services = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="section-padding bg-gradient-to-r from-primary/10 via-accent/10 to-secondary/10 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Ready to Transform Your Business?</h2>
-            <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+            <h2 className="text-4xl font-bold text-white mb-6">Ready to Transform Your Business?</h2>
+            <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
               Let's discuss how our services can help you achieve your business goals.
             </p>
             <Link to="/contact">
