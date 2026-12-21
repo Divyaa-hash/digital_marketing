@@ -131,13 +131,13 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Build Strong Brand"
             title="Build a Strong Brand Identity That Customers Remember"
           />
-          <div className="max-w-4xl mx-auto mt-8">
+          <div className="max-w-4xl mx-auto mt-12">
             <motion.p
               className="text-gray-700 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
@@ -150,22 +150,22 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-white/95 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
             title="Our Branding Services for Businesses"
           />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
               >
-                <Sparkles className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.desc}</p>
+                <Sparkles className="text-primary mb-4" size={32} />
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
+                <p className="text-gray-700 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
