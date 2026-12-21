@@ -30,6 +30,54 @@ const Blog = () => {
       category: 'SEO Tips',
       date: '2024-01-10',
       readTime: '6 min read'
+    },
+    {
+      id: 3,
+      title: 'How to Run Successful Google Ads Campaigns',
+      excerpt: 'Master Google Ads with this comprehensive guide covering campaign setup, optimization, and budget management.',
+      category: 'Google Ads',
+      date: '2024-01-05',
+      readTime: '10 min read'
+    },
+    {
+      id: 4,
+      title: 'Meta Ads: Facebook and Instagram Marketing',
+      excerpt: 'Learn how to create compelling ad campaigns on Facebook and Instagram that convert.',
+      category: 'Meta Ads',
+      date: '2024-01-01',
+      readTime: '7 min read'
+    },
+    {
+      id: 5,
+      title: 'AI Tools for Digital Marketing',
+      excerpt: 'Explore the best AI-powered tools to automate and enhance your digital marketing efforts.',
+      category: 'AI Tools',
+      date: '2023-12-28',
+      readTime: '9 min read'
+    },
+    {
+      id: 6,
+      title: 'Business Growth Strategies for Startups',
+      excerpt: 'Effective marketing strategies to help startups grow and scale their business successfully.',
+      category: 'Business Growth',
+      date: '2023-12-20',
+      readTime: '8 min read'
+    },
+    {
+      id: 7,
+      title: 'Career Development in Digital Marketing',
+      excerpt: 'Build a successful career in digital marketing with these tips and resources.',
+      category: 'Career Development',
+      date: '2023-12-15',
+      readTime: '6 min read'
+    },
+    {
+      id: 8,
+      title: 'Content Marketing: Creating Value for Your Audience',
+      excerpt: 'Learn how to create engaging content that resonates with your target audience.',
+      category: 'Digital Marketing Guides',
+      date: '2023-12-10',
+      readTime: '7 min read'
     }
   ];
 

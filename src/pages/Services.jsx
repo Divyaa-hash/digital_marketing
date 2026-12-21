@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { ArrowRight, Search, BarChart3, Globe, TrendingUp, Target, Zap, MessageSquare, Users, Megaphone } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
@@ -14,6 +15,12 @@ const Services = () => {
     <div className="min-h-screen">
       <Header />
       <ServicesHero />
+
+      <Helmet>
+        <title>Digital Marketing Services | BalaNex</title>
+        <meta name="description" content="Comprehensive digital marketing services including SEO, social media marketing, performance marketing, branding, graphic design, website development, video editing, and creative ad shoots." />
+        <meta name="keywords" content="Digital Marketing Services, SEO, Social Media Marketing, Performance Marketing, Branding, Graphic Design, Website Development, Video Editing, Creative Ad Shoots" />
+      </Helmet>
       
       {/* Services Section */}
       <section className="section-padding bg-black/20 backdrop-blur-sm">
