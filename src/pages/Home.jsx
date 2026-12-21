@@ -27,7 +27,7 @@ const Home = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-white/80 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -63,7 +63,7 @@ const Home = () => {
       </section>
 
       {/* Business Growth Visuals Section */}
-      <section className="section-padding bg-black/70 backdrop-blur-sm">
+      <section className="section-padding bg-white/80 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <div className="flex flex-col md:flex-row items-center gap-8 mb-12">

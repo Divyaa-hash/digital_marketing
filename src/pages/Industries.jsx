@@ -25,7 +25,7 @@ const Industries = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-white/80 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -58,7 +58,7 @@ const Industries = () => {
                 <TiltCard
                   key={industry.id}
                   delay={index * 0.1}
-                  className="bg-black/70 backdrop-blur-sm rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
+                  className="bg-white/90 backdrop-blur-sm rounded-2xl card-padding hover:shadow-xl transition-all duration-300 group"
                 >
                   <Icon className="text-accent mb-4 group-hover:scale-110 transition-transform" size={40} />
                   <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{industry.title}</h3>
@@ -109,7 +109,7 @@ const Industries = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
           >
-            <a href="/contact" className="inline-block bg-black/60 backdrop-blur-sm text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
+            <a href="/contact" className="inline-block bg-white/80 backdrop-blur-sm text-midnight px-8 py-4 rounded-lg font-medium hover:shadow-lg hover:scale-105 transition-all">
               Get in Touch
             </a>
           </motion.div>

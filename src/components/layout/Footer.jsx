@@ -12,14 +12,14 @@ const Footer = () => {
   const isAcademyPage = location.pathname.startsWith('/academy');
 
   return (
-    <footer className="relative bg-black/80 backdrop-blur-md text-white overflow-hidden border-t border-white/10">
+    <footer className="relative bg-white/90 backdrop-blur-md text-gray-900 overflow-hidden border-t border-white/10">
       {/* Animated gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-midnight via-secondary to-midnight opacity-95"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-white via-purple-50 to-white opacity-95"></div>
       
       {/* Decorative elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 right-20 w-72 h-72 bg-accent rounded-full blur-3xl opacity-20"
+          className="absolute top-20 right-20 w-72 h-72 bg-purple-300 rounded-full blur-3xl opacity-20"
           animate={{
             x: [0, 40, 0],
             y: [0, -40, 0],
@@ -28,7 +28,7 @@ const Footer = () => {
           transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
         />
         <motion.div
-          className="absolute bottom-20 left-20 w-96 h-96 bg-lightAccent rounded-full blur-3xl opacity-15"
+          className="absolute bottom-20 left-20 w-96 h-96 bg-purple-200 rounded-full blur-3xl opacity-15"
           animate={{
             x: [0, -30, 0],
             y: [0, 30, 0],

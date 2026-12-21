@@ -21,7 +21,7 @@ const Services = () => {
         description="Comprehensive digital solutions designed to help your business thrive in the modern digital landscape."
       />
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-white/80 backdrop-blur-sm">
         <div className="container-custom">
           <ScrollTriggerSection animation="fade-up" delay={0.2}>
             <SectionHeading
@@ -34,7 +34,7 @@ const Services = () => {
               <ScrollTriggerSection key={service.id} animation="fade-up" delay={0.3 + index * 0.08}>
                 <TiltCard
                   delay={index * 0.1}
-                  className="bg-black/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group"
+                  className="bg-white/80 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group"
                 >
                   <div className="relative h-48 overflow-hidden">
                     <img
@@ -45,7 +45,7 @@ const Services = () => {
                     />
                     <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-80 group-hover:opacity-60 transition-opacity`}></div>
                     <div className="absolute inset-0 flex items-center justify-center">
-                      <div className={`w-16 h-16 rounded-xl bg-black/60 backdrop-blur-sm/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/30`}>
+                      <div className={`w-16 h-16 rounded-xl bg-white/80 backdrop-blur-sm/20 backdrop-blur-sm flex items-center justify-center border-2 border-white/30`}>
                         <ArrowRight className="text-white" size={32} />
                       </div>
                     </div>
@@ -64,7 +64,7 @@ const Services = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/70 backdrop-blur-sm">
+      <section className="section-padding bg-white/90 backdrop-blur-sm">
         <div className="container-custom text-center">
           <ScrollTriggerSection animation="fade-up" delay={0.4}>
             <SectionHeading
