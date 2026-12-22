@@ -54,13 +54,21 @@ const About = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-12">
             <PremiumCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
-              <AnimatedBalanexLogo size="xl" className="mx-auto mb-6" />
+              <div className="flex justify-center mb-6">
+                <div className="w-40 h-40 rounded-full bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center border-4 border-primary/30">
+                  <AnimatedBalanexLogo size="large" />
+                </div>
+              </div>
               <h3 className="text-2xl font-bold text-white mb-3 text-center">BalaNex Technologies</h3>
               <p className="text-primary font-semibold text-center mb-4">Digital Growth & Technology Solutions</p>
               <p className="text-gray-200 text-center">We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.</p>
             </PremiumCard>
             <PremiumCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
-              <AnimatedBMAcademyLogo size="xl" className="mx-auto mb-6" />
+              <div className="flex justify-center mb-6">
+                <div className="w-40 h-40 rounded-full bg-gradient-to-br from-secondary/20 to-accent/20 flex items-center justify-center border-4 border-secondary/30">
+                  <AnimatedBMAcademyLogo size="large" />
+                </div>
+              </div>
               <h3 className="text-2xl font-bold text-white mb-3 text-center">BM Academy</h3>
               <p className="text-secondary font-semibold text-center mb-4">Practical Learning & Career Development</p>
               <p className="text-gray-200 text-center">BM Academy is the learning and career development division of BalaNex. We help students and professionals develop practical skills for today's workplace.</p>
