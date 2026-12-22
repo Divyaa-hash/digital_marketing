@@ -145,7 +145,7 @@ const PremiumHero = () => {
 
           {/* Right Content - Circular Diagram */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="relative w-[500px] h-[500px]">
+            <div className="relative w-[400px] h-[400px]">
               {/* Center - DIGITAL GROWTH HUB with Icon */}
               <motion.div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
@@ -166,7 +166,7 @@ const PremiumHero = () => {
               {/* Connection Lines */}
               {[...Array(6)].map((_, i) => {
                 const angle = (i * 60) * (Math.PI / 180);
-                const radius = 180;
+                const radius = 160;
                 const x = Math.cos(angle) * radius;
                 const y = Math.sin(angle) * radius;
 
@@ -202,7 +202,7 @@ const PremiumHero = () => {
 
               {/* Circular Orbit Path - Dashed Line */}
               <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full border-2 border-dashed border-yellow-400/30"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
               />
 
               {/* Circular Orbit Items - Static */}
@@ -215,7 +215,7 @@ const PremiumHero = () => {
                 { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
               ].map((item, index) => {
                 const angle = (index * 60) * (Math.PI / 180);
-                const radius = 180;
+                const radius = 160;
                 const x = Math.cos(angle) * radius;
                 const y = Math.sin(angle) * radius;
 
