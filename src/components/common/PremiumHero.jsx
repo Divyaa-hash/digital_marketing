@@ -143,7 +143,7 @@ const PremiumHero = () => {
             </motion.div>
           </div>
 
-          {/* Right Content - Orbiting Divisions */}
+          {/* Right Content - Circular Diagram */}
           <div className="flex-1 flex items-center justify-center lg:justify-end relative">
             <div className="relative w-[450px] h-[450px]">
               {/* Center - Uploaded Image */}
@@ -155,38 +155,39 @@ const PremiumHero = () => {
               >
                 {/* Circle around center */}
                 <motion.div
-                  className="w-40 h-40 rounded-full border-4 border-yellow-400/50 shadow-2xl mx-auto mb-4 relative"
+                  className="w-36 h-36 rounded-full border-4 border-yellow-400/70 shadow-2xl mx-auto mb-4 relative overflow-hidden"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
                   {/* Uploaded Image */}
-                  <motion.div
-                    className="w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-yellow-400/20 to-yellow-600/20"
-                    animate={{
-                      rotate: 360
-                    }}
-                    transition={{
-                      duration: 20,
-                      repeat: Infinity,
-                      ease: "linear"
-                    }}
-                  >
-                    <img
-                      src="/images/global-background.png"
-                      alt="Digital Growth Hub"
-                      className="w-full h-full object-cover"
-                    />
-                  </motion.div>
+                  <img
+                    src="/images/global-background.png"
+                    alt="Digital Growth Hub"
+                    className="w-full h-full object-cover"
+                  />
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-xl mb-2">DIGITAL GROWTH HUB</h3>
+                <h3 className="text-yellow-400 font-bold text-lg mb-1">DIGITAL GROWTH HUB</h3>
               </motion.div>
 
-              {/* Orbiting Container */}
+              {/* Circular Orbit Path - Dashed Line */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] rounded-full border-2 border-dashed border-yellow-400/30"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 30,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
+              {/* Orbiting Divisions */}
               <motion.div
                 className="absolute inset-0"
                 animate={{ rotate: 360 }}
                 transition={{
-                  duration: 20,
+                  duration: 30,
                   repeat: Infinity,
                   ease: "linear"
                 }}
@@ -204,31 +205,31 @@ const PremiumHero = () => {
                 <motion.div
                   className="absolute left-1/2 top-1/2"
                   style={{
-                    transform: 'translate(-50%, -50%) translateX(-160px)'
+                    transform: 'translate(-50%, -50%) translateX(-140px)'
                   }}
                   animate={{
                     rotate: -360
                   }}
                   transition={{
-                    duration: 20,
+                    duration: 30,
                     repeat: Infinity,
                     ease: "linear"
                   }}
                 >
                   <motion.div
                     className="text-center"
-                    whileHover={{ scale: 1.1 }}
+                    whileHover={{ scale: 1.15 }}
                     transition={{ duration: 0.3 }}
                   >
                     <motion.div
-                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-3"
                       whileHover={{ rotate: 360 }}
                       transition={{ duration: 0.5 }}
                     >
-                      <Briefcase className="text-yellow-400" size={40} />
+                      <Briefcase className="text-yellow-400" size={32} />
                     </motion.div>
-                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
-                    <p className="text-gray-300 text-sm">Business Growth Solutions</p>
+                    <h3 className="text-yellow-400 font-bold text-sm mb-1">Digital Marketing</h3>
+                    <p className="text-gray-300 text-xs">Agency</p>
                   </motion.div>
                 </motion.div>
 
@@ -236,31 +237,31 @@ const PremiumHero = () => {
                 <motion.div
                   className="absolute left-1/2 top-1/2"
                   style={{
-                    transform: 'translate(-50%, -50%) translateX(160px)'
+                    transform: 'translate(-50%, -50%) translateX(140px)'
                   }}
                   animate={{
                     rotate: -360
                   }}
                   transition={{
-                    duration: 20,
+                    duration: 30,
                     repeat: Infinity,
                     ease: "linear"
                   }}
                 >
                   <motion.div
                     className="text-center"
-                    whileHover={{ scale: 1.1 }}
+                    whileHover={{ scale: 1.15 }}
                     transition={{ duration: 0.3 }}
                   >
                     <motion.div
-                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-3"
                       whileHover={{ rotate: 360 }}
                       transition={{ duration: 0.5 }}
                     >
-                      <GraduationCap className="text-yellow-400" size={40} />
+                      <GraduationCap className="text-yellow-400" size={32} />
                     </motion.div>
-                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
-                    <p className="text-gray-300 text-sm">Career & Skill Development</p>
+                    <h3 className="text-yellow-400 font-bold text-sm mb-1">Course</h3>
+                    <p className="text-gray-300 text-xs">Academy</p>
                   </motion.div>
                 </motion.div>
               </motion.div>
