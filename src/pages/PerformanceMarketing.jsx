@@ -152,7 +152,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <BarChart3 className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
@@ -174,7 +174,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md border border-purple-100"
               >
                 <CheckCircle className="text-primary mb-3" size={24} />
                 <h3 className="font-semibold text-white">{industry}</h3>
@@ -195,7 +195,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={item.step}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold flex-shrink-0">

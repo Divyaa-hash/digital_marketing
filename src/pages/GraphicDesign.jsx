@@ -165,7 +165,7 @@ const GraphicDesign = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <service.icon className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
@@ -176,7 +176,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="2026 Trends"
@@ -212,7 +212,7 @@ const GraphicDesign = () => {
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -226,7 +226,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
@@ -280,7 +280,7 @@ const GraphicDesign = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -301,7 +301,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -341,7 +341,7 @@ const GraphicDesign = () => {
             description="The cost of graphic design services in India depends on the type of design, project complexity, number of creatives and customisation requirements."
           />
           <div className="max-w-4xl mx-auto mt-8">
-            <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div className="bg-black/60 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden">
               <table className="w-full">
                 <thead className="bg-midnight text-white">
                   <tr>
@@ -387,7 +387,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"

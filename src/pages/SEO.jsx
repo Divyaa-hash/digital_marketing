@@ -163,7 +163,7 @@ const SEO = () => {
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start bg-white rounded-xl p-4 shadow-md"
+                className="flex items-start bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -241,7 +241,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"

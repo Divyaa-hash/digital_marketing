@@ -117,7 +117,7 @@ const SocialMediaMarketing = () => {
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start bg-white rounded-xl p-4 shadow-md"
+                className="flex items-start bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -142,7 +142,7 @@ const SocialMediaMarketing = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-500/30"
               >
                 <MessageSquare className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
@@ -163,7 +163,7 @@ const SocialMediaMarketing = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -195,7 +195,7 @@ const SocialMediaMarketing = () => {
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-4 shadow-md border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md border border-purple-500/30"
               >
                 <CheckCircle className="text-primary mb-3" size={24} />
                 <h3 className="font-semibold text-white">{industry}</h3>

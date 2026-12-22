@@ -108,7 +108,7 @@ const VideoEditing = () => {
         description="Looking for professional Video Shooting and Editing Services in Kallakurichi to promote your business, showcase your products or connect with more customers? BalaNex Technologies helps businesses create engaging videos through professional video shooting, creative editing and business-focused visual content."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -167,7 +167,7 @@ const VideoEditing = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <Camera className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
@@ -205,7 +205,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Editing Services"
@@ -240,7 +240,7 @@ const VideoEditing = () => {
             {trends.map((trend, index) => (
               <motion.div
                 key={trend.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -255,7 +255,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -289,7 +289,7 @@ const VideoEditing = () => {
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -304,7 +304,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -343,7 +343,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-white rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -368,7 +368,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -423,7 +423,7 @@ const VideoEditing = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
             >
-              <table className="w-full bg-white rounded-xl overflow-hidden shadow-lg">
+              <table className="w-full bg-black/60 backdrop-blur-sm rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
                     <th className="px-6 py-4 text-left  font-bold">Video Production Service</th>
@@ -463,7 +463,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Cost Factors"
@@ -525,7 +525,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Conclusion"
@@ -565,7 +565,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

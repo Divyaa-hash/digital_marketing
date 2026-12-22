@@ -108,7 +108,7 @@ const Branding = () => {
         description="Looking for professional Branding Services in Kallakurichi to create a memorable identity for your business? BalaNex Technologies helps businesses build strong brands through logo design, brand strategy, visual identity, packaging design and creative solutions."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -161,7 +161,7 @@ const Branding = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-white rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
               >
                 <Sparkles className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
@@ -188,7 +188,7 @@ const Branding = () => {
               A complete brand identity combines different visual and communication elements to create a recognisable business image. The deliverables depend on your requirements and selected branding scope.
             </motion.p>
             <motion.div
-              className="bg-white rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -206,7 +206,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Branding Trends"
@@ -238,7 +238,7 @@ const Branding = () => {
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -252,7 +252,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
@@ -287,7 +287,7 @@ const Branding = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -308,7 +308,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Consistent Branding"
@@ -348,7 +348,7 @@ const Branding = () => {
               Choosing a branding partner means finding a team that understands your business and can turn your ideas into useful creative designs. At BalaNex Technologies, we focus on:
             </motion.p>
             <motion.div
-              className="bg-white rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -366,7 +366,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -435,7 +435,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-white rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -474,7 +474,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/60 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
