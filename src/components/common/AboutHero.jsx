@@ -5,59 +5,135 @@ import MagneticButton from './MagneticButton';
 
 const AboutHero = () => {
   return (
-    <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-black">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Animated background gradient */}
+      <div
+        className="absolute inset-0 bg-gradient-to-br from-primary/20 via-accent/10 to-secondary/20"
+        style={{
+          backgroundSize: '400% 400%'
+        }}
+      />
+
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/80" />
+      <div className="absolute inset-0 bg-black/20" />
 
       {/* Content */}
-      <div className="relative z-10 px-4 py-20">
-        <div className="max-w-6xl mx-auto">
-          {/* Header */}
-          <motion.div
-            className="text-center mb-16"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Who We Are</h1>
-            <p className="text-2xl text-yellow-400">Our Identity</p>
-          </motion.div>
+      <div className="relative z-10 px-4 w-full">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
+          {/* Left Content - Text */}
+          <div className="flex-1 text-center lg:text-left">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+            >
+              <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Who We Are</h1>
+              <p className="text-2xl text-yellow-400 mb-8">Our Identity</p>
 
-          {/* Central Circle with Icon */}
-          <motion.div
-            className="flex justify-center mb-16"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-          >
-            <div className="w-40 h-40 rounded-full border-4 border-yellow-400 flex items-center justify-center shadow-2xl bg-yellow-400/10">
-              <Users className="text-yellow-400" size={80} />
-            </div>
-          </motion.div>
+              <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto lg:mx-0">
+                Building Digital Solutions & Empowering Careers through Technology and Education
+              </p>
 
-          {/* Six Items Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              { icon: Target, label: 'Our Mission' },
-              { icon: Lightbulb, label: 'Our Expertise' },
-              { icon: Briefcase, label: 'Agency Solutions' },
-              { icon: Eye, label: 'Our Vision' },
-              { icon: Handshake, label: 'Our Values' },
-              { icon: GraduationCap, label: 'Academy & Learning' }
-            ].map((item, index) => (
-              <motion.div
-                key={item.label}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.3 + index * 0.1 }}
-                className="text-center"
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                <Link to="/contact">
+                  <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
+                    Contact Us
+                    <ArrowRight className="inline ml-2" size={20} />
+                  </MagneticButton>
+                </Link>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Right Content - Circular Diagram */}
+          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
+            <div className="relative w-[400px] h-[400px]">
+              {/* Center - WHO WE ARE with Icon */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
               >
-                <div className="w-20 h-20 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-4 bg-yellow-400/10 shadow-lg">
-                  <item.icon className="text-yellow-400" size={40} />
+                <div
+                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center"
+                >
+                  <Users className="text-yellow-400" size={28} />
+                  <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">WHO<br/>WE ARE</h3>
                 </div>
-                <h3 className="text-white font-bold text-lg">{item.label}</h3>
-              </motion.div>
-            ))}
+              </div>
+
+              {/* Connection Lines */}
+              {[...Array(6)].map((_, i) => {
+                const angle = (i * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <div
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      width: '2px',
+                      height: `${radius}px`,
+                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                      transformOrigin: 'center'
+                    }}
+                  >
+                    {/* Dots on the line */}
+                    {[...Array(3)].map((_, dotIndex) => (
+                      <div
+                        key={dotIndex}
+                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                        style={{
+                          top: `${25 + dotIndex * 25}%`,
+                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                        }}
+                      />
+                    ))}
+                  </div>
+                );
+              })}
+
+              {/* Circular Orbit Path - Dashed Line */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+              />
+
+              {/* Circular Orbit Items - Static */}
+              {[
+                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                { icon: Lightbulb, label: 'Our Expertise', sublabel: 'Skills' },
+                { icon: Briefcase, label: 'Agency Solutions', sublabel: 'Business' },
+                { icon: Eye, label: 'Our Vision', sublabel: 'Future' },
+                { icon: Handshake, label: 'Our Values', sublabel: 'Trust' },
+                { icon: GraduationCap, label: 'Academy & Learning', sublabel: 'Education' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                  >
+                    <div className="text-center">
+                      <div
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                      >
+                        <item.icon className="text-yellow-400" size={32} />
+                      </div>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>
