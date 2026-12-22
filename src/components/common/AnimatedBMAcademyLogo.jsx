@@ -9,10 +9,10 @@ const AnimatedBMAcademyLogo = ({ className = "", size = "normal" }) => {
   }, []);
 
   const sizeClasses = {
-    small: "h-8",
-    normal: "h-12",
-    large: "h-16",
-    xl: "h-24"
+    small: "h-10",
+    normal: "h-14",
+    large: "h-20",
+    xl: "h-28"
   };
 
   return (
