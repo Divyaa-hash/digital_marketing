@@ -201,144 +201,68 @@ const PremiumHero = () => {
               })}
 
               {/* Circular Orbit Path - Dashed Line */}
-              <motion.div
+              <div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full border-2 border-dashed border-yellow-400/30"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 40,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
               />
 
               {/* Text on Circular Path - DIGITAL (Top) */}
-              <motion.div
+              <div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 40,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
               >
-                <motion.div
+                <div
                   className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 40,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
                 >
                   <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">DIGITAL</h3>
-                </motion.div>
-              </motion.div>
+                </div>
+              </div>
 
               {/* Text on Circular Path - GROWTH HUB (Bottom - Opposite) */}
-              <motion.div
+              <div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 40,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
               >
-                <motion.div
+                <div
                   className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 40,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
                 >
                   <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">GROWTH HUB</h3>
-                </motion.div>
-              </motion.div>
+                </div>
+              </div>
 
-              {/* Circular Orbit Items - Orbiting Animation */}
-              <motion.div
-                className="absolute inset-0"
-                animate={{ rotate: 360 }}
-                transition={{
-                  duration: 40,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-                style={{
-                  animationPlayState: 'running'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.animationPlayState = 'paused';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.animationPlayState = 'running';
-                }}
-              >
-                {[
-                  { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
-                  { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
-                  { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
-                  { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
-                  { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
-                  { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
-                ].map((item, index) => {
-                  const angle = (index * 60) * (Math.PI / 180);
-                  const radius = 200;
-                  const x = Math.cos(angle) * radius;
-                  const y = Math.sin(angle) * radius;
+              {/* Circular Orbit Items - Static */}
+              {[
+                { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
+                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
+                { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
+                { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
+                { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 200;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
 
-                  return (
-                    <motion.div
-                      key={item.label}
-                      className="absolute left-1/2 top-1/2"
-                      style={{
-                        transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                      }}
-                      animate={{
-                        rotate: -360
-                      }}
-                      transition={{
-                        duration: 40,
-                        repeat: Infinity,
-                        ease: "linear"
-                      }}
-                      initial={{ opacity: 0, scale: 0 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: 0.4 + index * 0.1 }}
+                return (
+                  <div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                  >
+                    <div
+                      className="text-center"
                     >
-                      <motion.div
-                        className="text-center"
-                        whileHover={{ scale: 1.2, rotate: 360 }}
-                        transition={{ duration: 0.4 }}
+                      <div
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
                       >
-                        <motion.div
-                          className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                          whileHover={{
-                            boxShadow: '0 0 25px rgba(250, 204, 21, 0.6)'
-                          }}
-                          transition={{ duration: 0.3 }}
-                        >
-                          <item.icon className="text-yellow-400" size={32} />
-                        </motion.div>
-                        <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                        <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
-                      </motion.div>
-                    </motion.div>
-                  );
-                })}
-              </motion.div>
+                        <item.icon className="text-yellow-400" size={32} />
+                      </div>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
