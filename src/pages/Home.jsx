@@ -68,9 +68,9 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
             {[
               { icon: TrendingUp, end: 500, suffix: '+', label: 'Campaigns' },
-              { icon: Users, end: 200, suffix: '+', label: 'Clients' },
-              { icon: BarChart3, end: 150, suffix: '%', label: 'ROI' },
-              { icon: Target, end: 98, suffix: '%', label: 'Satisfaction' }
+              { icon: Users, end: 100, suffix: '+', label: 'Clients' },
+              { icon: BarChart3, end: 99, suffix: '%', label: 'ROI' },
+              { icon: Target, end: 100, suffix: '%', label: 'Satisfaction' }
             ].map((stat, index) => (
               <ParallaxWrapper key={stat.label} speed={0.15 + index * 0.05}>
                 <GlowingBorder color="accent" className="h-full">
