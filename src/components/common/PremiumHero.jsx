@@ -145,174 +145,104 @@ const PremiumHero = () => {
 
           {/* Right Content - Circular Diagram */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="relative w-[450px] h-[400px]">
-              {/* Center - Golden Circle with Graduation Cap */}
+            <div className="relative w-[500px] h-[500px]">
+              {/* Center - DIGITAL GROWTH HUB */}
               <motion.div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
-                {/* Circle around center - Golden background with graduation cap */}
                 <motion.div
-                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/40 to-yellow-600/40 border-4 border-yellow-400/70 shadow-2xl flex items-center justify-center"
+                  className="w-28 h-28 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <GraduationCap className="text-yellow-400" size={40} />
+                  <GraduationCap className="text-yellow-400" size={36} />
                 </motion.div>
+                <h3 className="text-yellow-400 font-bold text-sm text-center mt-3">DIGITAL GROWTH HUB</h3>
               </motion.div>
 
-              {/* Circular Orbit Path - Dashed Line */}
-              <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 30,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
+              {/* Connection Lines */}
+              {[...Array(6)].map((_, i) => {
+                const angle = (i * 60) * (Math.PI / 180);
+                const radius = 180;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
 
-              {/* Text on Circular Path - DIGITAL (Top) */}
-              <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 30,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              >
-                <motion.div
-                  className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 30,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
-                >
-                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">DIGITAL</h3>
-                </motion.div>
-              </motion.div>
-
-              {/* Text on Circular Path - GROWTH HUB (Bottom - Opposite) */}
-              <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 30,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              >
-                <motion.div
-                  className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 30,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
-                >
-                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">GROWTH HUB</h3>
-                </motion.div>
-              </motion.div>
-
-              {/* Orbiting Divisions Container */}
-              <motion.div
-                className="absolute inset-0"
-                animate={{ rotate: 360 }}
-                transition={{
-                  duration: 20,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-                style={{
-                  animationPlayState: 'running'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.animationPlayState = 'paused';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.animationPlayState = 'running';
-                }}
-              >
-                {/* Left Division - Digital Marketing Agency (Orbiting) */}
-                <motion.div
-                  className="absolute left-1/2 top-1/2"
-                  style={{
-                    transform: 'translate(-50%, -50%) translateX(-150px)'
-                  }}
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 20,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
-                >
+                return (
                   <motion.div
-                    className="text-center"
-                    whileHover={{ scale: 1.15 }}
-                    transition={{ duration: 0.3 }}
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      width: '2px',
+                      height: `${radius}px`,
+                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                      transformOrigin: 'center'
+                    }}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ delay: 0.3 + i * 0.1 }}
+                  >
+                    {/* Dots on the line */}
+                    {[...Array(3)].map((_, dotIndex) => (
+                      <div
+                        key={dotIndex}
+                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                        style={{
+                          top: `${25 + dotIndex * 25}%`,
+                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                        }}
+                      />
+                    ))}
+                  </motion.div>
+                );
+              })}
+
+              {/* Circular Orbit Items */}
+              {[
+                { icon: Briefcase, label: 'Digital Marketing', sublabel: 'Agency' },
+                { icon: GraduationCap, label: 'Course Academy', sublabel: 'Training' },
+                { icon: Target, label: 'SEO Services', sublabel: 'Optimization' },
+                { icon: Users, label: 'Social Media', sublabel: 'Marketing' },
+                { icon: BarChart3, label: 'Analytics', sublabel: 'Growth' },
+                { icon: Globe, label: 'Web Design', sublabel: 'Development' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 180;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <motion.div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                    initial={{ opacity: 0, scale: 0 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.4 + index * 0.1 }}
                   >
                     <motion.div
-                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                      whileHover={{ rotate: 360 }}
-                      transition={{ duration: 0.5 }}
+                      className="text-center"
+                      whileHover={{ scale: 1.15 }}
+                      transition={{ duration: 0.3 }}
                     >
-                      <Briefcase className="text-yellow-400" size={40} />
+                      <motion.div
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                        whileHover={{ rotate: 360 }}
+                        transition={{ duration: 0.5 }}
+                      >
+                        <item.icon className="text-yellow-400" size={32} />
+                      </motion.div>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
                     </motion.div>
-                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
-                    <p className="text-gray-300 text-sm">Business Growth Solutions</p>
                   </motion.div>
-                </motion.div>
-
-                {/* Right Division - Course Academy (Orbiting) */}
-                <motion.div
-                  className="absolute left-1/2 top-1/2"
-                  style={{
-                    transform: 'translate(-50%, -50%) translateX(150px)'
-                  }}
-                  animate={{
-                    rotate: -360
-                  }}
-                  transition={{
-                    duration: 20,
-                    repeat: Infinity,
-                    ease: "linear"
-                  }}
-                >
-                  <motion.div
-                    className="text-center"
-                    whileHover={{ scale: 1.15 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <motion.div
-                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                      whileHover={{ rotate: 360 }}
-                      transition={{ duration: 0.5 }}
-                    >
-                      <GraduationCap className="text-yellow-400" size={40} />
-                    </motion.div>
-                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
-                    <p className="text-gray-300 text-sm">Career & Skill Development</p>
-                  </motion.div>
-                </motion.div>
-              </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>
