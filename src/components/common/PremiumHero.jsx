@@ -166,7 +166,7 @@ const PremiumHero = () => {
               {/* Connection Lines */}
               {[...Array(6)].map((_, i) => {
                 const angle = (i * 60) * (Math.PI / 180);
-                const radius = 200;
+                const radius = 180;
                 const x = Math.cos(angle) * radius;
                 const y = Math.sin(angle) * radius;
 
@@ -215,7 +215,7 @@ const PremiumHero = () => {
                 { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
               ].map((item, index) => {
                 const angle = (index * 60) * (Math.PI / 180);
-                const radius = 200;
+                const radius = 180;
                 const x = Math.cos(angle) * radius;
                 const y = Math.sin(angle) * radius;
 
