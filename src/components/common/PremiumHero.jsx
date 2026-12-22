@@ -200,49 +200,76 @@ const PremiumHero = () => {
                 );
               })}
 
-              {/* Circular Orbit Items */}
-              {[
-                { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
-                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
-                { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
-                { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
-                { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
-                { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
-              ].map((item, index) => {
-                const angle = (index * 60) * (Math.PI / 180);
-                const radius = 180;
-                const x = Math.cos(angle) * radius;
-                const y = Math.sin(angle) * radius;
+              {/* Circular Orbit Items - Orbiting Animation */}
+              <motion.div
+                className="absolute inset-0"
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration: 25,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+                style={{
+                  animationPlayState: 'running'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.animationPlayState = 'paused';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.animationPlayState = 'running';
+                }}
+              >
+                {[
+                  { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
+                  { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                  { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
+                  { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
+                  { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
+                  { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
+                ].map((item, index) => {
+                  const angle = (index * 60) * (Math.PI / 180);
+                  const radius = 180;
+                  const x = Math.cos(angle) * radius;
+                  const y = Math.sin(angle) * radius;
 
-                return (
-                  <motion.div
-                    key={item.label}
-                    className="absolute left-1/2 top-1/2"
-                    style={{
-                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                    }}
-                    initial={{ opacity: 0, scale: 0 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: 0.4 + index * 0.1 }}
-                  >
+                  return (
                     <motion.div
-                      className="text-center"
-                      whileHover={{ scale: 1.15 }}
-                      transition={{ duration: 0.3 }}
+                      key={item.label}
+                      className="absolute left-1/2 top-1/2"
+                      style={{
+                        transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                      }}
+                      animate={{
+                        rotate: -360
+                      }}
+                      transition={{
+                        duration: 25,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                      initial={{ opacity: 0, scale: 0 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      transition={{ delay: 0.4 + index * 0.1 }}
                     >
                       <motion.div
-                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                        whileHover={{ rotate: 360 }}
-                        transition={{ duration: 0.5 }}
+                        className="text-center"
+                        whileHover={{ scale: 1.15 }}
+                        transition={{ duration: 0.3 }}
                       >
-                        <item.icon className="text-yellow-400" size={32} />
+                        <motion.div
+                          className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                          whileHover={{ rotate: 360 }}
+                          transition={{ duration: 0.5 }}
+                        >
+                          <item.icon className="text-yellow-400" size={32} />
+                        </motion.div>
+                        <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                        <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
                       </motion.div>
-                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
                     </motion.div>
-                  </motion.div>
-                );
-              })}
+                  );
+                })}
+              </motion.div>
             </div>
           </div>
         </div>
