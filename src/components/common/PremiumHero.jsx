@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, TrendingUp, Users, BarChart3, Zap, Target, Globe, Sparkles, Briefcase, GraduationCap } from 'lucide-react';
 import MagneticButton from './MagneticButton';
@@ -113,90 +112,81 @@ const PremiumHero = () => {
                 </div>
               </div>
 
-              {/* Rotating Container */}
-              <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px]"
-                animate={{ rotate: 360 }}
-                transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-              >
-                {/* Connection Lines */}
-                {[...Array(6)].map((_, i) => {
-                  const angle = (i * 60) * (Math.PI / 180);
-                  const radius = 160;
-                  const x = Math.cos(angle) * radius;
-                  const y = Math.sin(angle) * radius;
+              {/* Connection Lines */}
+              {[...Array(6)].map((_, i) => {
+                const angle = (i * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
 
-                  return (
+                return (
+                  <div
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      width: '2px',
+                      height: `${radius}px`,
+                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                      transformOrigin: 'center'
+                    }}
+                  >
+                    {/* Dots on the line */}
+                    {[...Array(3)].map((_, dotIndex) => (
+                      <div
+                        key={dotIndex}
+                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                        style={{
+                          top: `${25 + dotIndex * 25}%`,
+                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                        }}
+                      />
+                    ))}
+                  </div>
+                );
+              })}
+
+              {/* Circular Orbit Path - Dashed Line */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+              />
+
+              {/* Circular Orbit Items - Static */}
+              {[
+                { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
+                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
+                { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
+                { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
+                { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                  >
                     <div
-                      key={i}
-                      className="absolute left-1/2 top-1/2"
-                      style={{
-                        width: '2px',
-                        height: `${radius}px`,
-                        background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
-                        transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
-                        transformOrigin: 'center'
-                      }}
-                    >
-                      {/* Dots on the line */}
-                      {[...Array(3)].map((_, dotIndex) => (
-                        <div
-                          key={dotIndex}
-                          className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
-                          style={{
-                            top: `${25 + dotIndex * 25}%`,
-                            boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
-                          }}
-                        />
-                      ))}
-                    </div>
-                  );
-                })}
-
-                {/* Circular Orbit Path - Dashed Line */}
-                <div
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
-                />
-
-                {/* Circular Orbit Items */}
-                {[
-                  { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
-                  { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
-                  { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
-                  { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
-                  { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
-                  { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
-                ].map((item, index) => {
-                  const angle = (index * 60) * (Math.PI / 180);
-                  const radius = 160;
-                  const x = Math.cos(angle) * radius;
-                  const y = Math.sin(angle) * radius;
-
-                  return (
-                    <motion.div
-                      key={item.label}
-                      className="absolute left-1/2 top-1/2"
-                      style={{
-                        transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                      }}
-                      animate={{ rotate: -360 }}
-                      transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                      className="text-center"
                     >
                       <div
-                        className="text-center"
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
                       >
-                        <div
-                          className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                        >
-                          <item.icon className="text-yellow-400" size={32} />
-                        </div>
-                        <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                        <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                        <item.icon className="text-yellow-400" size={32} />
                       </div>
-                    </motion.div>
-                  );
-                })}
-              </motion.div>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
