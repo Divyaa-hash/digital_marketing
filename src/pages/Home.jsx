@@ -82,7 +82,7 @@ const Home = () => {
                     >
                       <stat.icon className="text-white" size={40} />
                     </motion.div>
-                    <AnimatedCounter end={stat.end} suffix={stat.suffix} className="text-4xl font-bold text-gray-900 mb-2" />
+                    <p className="text-4xl font-bold text-gray-900 mb-2">{stat.end}{stat.suffix}</p>
                     <AnimatedText text={stat.label} className="text-gray-700" delay={index * 0.1} />
                   </GlassCard>
                 </GlowingBorder>
