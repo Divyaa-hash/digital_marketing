@@ -202,12 +202,12 @@ const PremiumHero = () => {
 
               {/* Circular Orbit Items */}
               {[
-                { icon: Briefcase, label: 'Digital Marketing', sublabel: 'Agency' },
-                { icon: GraduationCap, label: 'Course Academy', sublabel: 'Training' },
-                { icon: Target, label: 'SEO Services', sublabel: 'Optimization' },
-                { icon: Users, label: 'Social Media', sublabel: 'Marketing' },
-                { icon: BarChart3, label: 'Analytics', sublabel: 'Growth' },
-                { icon: Globe, label: 'Web Design', sublabel: 'Development' }
+                { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
+                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
+                { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
+                { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
+                { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
               ].map((item, index) => {
                 const angle = (index * 60) * (Math.PI / 180);
                 const radius = 180;
