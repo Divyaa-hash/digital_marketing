@@ -154,13 +154,13 @@ const PremiumHero = () => {
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
                 <motion.div
-                  className="w-28 h-28 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex items-center justify-center"
+                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
                   <GraduationCap className="text-yellow-400" size={36} />
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-sm text-center mt-3">DIGITAL GROWTH HUB</h3>
+                <h3 className="text-yellow-400 font-bold text-xs text-center mt-3 leading-tight">DIGITAL<br/>GROWTH HUB</h3>
               </motion.div>
 
               {/* Connection Lines */}
@@ -204,28 +204,6 @@ const PremiumHero = () => {
               <div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full border-2 border-dashed border-yellow-400/30"
               />
-
-              {/* Text on Circular Path - DIGITAL (Top) */}
-              <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
-              >
-                <div
-                  className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"
-                >
-                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">DIGITAL</h3>
-                </div>
-              </div>
-
-              {/* Text on Circular Path - GROWTH HUB (Bottom - Opposite) */}
-              <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
-              >
-                <div
-                  className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
-                >
-                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">GROWTH HUB</h3>
-                </div>
-              </div>
 
               {/* Circular Orbit Items - Static */}
               {[
