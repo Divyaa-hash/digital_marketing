@@ -146,21 +146,19 @@ const PremiumHero = () => {
           {/* Right Content - Circular Diagram */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
             <div className="relative w-[400px] h-[400px]">
-              {/* Center - Text Only */}
+              {/* Center - Black Circle (Empty) */}
               <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center z-10"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
-                {/* Circle around center - Black background */}
+                {/* Circle around center - Black background, no text */}
                 <motion.div
-                  className="w-32 h-32 rounded-full bg-black border-4 border-yellow-400/70 shadow-2xl mx-auto mb-4 flex items-center justify-center"
+                  className="w-32 h-32 rounded-full bg-black border-4 border-yellow-400/70 shadow-2xl"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
-                >
-                  <h3 className="text-yellow-400 font-bold text-lg text-center px-2">DIGITAL GROWTH HUB</h3>
-                </motion.div>
+                />
               </motion.div>
 
               {/* Circular Orbit Path - Dashed Line */}
@@ -175,6 +173,33 @@ const PremiumHero = () => {
                   ease: "linear"
                 }}
               />
+
+              {/* Scrolling Text along Circular Path */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] rounded-full"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 20,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              >
+                <motion.div
+                  className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                >
+                  <h3 className="text-yellow-400 font-bold text-sm whitespace-nowrap">DIGITAL GROWTH HUB</h3>
+                </motion.div>
+              </motion.div>
 
               {/* Orbiting Divisions - Clockwise */}
               <motion.div
