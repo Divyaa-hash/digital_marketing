@@ -157,28 +157,28 @@ const CaseStudies = () => {
               <h3 className="text-2xl font-bold text-white mb-4">Meta Ads Campaign Results</h3>
               <p className="text-primary font-semibold mb-4">Campaign: Pumps Leads Offers 1010</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <TrendingUp className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">73</p>
-                  <p className="text-sm text-gray-600">Messaging Conversations</p>
+                  <p className="text-sm text-gray-200">Messaging Conversations</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <Zap className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">₹386.78</p>
-                  <p className="text-sm text-gray-600">Total Ad Spend</p>
+                  <p className="text-sm text-gray-200">Total Ad Spend</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <Target className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">₹5.30</p>
-                  <p className="text-sm text-gray-600">Cost Per Conversation</p>
+                  <p className="text-sm text-gray-200">Cost Per Conversation</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <BarChart3 className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">10,795</p>
-                  <p className="text-sm text-gray-600">Total Impressions</p>
+                  <p className="text-sm text-gray-200">Total Impressions</p>
                 </div>
               </div>
-              <p className="text-gray-600 text-sm mt-4">Source: Meta Ads Manager campaign screenshot.</p>
+              <p className="text-gray-200 text-sm mt-4">Source: Meta Ads Manager campaign screenshot.</p>
               <p className="text-gray-200 mt-4">These results demonstrate how targeted Meta advertising can help industrial businesses generate customer conversations at a relatively low cost.</p>
             </motion.div>
 
@@ -207,7 +207,7 @@ const CaseStudies = () => {
               <p className="text-gray-200 leading-relaxed mb-4">
                 By combining Meta Ads, Social Media Marketing, and Google Business Profile optimization, we helped Kore Engineering establish a stronger digital presence and generate business opportunities through both paid and organic channels.
               </p>
-              <div className="bg-white/90 rounded-xl p-4">
+              <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-purple-500/30">
                 <p className="font-bold text-white mb-2">Key Achievement:</p>
                 <p className="text-gray-200">Affordable paid advertising, organic lead generation, and successful customer conversions.</p>
                 <p className="font-bold text-white mb-2 mt-4">Client Satisfaction:</p>
@@ -307,25 +307,25 @@ const CaseStudies = () => {
             >
               <h3 className="text-2xl font-bold text-white mb-4">Meta Ads Campaign Results</h3>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <Zap className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">₹300</p>
-                  <p className="text-sm text-gray-600">Total Ad Budget</p>
+                  <p className="text-sm text-gray-200">Total Ad Budget</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <Users className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-2xl font-bold text-white">10</p>
-                  <p className="text-sm text-gray-600">Leads Generated</p>
+                  <p className="text-sm text-gray-200">Leads Generated</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <CheckCircle className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-lg font-bold text-white">Converted</p>
-                  <p className="text-sm text-gray-600">Lead Conversion</p>
+                  <p className="text-sm text-gray-200">Lead Conversion</p>
                 </div>
-                <div className="bg-white/90 rounded-xl p-4 text-center">
+                <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 text-center">
                   <Award className="text-primary mx-auto mb-2" size={24} />
                   <p className="text-lg font-bold text-white">High</p>
-                  <p className="text-sm text-gray-600">Client Satisfaction</p>
+                  <p className="text-sm text-gray-200">Client Satisfaction</p>
                 </div>
               </div>
               <p className="text-gray-200 mt-4">With just ₹300 in advertising spend, the campaign generated 10 enquiries, helping the photography business acquire new customers.</p>
@@ -370,7 +370,7 @@ const CaseStudies = () => {
               <p className="text-gray-200 leading-relaxed mb-4">
                 This campaign demonstrates how a well-planned Meta Ads strategy can help photography businesses generate customer enquiries and conversions without requiring a large advertising investment.
               </p>
-              <div className="bg-white/90 rounded-xl p-4">
+              <div className="bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-purple-500/30">
                 <p className="font-bold text-white mb-2">Key Achievement:</p>
                 <p className="text-gray-200">10 Leads Generated with ₹300 Advertising Spend.</p>
                 <p className="font-bold text-white mb-2 mt-4">Client Outcome:</p>
