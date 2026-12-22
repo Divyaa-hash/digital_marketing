@@ -205,7 +205,7 @@ const PremiumHero = () => {
                 className="absolute inset-0"
                 animate={{ rotate: 360 }}
                 transition={{
-                  duration: 25,
+                  duration: 40,
                   repeat: Infinity,
                   ease: "linear"
                 }}
@@ -243,7 +243,7 @@ const PremiumHero = () => {
                         rotate: -360
                       }}
                       transition={{
-                        duration: 25,
+                        duration: 40,
                         repeat: Infinity,
                         ease: "linear"
                       }}
@@ -253,13 +253,15 @@ const PremiumHero = () => {
                     >
                       <motion.div
                         className="text-center"
-                        whileHover={{ scale: 1.15 }}
-                        transition={{ duration: 0.3 }}
+                        whileHover={{ scale: 1.2, rotate: 360 }}
+                        transition={{ duration: 0.4 }}
                       >
                         <motion.div
                           className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                          whileHover={{ rotate: 360 }}
-                          transition={{ duration: 0.5 }}
+                          whileHover={{
+                            boxShadow: '0 0 25px rgba(250, 204, 21, 0.6)'
+                          }}
+                          transition={{ duration: 0.3 }}
                         >
                           <item.icon className="text-yellow-400" size={32} />
                         </motion.div>
