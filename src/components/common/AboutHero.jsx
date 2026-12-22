@@ -11,115 +11,53 @@ const AboutHero = () => {
 
       {/* Content */}
       <div className="relative z-10 px-4 py-20">
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-          {/* Left Side - Who We Are */}
-          <div className="flex-1 text-center lg:text-left">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Who We Are</h1>
-              <p className="text-2xl text-yellow-400 mb-8">Our Identity</p>
+        <div className="max-w-6xl mx-auto">
+          {/* Header */}
+          <motion.div
+            className="text-center mb-16"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Who We Are</h1>
+            <p className="text-2xl text-yellow-400">Our Identity</p>
+          </motion.div>
 
-              {/* Central Circle with Icon */}
-              <div className="flex justify-center lg:justify-start mb-8">
-                <motion.div
-                  className="w-48 h-48 rounded-full border-4 border-yellow-400 flex items-center justify-center shadow-2xl bg-yellow-400/10"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                >
-                  <Users className="text-yellow-400" size={80} />
-                </motion.div>
-              </div>
-            </motion.div>
-          </div>
+          {/* Central Circle with Icon */}
+          <motion.div
+            className="flex justify-center mb-16"
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+          >
+            <div className="w-40 h-40 rounded-full border-4 border-yellow-400 flex items-center justify-center shadow-2xl bg-yellow-400/10">
+              <Users className="text-yellow-400" size={80} />
+            </div>
+          </motion.div>
 
-          {/* Right Side - Two Columns with Rotation Animation */}
-          <div className="flex-1 w-full">
-            <motion.div
-              className="grid grid-cols-2 gap-6"
-              animate={{ rotate: 360 }}
-              transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-            >
-              {/* Left Column */}
-              <div className="space-y-6">
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.2, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <Target className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Our Mission</h3>
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.3, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <Lightbulb className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Our Expertise</h3>
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.4, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <Briefcase className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Agency Solutions</h3>
-                </motion.div>
-              </div>
-
-              {/* Right Column */}
-              <div className="space-y-6">
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.5, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <Eye className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Our Vision</h3>
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.6, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <Handshake className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Our Values</h3>
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0, rotate: -360 }}
-                  transition={{ delay: 0.7, duration: 30, repeat: Infinity, ease: "linear" }}
-                  className="text-center"
-                >
-                  <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
-                    <GraduationCap className="text-yellow-400" size={32} />
-                  </div>
-                  <h3 className="text-white font-bold mb-1">Academy & Learning</h3>
-                </motion.div>
-              </div>
-            </motion.div>
+          {/* Six Items Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              { icon: Target, label: 'Our Mission' },
+              { icon: Lightbulb, label: 'Our Expertise' },
+              { icon: Briefcase, label: 'Agency Solutions' },
+              { icon: Eye, label: 'Our Vision' },
+              { icon: Handshake, label: 'Our Values' },
+              { icon: GraduationCap, label: 'Academy & Learning' }
+            ].map((item, index) => (
+              <motion.div
+                key={item.label}
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.3 + index * 0.1 }}
+                className="text-center"
+              >
+                <div className="w-20 h-20 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-4 bg-yellow-400/10 shadow-lg">
+                  <item.icon className="text-yellow-400" size={40} />
+                </div>
+                <h3 className="text-white font-bold text-lg">{item.label}</h3>
+              </motion.div>
+            ))}
           </div>
         </div>
       </div>
