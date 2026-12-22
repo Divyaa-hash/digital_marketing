@@ -153,9 +153,9 @@ const PremiumHero = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
-                {/* Circle around center - Black background with text inside */}
+                {/* Circle around center - Golden background with text inside */}
                 <motion.div
-                  className="w-32 h-32 rounded-full bg-black border-4 border-yellow-400/70 shadow-2xl flex items-center justify-center"
+                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/40 to-yellow-600/40 border-4 border-yellow-400/70 shadow-2xl flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
