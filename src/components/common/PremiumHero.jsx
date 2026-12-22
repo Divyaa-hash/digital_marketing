@@ -143,41 +143,25 @@ const PremiumHero = () => {
             </motion.div>
           </div>
 
-          {/* Right Content - Three Divisions */}
+          {/* Right Content - Orbiting Divisions */}
           <div className="flex-1 flex items-center justify-center lg:justify-end relative">
             <div className="relative w-[450px] h-[450px]">
-              {/* Left Division - Digital Marketing Agency */}
+              {/* Center - Uploaded Image */}
               <motion.div
-                className="absolute left-0 top-1/2 -translate-y-1/2 text-center"
-                initial={{ opacity: 0, x: -50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
-              >
-                <motion.div
-                  className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                  whileHover={{ scale: 1.1, rotate: 360 }}
-                  transition={{ duration: 0.5 }}
-                >
-                  <Briefcase className="text-yellow-400" size={40} />
-                </motion.div>
-                <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
-                <p className="text-gray-300 text-sm">Business Growth Solutions</p>
-              </motion.div>
-
-              {/* Center Division - DIGITAL GROWTH HUB */}
-              <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center z-10"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
+                {/* Circle around center */}
                 <motion.div
-                  className="w-40 h-40 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                  whileHover={{ scale: 1.1 }}
+                  className="w-40 h-40 rounded-full border-4 border-yellow-400/50 shadow-2xl mx-auto mb-4 relative"
+                  whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
+                  {/* Uploaded Image */}
                   <motion.div
-                    className="w-28 h-28 rounded-full bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center"
+                    className="w-full h-full rounded-full overflow-hidden bg-gradient-to-br from-yellow-400/20 to-yellow-600/20"
                     animate={{
                       rotate: 360
                     }}
@@ -187,28 +171,98 @@ const PremiumHero = () => {
                       ease: "linear"
                     }}
                   >
-                    <GraduationCap className="text-white" size={50} />
+                    <img
+                      src="/images/global-background.png"
+                      alt="Digital Growth Hub"
+                      className="w-full h-full object-cover"
+                    />
                   </motion.div>
                 </motion.div>
                 <h3 className="text-yellow-400 font-bold text-xl mb-2">DIGITAL GROWTH HUB</h3>
               </motion.div>
 
-              {/* Right Division - Course Academy */}
+              {/* Orbiting Container */}
               <motion.div
-                className="absolute right-0 top-1/2 -translate-y-1/2 text-center"
-                initial={{ opacity: 0, x: 50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
+                className="absolute inset-0"
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration: 20,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+                style={{
+                  animationPlayState: 'running'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.animationPlayState = 'paused';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.animationPlayState = 'running';
+                }}
               >
+                {/* Left Division - Digital Marketing Agency */}
                 <motion.div
-                  className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                  whileHover={{ scale: 1.1, rotate: 360 }}
-                  transition={{ duration: 0.5 }}
+                  className="absolute left-1/2 top-1/2"
+                  style={{
+                    transform: 'translate(-50%, -50%) translateX(-160px)'
+                  }}
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
                 >
-                  <GraduationCap className="text-yellow-400" size={40} />
+                  <motion.div
+                    className="text-center"
+                    whileHover={{ scale: 1.1 }}
+                    transition={{ duration: 0.3 }}
+                  >
+                    <motion.div
+                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      whileHover={{ rotate: 360 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      <Briefcase className="text-yellow-400" size={40} />
+                    </motion.div>
+                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
+                    <p className="text-gray-300 text-sm">Business Growth Solutions</p>
+                  </motion.div>
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
-                <p className="text-gray-300 text-sm">Career & Skill Development</p>
+
+                {/* Right Division - Course Academy */}
+                <motion.div
+                  className="absolute left-1/2 top-1/2"
+                  style={{
+                    transform: 'translate(-50%, -50%) translateX(160px)'
+                  }}
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                >
+                  <motion.div
+                    className="text-center"
+                    whileHover={{ scale: 1.1 }}
+                    transition={{ duration: 0.3 }}
+                  >
+                    <motion.div
+                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      whileHover={{ rotate: 360 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      <GraduationCap className="text-yellow-400" size={40} />
+                    </motion.div>
+                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
+                    <p className="text-gray-300 text-sm">Career & Skill Development</p>
+                  </motion.div>
+                </motion.div>
               </motion.div>
             </div>
           </div>
