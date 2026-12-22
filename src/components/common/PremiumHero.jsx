@@ -144,34 +144,28 @@ const PremiumHero = () => {
           </div>
 
           {/* Right Content - Circular Diagram */}
-          <div className="flex-1 flex items-center justify-center lg:justify-end relative">
-            <div className="relative w-[450px] h-[450px]">
-              {/* Center - Uploaded Image */}
+          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
+            <div className="relative w-[400px] h-[400px]">
+              {/* Center - Text Only */}
               <motion.div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-center z-10"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
-                {/* Circle around center */}
+                {/* Circle around center - Black background */}
                 <motion.div
-                  className="w-36 h-36 rounded-full border-4 border-yellow-400/70 shadow-2xl mx-auto mb-4 relative overflow-hidden"
+                  className="w-32 h-32 rounded-full bg-black border-4 border-yellow-400/70 shadow-2xl mx-auto mb-4 flex items-center justify-center"
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
                 >
-                  {/* Uploaded Image */}
-                  <img
-                    src="/images/global-background.png"
-                    alt="Digital Growth Hub"
-                    className="w-full h-full object-cover"
-                  />
+                  <h3 className="text-yellow-400 font-bold text-lg text-center px-2">DIGITAL GROWTH HUB</h3>
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-lg mb-1">DIGITAL GROWTH HUB</h3>
               </motion.div>
 
               {/* Circular Orbit Path - Dashed Line */}
               <motion.div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] rounded-full border-2 border-dashed border-yellow-400/30"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] rounded-full border-2 border-dashed border-yellow-400/30"
                 animate={{
                   rotate: 360
                 }}
@@ -182,7 +176,7 @@ const PremiumHero = () => {
                 }}
               />
 
-              {/* Orbiting Divisions */}
+              {/* Orbiting Divisions - Clockwise */}
               <motion.div
                 className="absolute inset-0"
                 animate={{ rotate: 360 }}
@@ -205,7 +199,7 @@ const PremiumHero = () => {
                 <motion.div
                   className="absolute left-1/2 top-1/2"
                   style={{
-                    transform: 'translate(-50%, -50%) translateX(-140px)'
+                    transform: 'translate(-50%, -50%) translateX(-130px)'
                   }}
                   animate={{
                     rotate: -360
@@ -232,15 +226,35 @@ const PremiumHero = () => {
                     <p className="text-gray-300 text-xs">Agency</p>
                   </motion.div>
                 </motion.div>
+              </motion.div>
 
+              {/* Orbiting Divisions - Counter-Clockwise */}
+              <motion.div
+                className="absolute inset-0"
+                animate={{ rotate: -360 }}
+                transition={{
+                  duration: 30,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+                style={{
+                  animationPlayState: 'running'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.animationPlayState = 'paused';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.animationPlayState = 'running';
+                }}
+              >
                 {/* Right Division - Course Academy */}
                 <motion.div
                   className="absolute left-1/2 top-1/2"
                   style={{
-                    transform: 'translate(-50%, -50%) translateX(140px)'
+                    transform: 'translate(-50%, -50%) translateX(130px)'
                   }}
                   animate={{
-                    rotate: -360
+                    rotate: 360
                   }}
                   transition={{
                     duration: 30,
