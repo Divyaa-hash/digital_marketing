@@ -166,7 +166,7 @@ const PremiumHero = () => {
               {/* Connection Lines */}
               {[...Array(6)].map((_, i) => {
                 const angle = (i * 60) * (Math.PI / 180);
-                const radius = 180;
+                const radius = 200;
                 const x = Math.cos(angle) * radius;
                 const y = Math.sin(angle) * radius;
 
@@ -200,6 +200,73 @@ const PremiumHero = () => {
                 );
               })}
 
+              {/* Circular Orbit Path - Dashed Line */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full border-2 border-dashed border-yellow-400/30"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 40,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
+              {/* Text on Circular Path - DIGITAL (Top) */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 40,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              >
+                <motion.div
+                  className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 40,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                >
+                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">DIGITAL</h3>
+                </motion.div>
+              </motion.div>
+
+              {/* Text on Circular Path - GROWTH HUB (Bottom - Opposite) */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 40,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              >
+                <motion.div
+                  className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 40,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                >
+                  <h3 className="text-yellow-400 font-bold text-base whitespace-nowrap">GROWTH HUB</h3>
+                </motion.div>
+              </motion.div>
+
               {/* Circular Orbit Items - Orbiting Animation */}
               <motion.div
                 className="absolute inset-0"
@@ -228,7 +295,7 @@ const PremiumHero = () => {
                   { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
                 ].map((item, index) => {
                   const angle = (index * 60) * (Math.PI / 180);
-                  const radius = 180;
+                  const radius = 200;
                   const x = Math.cos(angle) * radius;
                   const y = Math.sin(angle) * radius;
 
