@@ -36,7 +36,7 @@ const Industries = () => {
       </Helmet>
 
       {/* Industries Section */}
-      <section className="section-padding bg-white backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
@@ -56,7 +56,7 @@ const Industries = () => {
             {industries.map((industry, index) => {
               const IconComponent = iconMap[industry.icon] || Building;
               return (
-                <PremiumCard key={industry.id} delay={index * 0.1} className="bg-white/95 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
+                <PremiumCard key={industry.id} delay={index * 0.1} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
                   <motion.div
                     className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
                     whileHover={{ scale: 1.1, rotate: 360 }}
@@ -64,8 +64,8 @@ const Industries = () => {
                   >
                     <IconComponent className="text-white" size={32} />
                   </motion.div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">{industry.title}</h3>
-                  <p className="text-gray-700">{industry.description}</p>
+                  <h3 className="text-xl font-bold text-white mb-3">{industry.title}</h3>
+                  <p className="text-gray-200">{industry.description}</p>
                 </PremiumCard>
               );
             })}

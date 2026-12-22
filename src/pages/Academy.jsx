@@ -15,7 +15,7 @@ const Academy = () => {
       <AcademyHero />
 
       {/* Academy Section */}
-      <section className="section-padding bg-white backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="BM Academy"
@@ -44,7 +44,7 @@ const Academy = () => {
       </section>
 
       {/* Courses */}
-      <section className="section-padding bg-white backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Courses"
@@ -52,7 +52,7 @@ const Academy = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
             {courses.map((course, index) => (
-              <PremiumCard key={course.id} delay={index * 0.1} className="bg-white/90 backdrop-blur-md rounded-2xl overflow-hidden shadow-xl border border-purple-100">
+              <PremiumCard key={course.id} delay={index * 0.1} className="bg-black/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-purple-100">
                 <div className="p-8">
                   <motion.div
                     className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
@@ -61,14 +61,14 @@ const Academy = () => {
                   >
                     <GraduationCap className="text-white" size={32} />
                   </motion.div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">{course.title}</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">{course.title}</h3>
                   <p className="text-primary font-semibold mb-3">{course.tagline}</p>
-                  <p className="text-gray-700 mb-6">{course.description}</p>
+                  <p className="text-gray-200 mb-6">{course.description}</p>
                   <div className="mb-6">
-                    <h4 className="font-bold text-gray-900 mb-3">Course Modules:</h4>
+                    <h4 className="font-bold text-white mb-3">Course Modules:</h4>
                     <ul className="space-y-2">
                       {course.modules.slice(0, 5).map((module, idx) => (
-                        <li key={idx} className="text-gray-700 flex items-start gap-2">
+                        <li key={idx} className="text-gray-200 flex items-start gap-2">
                           <ArrowRight size={16} className="text-primary mt-1 flex-shrink-0" />
                           {module}
                         </li>
@@ -89,14 +89,14 @@ const Academy = () => {
       </section>
 
       {/* Features */}
-      <section className="section-padding bg-white backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
             title="Learning Excellence"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-12">
-            <PremiumCard delay={0.2} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-100">
               <motion.div
                 className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
                 whileHover={{ scale: 1.1, rotate: 360 }}
@@ -104,10 +104,10 @@ const Academy = () => {
               >
                 <BookOpen className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Practical Learning</h3>
-              <p className="text-gray-700">Hands-on training with real-world projects and case studies.</p>
+              <h3 className="text-xl font-bold text-white mb-3">Practical Learning</h3>
+              <p className="text-gray-200">Hands-on training with real-world projects and case studies.</p>
             </PremiumCard>
-            <PremiumCard delay={0.4} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-100">
               <motion.div
                 className="w-16 h-16 mb-6 rounded-2xl bg-gradient-to-br from-accent to-secondary flex items-center justify-center shadow-xl"
                 whileHover={{ scale: 1.1, rotate: 360 }}
@@ -115,8 +115,8 @@ const Academy = () => {
               >
                 <Users className="text-white" size={32} />
               </motion.div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Expert Guidance</h3>
-              <p className="text-gray-700">Learn from experienced instructors with industry knowledge.</p>
+              <h3 className="text-xl font-bold text-white mb-3">Expert Guidance</h3>
+              <p className="text-gray-200">Learn from experienced instructors with industry knowledge.</p>
             </PremiumCard>
           </div>
         </div>

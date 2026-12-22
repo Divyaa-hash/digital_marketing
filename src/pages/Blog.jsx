@@ -87,7 +87,7 @@ const Blog = () => {
       <BlogHero />
       
       {/* Blog Section */}
-      <section className="section-padding bg-white backdrop-blur-sm">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Insights"
@@ -111,7 +111,7 @@ const Blog = () => {
                 placeholder="Search articles..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-12 pr-4 py-4 border border-purple-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all bg-white"
+                className="w-full pl-12 pr-4 py-4 border border-purple-200 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all bg-black/60 backdrop-blur-sm"
               />
             </div>
           </div>
@@ -124,7 +124,7 @@ const Blog = () => {
                 className={`px-4 py-2 rounded-full font-medium transition-all ${
                   selectedCategory === category
                     ? 'bg-gradient-to-r from-primary to-accent text-white'
-                    : 'bg-white text-gray-700 border border-purple-200 hover:border-primary'
+                    : 'bg-black/60 backdrop-blur-sm text-gray-200 border border-purple-200 hover:border-primary'
                 }`}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
@@ -136,11 +136,11 @@ const Blog = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {articles.map((article, index) => (
-              <PremiumCard key={article.id} delay={index * 0.1} className="bg-white/90 backdrop-blur-md rounded-2xl overflow-hidden shadow-xl border border-purple-100">
+              <PremiumCard key={article.id} delay={index * 0.1} className="bg-black/60 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-purple-500/30">
                 <div className="p-6">
                   <span className="text-xs font-semibold text-primary uppercase tracking-wider">{article.category}</span>
-                  <h3 className="text-xl font-bold text-gray-900 mt-2 mb-3">{article.title}</h3>
-                  <p className="text-gray-700 mb-4">{article.excerpt}</p>
+                  <h3 className="text-xl font-bold text-white mt-2 mb-3">{article.title}</h3>
+                  <p className="text-gray-200 mb-4">{article.excerpt}</p>
                   <div className="flex items-center justify-between text-sm text-gray-500">
                     <span>{article.date}</span>
                     <span>{article.readTime}</span>
