@@ -24,22 +24,30 @@ const AboutHero = () => {
 
               {/* Central Circle with Icon */}
               <div className="flex justify-center lg:justify-start mb-8">
-                <div className="w-48 h-48 rounded-full border-4 border-yellow-400 flex items-center justify-center shadow-2xl bg-yellow-400/10">
+                <motion.div
+                  className="w-48 h-48 rounded-full border-4 border-yellow-400 flex items-center justify-center shadow-2xl bg-yellow-400/10"
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                >
                   <Users className="text-yellow-400" size={80} />
-                </div>
+                </motion.div>
               </div>
             </motion.div>
           </div>
 
-          {/* Right Side - Two Columns */}
+          {/* Right Side - Two Columns with Rotation Animation */}
           <div className="flex-1 w-full">
-            <div className="grid grid-cols-2 gap-6">
+            <motion.div
+              className="grid grid-cols-2 gap-6"
+              animate={{ rotate: 360 }}
+              transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+            >
               {/* Left Column */}
               <div className="space-y-6">
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.2, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -50,8 +58,8 @@ const AboutHero = () => {
 
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.3, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -62,8 +70,8 @@ const AboutHero = () => {
 
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.4 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.4, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -77,8 +85,8 @@ const AboutHero = () => {
               <div className="space-y-6">
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.5 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.5, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -89,8 +97,8 @@ const AboutHero = () => {
 
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.6 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.6, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -101,8 +109,8 @@ const AboutHero = () => {
 
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.7 }}
+                  animate={{ opacity: 1, y: 0, rotate: -360 }}
+                  transition={{ delay: 0.7, duration: 30, repeat: Infinity, ease: "linear" }}
                   className="text-center"
                 >
                   <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center mx-auto mb-3 bg-yellow-400/10">
@@ -111,7 +119,7 @@ const AboutHero = () => {
                   <h3 className="text-white font-bold mb-1">Academy & Learning</h3>
                 </motion.div>
               </div>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>
