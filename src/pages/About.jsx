@@ -6,6 +6,8 @@ import Footer from '../components/layout/Footer';
 import AboutHero from '../components/common/AboutHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
+import AnimatedBalanexLogo from '../components/common/AnimatedBalanexLogo';
+import AnimatedBMAcademyLogo from '../components/common/AnimatedBMAcademyLogo';
 
 const About = () => {
   return (
@@ -51,29 +53,17 @@ const About = () => {
             title="Technology & Education"
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-12">
-            <PremiumCard delay={0.2} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
-              <motion.div
-                className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-xl"
-                whileHover={{ scale: 1.1, rotate: 360 }}
-                transition={{ duration: 0.5 }}
-              >
-                <Zap className="text-white" size={40} />
-              </motion.div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3 text-center">BalaNex Technologies</h3>
-              <p className="text-gray-700 text-center mb-4">Digital Growth & Technology Solutions</p>
-              <p className="text-gray-700">We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.</p>
+            <PremiumCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
+              <AnimatedBalanexLogo size="xl" className="mx-auto mb-6" />
+              <h3 className="text-2xl font-bold text-white mb-3 text-center">BalaNex Technologies</h3>
+              <p className="text-primary font-semibold text-center mb-4">Digital Growth & Technology Solutions</p>
+              <p className="text-gray-200 text-center">We help businesses build a stronger online presence, connect with the right audience and turn digital opportunities into meaningful results.</p>
             </PremiumCard>
-            <PremiumCard delay={0.4} className="bg-white/90 backdrop-blur-md rounded-2xl p-8 shadow-xl border border-purple-100">
-              <motion.div
-                className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-accent to-secondary flex items-center justify-center shadow-xl"
-                whileHover={{ scale: 1.1, rotate: 360 }}
-                transition={{ duration: 0.5 }}
-              >
-                <Target className="text-white" size={40} />
-              </motion.div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3 text-center">BM Academy</h3>
-              <p className="text-gray-700 text-center mb-4">Practical Learning & Career Development</p>
-              <p className="text-gray-700">BM Academy is the learning and career development division of BalaNex. We help students and professionals develop practical skills for today's workplace.</p>
+            <PremiumCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
+              <AnimatedBMAcademyLogo size="xl" className="mx-auto mb-6" />
+              <h3 className="text-2xl font-bold text-white mb-3 text-center">BM Academy</h3>
+              <p className="text-secondary font-semibold text-center mb-4">Practical Learning & Career Development</p>
+              <p className="text-gray-200 text-center">BM Academy is the learning and career development division of BalaNex. We help students and professionals develop practical skills for today's workplace.</p>
             </PremiumCard>
           </div>
         </div>
