@@ -230,40 +230,88 @@ const PremiumHero = () => {
                 </motion.div>
               </motion.div>
 
-              {/* Left Division - Digital Marketing Agency */}
+              {/* Orbiting Divisions Container */}
               <motion.div
-                className="absolute left-0 top-1/2 -translate-y-1/2 text-center"
-                initial={{ opacity: 0, x: -50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.4 }}
+                className="absolute inset-0"
+                animate={{ rotate: 360 }}
+                transition={{
+                  duration: 20,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+                style={{
+                  animationPlayState: 'running'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.animationPlayState = 'paused';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.animationPlayState = 'running';
+                }}
               >
+                {/* Left Division - Digital Marketing Agency (Orbiting) */}
                 <motion.div
-                  className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                  whileHover={{ scale: 1.1, rotate: 360 }}
-                  transition={{ duration: 0.5 }}
+                  className="absolute left-1/2 top-1/2"
+                  style={{
+                    transform: 'translate(-50%, -50%) translateX(-150px)'
+                  }}
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
                 >
-                  <Briefcase className="text-yellow-400" size={40} />
+                  <motion.div
+                    className="text-center"
+                    whileHover={{ scale: 1.15 }}
+                    transition={{ duration: 0.3 }}
+                  >
+                    <motion.div
+                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      whileHover={{ rotate: 360 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      <Briefcase className="text-yellow-400" size={40} />
+                    </motion.div>
+                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
+                    <p className="text-gray-300 text-sm">Business Growth Solutions</p>
+                  </motion.div>
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-lg mb-2">Digital Marketing Agency</h3>
-                <p className="text-gray-300 text-sm">Business Growth Solutions</p>
-              </motion.div>
 
-              {/* Right Division - Course Academy */}
-              <motion.div
-                className="absolute right-0 top-1/2 -translate-y-1/2 text-center"
-                initial={{ opacity: 0, x: 50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
-              >
+                {/* Right Division - Course Academy (Orbiting) */}
                 <motion.div
-                  className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
-                  whileHover={{ scale: 1.1, rotate: 360 }}
-                  transition={{ duration: 0.5 }}
+                  className="absolute left-1/2 top-1/2"
+                  style={{
+                    transform: 'translate(-50%, -50%) translateX(150px)'
+                  }}
+                  animate={{
+                    rotate: -360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
                 >
-                  <GraduationCap className="text-yellow-400" size={40} />
+                  <motion.div
+                    className="text-center"
+                    whileHover={{ scale: 1.15 }}
+                    transition={{ duration: 0.3 }}
+                  >
+                    <motion.div
+                      className="w-24 h-24 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-4 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-4"
+                      whileHover={{ rotate: 360 }}
+                      transition={{ duration: 0.5 }}
+                    >
+                      <GraduationCap className="text-yellow-400" size={40} />
+                    </motion.div>
+                    <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
+                    <p className="text-gray-300 text-sm">Career & Skill Development</p>
+                  </motion.div>
                 </motion.div>
-                <h3 className="text-yellow-400 font-bold text-lg mb-2">Course Academy</h3>
-                <p className="text-gray-300 text-sm">Career & Skill Development</p>
               </motion.div>
             </div>
           </div>
