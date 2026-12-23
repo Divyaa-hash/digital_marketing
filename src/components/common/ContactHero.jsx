@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, PhoneCall, MessageSquare, Calendar, Mail, MapPin as Pin, Send as SendIcon, Headphones } from 'lucide-react';
+import { ArrowRight, Users, Target, Sparkles, TrendingUp, BarChart3, Zap, GraduationCap } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const ContactHero = () => {
@@ -45,58 +45,102 @@ const ContactHero = () => {
             </motion.div>
           </div>
 
-          {/* Right Content - LET'S CONNECT */}
+          {/* Right Content - Circular Diagram with Rolling Animation */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="w-full max-w-md">
-              {/* Center Circle */}
-              <div className="flex justify-center mb-8">
-                <div className="w-32 h-32 rounded-full border-4 border-yellow-400 flex flex-col items-center justify-center shadow-2xl bg-yellow-400/10">
-                  <Headphones className="text-yellow-400 mb-1" size={40} />
-                  <h3 className="text-yellow-400 font-bold text-sm">CONTACT</h3>
-                  <p className="text-yellow-400 text-[10px]">LET'S TALK</p>
-                </div>
+            <div className="relative w-[400px] h-[400px]">
+              {/* Center - CONTACT with Icon */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+              >
+                <motion.div
+                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center"
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                >
+                  <GraduationCap className="text-yellow-400" size={28} />
+                  <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">CONTACT<br/>HUB</h3>
+                </motion.div>
               </div>
 
-              {/* Contact Options - Two Columns */}
-              <div className="grid grid-cols-2 gap-4">
-                {/* Left Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: PhoneCall, label: 'Call Us' },
-                    { icon: MessageSquare, label: 'WhatsApp' },
-                    { icon: Calendar, label: 'Book a Meeting' }
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
-                    >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
-                      </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
-                    </div>
-                  ))}
-                </div>
+              {/* Connection Lines */}
+              {[...Array(6)].map((_, i) => {
+                const angle = (i * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
 
-                {/* Right Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: Mail, label: 'Email Us' },
-                    { icon: Pin, label: 'Our Location' },
-                    { icon: SendIcon, label: 'Get in Touch' }
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
-                    >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
-                      </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
+                return (
+                  <div
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      width: '2px',
+                      height: `${radius}px`,
+                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                      transformOrigin: 'center'
+                    }}
+                  >
+                    {/* Dots on the line */}
+                    {[...Array(3)].map((_, dotIndex) => (
+                      <div
+                        key={dotIndex}
+                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                        style={{
+                          top: `${25 + dotIndex * 25}%`,
+                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                        }}
+                      />
+                    ))}
+                  </div>
+                );
+              })}
+
+              {/* Circular Orbit Path - Dashed Line */}
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+                animate={{ rotate: 360 }}
+                transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+              />
+
+              {/* Circular Orbit Items - Rolling Animation */}
+              {[
+                { icon: Users, label: 'Call Us', sublabel: 'Phone' },
+                { icon: Target, label: 'Email Us', sublabel: 'Mail' },
+                { icon: Sparkles, label: 'WhatsApp', sublabel: 'Chat' },
+                { icon: TrendingUp, label: 'Location', sublabel: 'Map' },
+                { icon: BarChart3, label: 'Meeting', sublabel: 'Book' },
+                { icon: Zap, label: 'Touch', sublabel: 'Connect' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <motion.div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                    animate={{ rotate: -360 }}
+                    transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                  >
+                    <div className="text-center">
+                      <motion.div
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                        whileHover={{ scale: 1.1, rotate: 15 }}
+                        transition={{ duration: 0.3 }}
+                      >
+                        <item.icon className="text-yellow-400" size={32} />
+                      </motion.div>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
                     </div>
-                  ))}
-                </div>
-              </div>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>
