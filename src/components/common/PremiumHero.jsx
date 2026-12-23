@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, TrendingUp, Users, BarChart3, Zap, Target, Globe, Sparkles, Briefcase, GraduationCap, PhoneCall, MessageSquare, Calendar, Mail, MapPin as Pin, Send as SendIcon, Headphones } from 'lucide-react';
+import { ArrowRight, TrendingUp, Users, BarChart3, Zap, Target, Globe, Sparkles, Briefcase, GraduationCap } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const PremiumHero = () => {
@@ -97,58 +97,96 @@ const PremiumHero = () => {
             </div>
           </div>
 
-          {/* Right Content - LET'S CONNECT */}
+          {/* Right Content - Circular Diagram */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="w-full max-w-md">
-              {/* Center Circle */}
-              <div className="flex justify-center mb-8">
-                <div className="w-32 h-32 rounded-full border-4 border-yellow-400 flex flex-col items-center justify-center shadow-2xl bg-yellow-400/10">
-                  <Headphones className="text-yellow-400 mb-1" size={40} />
-                  <h3 className="text-yellow-400 font-bold text-sm">CONTACT</h3>
-                  <p className="text-yellow-400 text-[10px]">LET'S TALK</p>
+            <div className="relative w-[400px] h-[400px]">
+              {/* Center - DIGITAL GROWTH HUB with Icon */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+              >
+                <div
+                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center"
+                >
+                  <GraduationCap className="text-yellow-400" size={28} />
+                  <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">DIGITAL<br/>GROWTH HUB</h3>
                 </div>
               </div>
 
-              {/* Contact Options - Two Columns */}
-              <div className="grid grid-cols-2 gap-4">
-                {/* Left Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: PhoneCall, label: 'Call Us' },
-                    { icon: MessageSquare, label: 'WhatsApp' },
-                    { icon: Calendar, label: 'Book a Meeting' }
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
-                    >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
-                      </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
-                    </div>
-                  ))}
-                </div>
+              {/* Connection Lines */}
+              {[...Array(6)].map((_, i) => {
+                const angle = (i * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
 
-                {/* Right Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: Mail, label: 'Email Us' },
-                    { icon: Pin, label: 'Our Location' },
-                    { icon: SendIcon, label: 'Get in Touch' }
-                  ].map((item) => (
+                return (
+                  <div
+                    key={i}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      width: '2px',
+                      height: `${radius}px`,
+                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                      transformOrigin: 'center'
+                    }}
+                  >
+                    {/* Dots on the line */}
+                    {[...Array(3)].map((_, dotIndex) => (
+                      <div
+                        key={dotIndex}
+                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                        style={{
+                          top: `${25 + dotIndex * 25}%`,
+                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                        }}
+                      />
+                    ))}
+                  </div>
+                );
+              })}
+
+              {/* Circular Orbit Path - Dashed Line */}
+              <div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+              />
+
+              {/* Circular Orbit Items - Static */}
+              {[
+                { icon: Users, label: 'Who We Are', sublabel: 'About Us' },
+                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
+                { icon: Sparkles, label: 'Our Vision', sublabel: 'Future' },
+                { icon: TrendingUp, label: 'Brand Awareness', sublabel: 'Marketing' },
+                { icon: BarChart3, label: 'Audience Growth', sublabel: 'Expansion' },
+                { icon: Zap, label: 'Keyword Research', sublabel: 'SEO' }
+              ].map((item, index) => {
+                const angle = (index * 60) * (Math.PI / 180);
+                const radius = 160;
+                const x = Math.cos(angle) * radius;
+                const y = Math.sin(angle) * radius;
+
+                return (
+                  <div
+                    key={item.label}
+                    className="absolute left-1/2 top-1/2"
+                    style={{
+                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                    }}
+                  >
                     <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
+                      className="text-center"
                     >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
+                      <div
+                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                      >
+                        <item.icon className="text-yellow-400" size={32} />
                       </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
+                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
                     </div>
-                  ))}
-                </div>
-              </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
