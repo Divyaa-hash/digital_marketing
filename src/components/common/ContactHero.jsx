@@ -104,43 +104,49 @@ const ContactHero = () => {
               />
 
               {/* Circular Orbit Items - Rolling Animation */}
-              {[
-                { icon: Users, label: 'Call Us', sublabel: 'Phone' },
-                { icon: Target, label: 'Email Us', sublabel: 'Mail' },
-                { icon: Sparkles, label: 'WhatsApp', sublabel: 'Chat' },
-                { icon: TrendingUp, label: 'Location', sublabel: 'Map' },
-                { icon: BarChart3, label: 'Meeting', sublabel: 'Book' },
-                { icon: Zap, label: 'Touch', sublabel: 'Connect' }
-              ].map((item, index) => {
-                const angle = (index * 60) * (Math.PI / 180);
-                const radius = 160;
-                const x = Math.cos(angle) * radius;
-                const y = Math.sin(angle) * radius;
+              <motion.div
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px]"
+                animate={{ rotate: 360 }}
+                transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+              >
+                {[
+                  { icon: Users, label: 'Call Us', sublabel: 'Phone' },
+                  { icon: Target, label: 'Email Us', sublabel: 'Mail' },
+                  { icon: Sparkles, label: 'WhatsApp', sublabel: 'Chat' },
+                  { icon: TrendingUp, label: 'Location', sublabel: 'Map' },
+                  { icon: BarChart3, label: 'Meeting', sublabel: 'Book' },
+                  { icon: Zap, label: 'Touch', sublabel: 'Connect' }
+                ].map((item, index) => {
+                  const angle = (index * 60) * (Math.PI / 180);
+                  const radius = 160;
+                  const x = Math.cos(angle) * radius;
+                  const y = Math.sin(angle) * radius;
 
-                return (
-                  <motion.div
-                    key={item.label}
-                    className="absolute left-1/2 top-1/2"
-                    style={{
-                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                    }}
-                    animate={{ rotate: -360 }}
-                    transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-                  >
-                    <div className="text-center">
-                      <motion.div
-                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                        whileHover={{ scale: 1.1, rotate: 15 }}
-                        transition={{ duration: 0.3 }}
-                      >
-                        <item.icon className="text-yellow-400" size={32} />
-                      </motion.div>
-                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
-                    </div>
-                  </motion.div>
-                );
-              })}
+                  return (
+                    <motion.div
+                      key={item.label}
+                      className="absolute left-1/2 top-1/2"
+                      style={{
+                        transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                      }}
+                      animate={{ rotate: -360 }}
+                      transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                    >
+                      <div className="text-center">
+                        <motion.div
+                          className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                          whileHover={{ scale: 1.1, rotate: 15 }}
+                          transition={{ duration: 0.3 }}
+                        >
+                          <item.icon className="text-yellow-400" size={32} />
+                        </motion.div>
+                        <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                        <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                      </div>
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
             </div>
           </div>
         </div>
