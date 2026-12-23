@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle, PhoneCall, MessageSquare, Calendar, MapPin as Pin, Send as SendIcon, Headphones } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import ContactHero from '../components/common/ContactHero';
@@ -12,7 +12,75 @@ const Contact = () => {
     <div className="min-h-screen">
       <Header />
       <ContactHero />
-      
+
+      {/* LET'S CONNECT Section */}
+      <section className="section-padding bg-black/40">
+        <div className="container-custom">
+          <div className="max-w-6xl mx-auto">
+            {/* Center Circle */}
+            <div className="flex justify-center mb-12">
+              <motion.div
+                className="w-48 h-48 rounded-full border-4 border-yellow-400 flex flex-col items-center justify-center shadow-2xl bg-yellow-400/10"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.8 }}
+              >
+                <Headphones className="text-yellow-400 mb-2" size={60} />
+                <h3 className="text-yellow-400 font-bold text-lg">CONTACT</h3>
+                <p className="text-yellow-400 text-sm">LET'S TALK</p>
+              </motion.div>
+            </div>
+
+            {/* Contact Options - Two Columns */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {/* Left Column */}
+              <div className="space-y-6">
+                {[
+                  { icon: PhoneCall, label: 'Call Us' },
+                  { icon: MessageSquare, label: 'WhatsApp' },
+                  { icon: Calendar, label: 'Book a Meeting' }
+                ].map((item, index) => (
+                  <motion.div
+                    key={item.label}
+                    initial={{ opacity: 0, x: -30 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.2 + index * 0.1 }}
+                    className="flex items-center gap-4 bg-black/60 backdrop-blur-sm rounded-2xl p-6 border border-yellow-400/30"
+                  >
+                    <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10">
+                      <item.icon className="text-yellow-400" size={32} />
+                    </div>
+                    <h3 className="text-white font-bold text-xl">{item.label}</h3>
+                  </motion.div>
+                ))}
+              </div>
+
+              {/* Right Column */}
+              <div className="space-y-6">
+                {[
+                  { icon: Mail, label: 'Email Us' },
+                  { icon: Pin, label: 'Our Location' },
+                  { icon: SendIcon, label: 'Get in Touch' }
+                ].map((item, index) => (
+                  <motion.div
+                    key={item.label}
+                    initial={{ opacity: 0, x: 30 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.2 + index * 0.1 }}
+                    className="flex items-center gap-4 bg-black/60 backdrop-blur-sm rounded-2xl p-6 border border-yellow-400/30"
+                  >
+                    <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10">
+                      <item.icon className="text-yellow-400" size={32} />
+                    </div>
+                    <h3 className="text-white font-bold text-xl">{item.label}</h3>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Contact Section */}
       <section className="section-padding bg-black/40">
         <div className="container-custom">
