@@ -67,7 +67,7 @@ const PremiumHero = () => {
             </h2>
 
             <h1
-              className="text-5xl md:text-7xl font-bold text-white mb-6"
+              className="text-lg md:text-2xl font-bold text-white mb-6"
             >
               <span className="bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
                 INNOVATE • AUTOMATE • ELEVATE
