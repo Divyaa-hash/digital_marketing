@@ -3,11 +3,8 @@ import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import TextReveal from './TextReveal';
-import OrbitingRings from './OrbitingRings';
-import FloatingIcons from './FloatingIcons';
 import ParticleEffect from './ParticleEffect';
 import MagneticButton from './MagneticButton';
-import MarketingDashboard from './MarketingDashboard';
 
 const CinematicHero = ({ title, subtitle, description, className = '', subtitleClassName = '', titleClassName = '', heroImage = null, heroLayout = 'center' }) => {
   const containerRef = useRef(null);
@@ -255,24 +252,15 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 1, delay: 0.3 }}
             >
-              <OrbitingRings className="relative max-w-md mx-auto">
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                  <img
-                    src={heroImage}
-                    alt="Hero"
-                    loading="eager"
-                    className="w-full h-auto object-cover"
-                    style={{ maxHeight: '500px' }}
-                  />
-                  {/* Subtle purple overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-midnight/20 to-transparent" />
-                  {/* Marketing Dashboard Overlay */}
-                  <div className="absolute bottom-4 left-4 right-4">
-                    <MarketingDashboard />
-                  </div>
-                </div>
-                <FloatingIcons className="pointer-events-none" />
-              </OrbitingRings>
+              <div className="relative max-w-md mx-auto">
+                <img
+                  src={heroImage}
+                  alt="Hero"
+                  loading="eager"
+                  className="w-full h-auto object-contain"
+                  style={{ maxHeight: '500px' }}
+                />
+              </div>
             </motion.div>
           </div>
         ) : (

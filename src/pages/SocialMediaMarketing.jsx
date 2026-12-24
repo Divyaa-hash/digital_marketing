@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3 } from 'lucide-react';
 import Header from '../components/layout/Header';
@@ -7,20 +7,10 @@ import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
-import MagneticButton from '../components/common/MagneticButton';
-import TiltCard from '../components/common/TiltCard';
 import Button from '../components/common/Button';
-import { useRef } from 'react';
-
+import TiltCard from '../components/common/TiltCard';
 
 const SocialMediaMarketing = () => {
-  const sectionRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ["start end", "end start"]
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, -30]);
-
   const services = [
     { title: 'Instagram Marketing', desc: 'We help create Instagram content such as posts, reels, stories, promotional creatives and informative captions. We also support profile presentation and content planning.' },
     { title: 'Facebook Marketing', desc: 'We help manage business page content, plan promotional posts and develop campaigns according to your marketing objectives.' },
@@ -90,53 +80,9 @@ const SocialMediaMarketing = () => {
         title="Social Media Marketing in Kallakurichi"
         subtitle="Make Your Business More Visible on Social Media!"
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."
+        heroImage="/images/smm-hero.png"
+        heroLayout="side"
       />
-
-      {/* SMM Circular Diagram Section */}
-      <section ref={sectionRef} className="py-20 relative overflow-hidden">
-        <motion.div style={{ y }} className="container-custom">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-            {/* Left Content - Text */}
-            <div className="flex-1 text-center lg:text-left">
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-              >
-                <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">Social Media Marketing</h2>
-                <p className="text-2xl text-yellow-400 mb-8">SMM Hub</p>
-
-                <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-3xl mx-auto lg:mx-0">
-                  Comprehensive social media marketing services to help your business grow online
-                </p>
-
-                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
-                  <Link to="/contact">
-                    <MagneticButton className="bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 text-black px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
-                      Get Started
-                      <ArrowRight className="inline ml-2" size={20} />
-                    </MagneticButton>
-                  </Link>
-                </div>
-              </motion.div>
-            </div>
-
-            {/* Right Content - Uploaded Image */}
-            <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-              <motion.img
-                src="/images/smm-hero.png"
-                alt="SMM Services Diagram"
-                className="w-full max-w-[500px] h-auto object-contain"
-                initial={{ opacity: 0, scale: 0.8 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8, delay: 0.3 }}
-              />
-            </div>
-          </div>
-        </motion.div>
-      </section>
 
       <section className="section-padding bg-black/40">
         <div className="container-custom">
