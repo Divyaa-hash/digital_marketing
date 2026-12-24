@@ -1,17 +1,26 @@
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3 } from 'lucide-react';
+import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3, GraduationCap, Palette, Video, Layers, Smartphone, Share2 } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
 import SectionHeading from '../components/common/SectionHeading';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import FAQAccordion from '../components/common/FAQAccordion';
-import Button from '../components/common/Button';
+import MagneticButton from '../components/common/MagneticButton';
 import TiltCard from '../components/common/TiltCard';
+import Button from '../components/common/Button';
+import { useRef } from 'react';
 
 
 const SocialMediaMarketing = () => {
+  const sectionRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start end", "end start"]
+  });
+  const y = useTransform(scrollYProgress, [0, 1], [0, -50]);
+
   const services = [
     { title: 'Instagram Marketing', desc: 'We help create Instagram content such as posts, reels, stories, promotional creatives and informative captions. We also support profile presentation and content planning.' },
     { title: 'Facebook Marketing', desc: 'We help manage business page content, plan promotional posts and develop campaigns according to your marketing objectives.' },
@@ -82,6 +91,150 @@ const SocialMediaMarketing = () => {
         subtitle="Make Your Business More Visible on Social Media!"
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."
       />
+
+      {/* SMM Circular Diagram Section */}
+      <section ref={sectionRef} className="py-20 relative overflow-hidden">
+        <motion.div style={{ y }} className="container-custom">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
+            {/* Left Content - Text */}
+            <div className="flex-1 text-center lg:text-left">
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8 }}
+              >
+                <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">Social Media Marketing</h2>
+                <p className="text-2xl text-yellow-400 mb-8">SMM Hub</p>
+
+                <p className="text-lg md:text-xl text-gray-200 mb-8 max-w-3xl mx-auto lg:mx-0">
+                  Comprehensive social media marketing services to help your business grow online
+                </p>
+
+                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                  <Link to="/contact">
+                    <MagneticButton className="bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 text-black px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
+                      Get Started
+                      <ArrowRight className="inline ml-2" size={20} />
+                    </MagneticButton>
+                  </Link>
+                </div>
+              </motion.div>
+            </div>
+
+            {/* Right Content - Circular Diagram with Orbit Animation */}
+            <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
+              <div className="relative w-[400px] h-[400px]">
+                {/* Center - SMM HUB with Icon */}
+                <motion.div
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+                  initial={{ opacity: 0, scale: 0 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.8, delay: 0.2 }}
+                >
+                  <div className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center">
+                    <GraduationCap className="text-yellow-400" size={28} />
+                    <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">SMM<br/>HUB</h3>
+                  </div>
+                </motion.div>
+
+                {/* Connection Lines */}
+                {[...Array(6)].map((_, i) => {
+                  const angle = (i * 60) * (Math.PI / 180);
+                  const radius = 160;
+                  const x = Math.cos(angle) * radius;
+                  const y = Math.sin(angle) * radius;
+
+                  return (
+                    <div
+                      key={i}
+                      className="absolute left-1/2 top-1/2"
+                      style={{
+                        width: '2px',
+                        height: `${radius}px`,
+                        background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
+                        transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
+                        transformOrigin: 'center'
+                      }}
+                    >
+                      {/* Dots on the line */}
+                      {[...Array(3)].map((_, dotIndex) => (
+                        <div
+                          key={dotIndex}
+                          className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
+                          style={{
+                            top: `${25 + dotIndex * 25}%`,
+                            boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
+                          }}
+                        />
+                      ))}
+                    </div>
+                  );
+                })}
+
+                {/* Circular Orbit Path - Dashed Line with Rotation */}
+                <motion.div
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                />
+
+                {/* Circular Orbit Items - with Floating Animation */}
+                <motion.div
+                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px]"
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                >
+                  {[
+                    { icon: Smartphone, label: 'Instagram', sublabel: 'Marketing' },
+                    { icon: Share2, label: 'Facebook', sublabel: 'Marketing' },
+                    { icon: Camera, label: 'Content', sublabel: 'Creation' },
+                    { icon: Palette, label: 'Creative', sublabel: 'Design' },
+                    { icon: Video, label: 'Reels', sublabel: 'Video' },
+                    { icon: Layers, label: 'Strategy', sublabel: 'Planning' }
+                  ].map((item, index) => {
+                    const angle = (index * 60) * (Math.PI / 180);
+                    const radius = 160;
+                    const x = Math.cos(angle) * radius;
+                    const y = Math.sin(angle) * radius;
+
+                    return (
+                      <motion.div
+                        key={item.label}
+                        className="absolute left-1/2 top-1/2"
+                        style={{
+                          transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
+                        }}
+                        animate={{ rotate: -360 }}
+                        transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                        initial={{ opacity: 0, scale: 0 }}
+                        whileInView={{ opacity: 1, scale: 1 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
+                      >
+                        <div className="text-center">
+                          <motion.div
+                            className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
+                            whileHover={{ scale: 1.1, boxShadow: "0 0 25px rgba(250, 204, 21, 0.6)" }}
+                            transition={{ duration: 0.3 }}
+                            animate={{ y: [0, -5, 0] }}
+                            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut", delay: index * 0.2 }}
+                          >
+                            <item.icon className="text-yellow-400" size={32} />
+                          </motion.div>
+                          <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
+                          <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
+                        </div>
+                      </motion.div>
+                    );
+                  })}
+                </motion.div>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      </section>
 
       <section className="section-padding bg-black/40">
         <div className="container-custom">
