@@ -1,6 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3, GraduationCap, Palette, Video, Layers, Smartphone, Share2 } from 'lucide-react';
+import { MessageSquare, Users, CheckCircle, ArrowRight, TrendingUp, Camera, BarChart3 } from 'lucide-react';
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import CinematicHero from '../components/common/CinematicHero';
@@ -19,7 +19,7 @@ const SocialMediaMarketing = () => {
     target: sectionRef,
     offset: ["start end", "end start"]
   });
-  const y = useTransform(scrollYProgress, [0, 1], [0, -50]);
+  const y = useTransform(scrollYProgress, [0, 1], [0, -30]);
 
   const services = [
     { title: 'Instagram Marketing', desc: 'We help create Instagram content such as posts, reels, stories, promotional creatives and informative captions. We also support profile presentation and content planning.' },
@@ -122,115 +122,17 @@ const SocialMediaMarketing = () => {
               </motion.div>
             </div>
 
-            {/* Right Content - Circular Diagram with Orbit Animation */}
+            {/* Right Content - Uploaded Image */}
             <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-              <div className="relative w-[400px] h-[400px]">
-                {/* Center - SMM HUB with Icon */}
-                <motion.div
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
-                  initial={{ opacity: 0, scale: 0 }}
-                  whileInView={{ opacity: 1, scale: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.8, delay: 0.2 }}
-                >
-                  <div className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center">
-                    <GraduationCap className="text-yellow-400" size={28} />
-                    <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">SMM<br/>HUB</h3>
-                  </div>
-                </motion.div>
-
-                {/* Connection Lines */}
-                {[...Array(6)].map((_, i) => {
-                  const angle = (i * 60) * (Math.PI / 180);
-                  const radius = 160;
-                  const x = Math.cos(angle) * radius;
-                  const y = Math.sin(angle) * radius;
-
-                  return (
-                    <div
-                      key={i}
-                      className="absolute left-1/2 top-1/2"
-                      style={{
-                        width: '2px',
-                        height: `${radius}px`,
-                        background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
-                        transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
-                        transformOrigin: 'center'
-                      }}
-                    >
-                      {/* Dots on the line */}
-                      {[...Array(3)].map((_, dotIndex) => (
-                        <div
-                          key={dotIndex}
-                          className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
-                          style={{
-                            top: `${25 + dotIndex * 25}%`,
-                            boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
-                          }}
-                        />
-                      ))}
-                    </div>
-                  );
-                })}
-
-                {/* Circular Orbit Path - Dashed Line with Rotation */}
-                <motion.div
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-                />
-
-                {/* Circular Orbit Items - with Floating Animation */}
-                <motion.div
-                  className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px]"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-                >
-                  {[
-                    { icon: Smartphone, label: 'Instagram', sublabel: 'Marketing' },
-                    { icon: Share2, label: 'Facebook', sublabel: 'Marketing' },
-                    { icon: Camera, label: 'Content', sublabel: 'Creation' },
-                    { icon: Palette, label: 'Creative', sublabel: 'Design' },
-                    { icon: Video, label: 'Reels', sublabel: 'Video' },
-                    { icon: Layers, label: 'Strategy', sublabel: 'Planning' }
-                  ].map((item, index) => {
-                    const angle = (index * 60) * (Math.PI / 180);
-                    const radius = 160;
-                    const x = Math.cos(angle) * radius;
-                    const y = Math.sin(angle) * radius;
-
-                    return (
-                      <motion.div
-                        key={item.label}
-                        className="absolute left-1/2 top-1/2"
-                        style={{
-                          transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                        }}
-                        animate={{ rotate: -360 }}
-                        transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-                        initial={{ opacity: 0, scale: 0 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
-                      >
-                        <div className="text-center">
-                          <motion.div
-                            className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                            whileHover={{ scale: 1.1, boxShadow: "0 0 25px rgba(250, 204, 21, 0.6)" }}
-                            transition={{ duration: 0.3 }}
-                            animate={{ y: [0, -5, 0] }}
-                            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut", delay: index * 0.2 }}
-                          >
-                            <item.icon className="text-yellow-400" size={32} />
-                          </motion.div>
-                          <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                          <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
-                        </div>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-              </div>
+              <motion.img
+                src="/images/smm-hero.png"
+                alt="SMM Services Diagram"
+                className="w-full max-w-[500px] h-auto object-contain"
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.3 }}
+              />
             </div>
           </div>
         </motion.div>
