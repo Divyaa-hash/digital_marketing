@@ -256,7 +256,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               </motion.div>
             </motion.div>
 
-            {/* Right Side - Hero Image with Animations */}
+            {/* Right Side - Hero Image with Animations and Effects */}
             <motion.div
               className="relative"
               initial={{ opacity: 0, x: 50, scale: 0.8 }}
@@ -278,15 +278,50 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   ease: "easeInOut"
                 }}
               >
-                <motion.img
-                  src={heroImage}
-                  alt="Hero"
-                  loading="eager"
-                  className="w-full h-auto object-contain"
-                  style={{ maxHeight: '500px' }}
-                  whileHover={{ scale: 1.05, rotate: 5 }}
-                  transition={{ duration: 0.3 }}
+                {/* Glowing ring effect */}
+                <motion.div
+                  className="absolute inset-0 rounded-full bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 blur-xl opacity-50"
+                  animate={{
+                    scale: [1, 1.1, 1],
+                    opacity: [0.3, 0.5, 0.3]
+                  }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }}
                 />
+
+                {/* Border ring */}
+                <motion.div
+                  className="absolute inset-0 rounded-full border-4 border-yellow-400/50"
+                  animate={{
+                    rotate: 360
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                />
+
+                {/* Image container with shape */}
+                <motion.div
+                  className="relative rounded-full overflow-hidden shadow-2xl border-4 border-yellow-400"
+                  whileHover={{ scale: 1.05, rotate: 5, boxShadow: "0 0 40px rgba(250, 204, 21, 0.6)" }}
+                  transition={{ duration: 0.3 }}
+                >
+                  <motion.img
+                    src={heroImage}
+                    alt="Hero"
+                    loading="eager"
+                    className="w-full h-auto object-cover"
+                    style={{ maxHeight: '500px' }}
+                  />
+                  
+                  {/* Gradient overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 pointer-events-none" />
+                </motion.div>
               </motion.div>
             </motion.div>
           </div>
