@@ -170,11 +170,14 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
       <div className="container-custom relative z-10 py-20 md:py-24">
         {heroLayout === 'side' ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            {/* Left Side - Content */}
+            {/* Left Side - Content with Animations */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 1 }}
+              style={{ y: y1 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
             >
               {/* Kinetic Typography - Subtitle */}
               {subtitle && (
@@ -182,6 +185,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   className={`text-lightAccent font-bold text-label uppercase tracking-[0.3em] mb-6 ${subtitleClassName}`}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
                   transition={{ delay: 0.2, duration: 0.8, type: "spring" }}
                 >
                   {subtitle}
@@ -193,6 +198,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 className={`text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-8 leading-tight ${titleClassName}`}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
                 transition={{ delay: 0.4, duration: 0.5 }}
               >
                 <TextReveal text={title} type="word" delay={0.5} stagger={0.08} duration={0.6} />
@@ -204,6 +211,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   className="text-body md:text-body text-body-mobile text-gray-200 leading-relaxed mb-8"
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
                   transition={{ delay: 1.2, duration: 0.8 }}
                 >
                   {description}
@@ -215,6 +224,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 className="flex flex-col sm:flex-row gap-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
                 transition={{ delay: 1.5, duration: 0.8 }}
               >
                 <Link to="/contact">
@@ -245,22 +256,38 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               </motion.div>
             </motion.div>
 
-            {/* Right Side - Hero Image */}
+            {/* Right Side - Hero Image with Animations */}
             <motion.div
               className="relative"
-              initial={{ opacity: 0, x: 50 }}
-              animate={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, x: 50, scale: 0.8 }}
+              animate={{ opacity: 1, x: 0, scale: 1 }}
               transition={{ duration: 1, delay: 0.3 }}
+              whileInView={{ opacity: 1, x: 0, scale: 1 }}
+              viewport={{ once: true }}
             >
-              <div className="relative max-w-md mx-auto">
-                <img
+              <motion.div
+                className="relative max-w-md mx-auto"
+                style={{ y: y2 }}
+                animate={{
+                  y: [0, -10, 0],
+                  rotate: [0, 2, -2, 0]
+                }}
+                transition={{
+                  duration: 4,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              >
+                <motion.img
                   src={heroImage}
                   alt="Hero"
                   loading="eager"
                   className="w-full h-auto object-contain"
                   style={{ maxHeight: '500px' }}
+                  whileHover={{ scale: 1.05, rotate: 5 }}
+                  transition={{ duration: 0.3 }}
                 />
-              </div>
+              </motion.div>
             </motion.div>
           </div>
         ) : (
