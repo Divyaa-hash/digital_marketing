@@ -8,32 +8,13 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
   const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm();
   const [submitStatus, setSubmitStatus] = useState(null);
 
-  const onSubmit = (data) => {
+  const onSubmit = async (data) => {
     try {
       setSubmitStatus('loading');
-      
-      // Format the message for WhatsApp
-      const message = `*New Enquiry from Website*
-
-*Name:* ${data.fullName}
-*Email:* ${data.email}
-*Phone:* ${data.phone}
-*Company:* ${data.company || 'Not specified'}
-*Enquiry Type:* ${data.enquiryType}
-*Message:*
-${data.message}
-
----
-Sent from BalaNex Technologies Website`;
-
-      // Redirect to WhatsApp
-      const whatsappNumber = '918778221369';
-      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-      
-      // Open WhatsApp in new tab
-      window.location.href = whatsappUrl;
-      
+      // Simulate API call - replace with actual backend integration
+      await new Promise(resolve => setTimeout(resolve, 2000));
       setSubmitStatus('success');
+      setTimeout(() => setSubmitStatus(null), 5000);
     } catch (error) {
       setSubmitStatus('error');
       setTimeout(() => setSubmitStatus(null), 5000);
@@ -56,7 +37,7 @@ Sent from BalaNex Technologies Website`;
           className="mb-6 p-4 bg-green-900/50 border border-green-500/50 rounded-lg flex items-center"
         >
           <CheckCircle className="text-green-400 mr-2" size={20} />
-          <span className="text-green-200">Thank you! Your enquiry has been submitted successfully via WhatsApp.</span>
+          <span className="text-green-200">Thank you! Your enquiry has been submitted successfully.</span>
         </motion.div>
       )}
 
@@ -192,7 +173,7 @@ Sent from BalaNex Technologies Website`;
           ) : (
             <>
               <Send className="mr-2" size={20} />
-              Send via WhatsApp
+              Send Message
             </>
           )}
         </Button>
