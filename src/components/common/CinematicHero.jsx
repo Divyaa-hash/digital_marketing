@@ -278,7 +278,55 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   ease: "easeInOut"
                 }}
               >
-                {imageShape === 'rounded-gold' ? (
+                {imageShape === 'rounded-green' ? (
+                  <>
+                    {/* Rounded rectangle shape for SEO page - green theme, shows full content */}
+                    {/* Glowing effect */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-green-400 via-emerald-500 to-green-600 blur-xl opacity-60"
+                      animate={{
+                        scale: [1, 1.2, 1],
+                        opacity: [0.4, 0.7, 0.4]
+                      }}
+                      transition={{
+                        duration: 2.5,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+
+                    {/* Rotating border */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl border-4 border-green-400/60"
+                      animate={{
+                        rotate: 360
+                      }}
+                      transition={{
+                        duration: 15,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                    />
+
+                    {/* Image container with rounded shape */}
+                    <motion.div
+                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-green-400"
+                      whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(74, 222, 128, 0.8)" }}
+                      transition={{ duration: 0.3 }}
+                    >
+                      <motion.img
+                        src={heroImage}
+                        alt="Hero"
+                        loading="eager"
+                        className="w-full h-auto object-contain"
+                        style={{ maxHeight: '500px' }}
+                      />
+                      
+                      {/* Green gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-br from-green-400/30 to-green-600/30 pointer-events-none" />
+                    </motion.div>
+                  </>
+                ) : imageShape === 'rounded-gold' ? (
                   <>
                     {/* Rounded rectangle shape for Brand page - golden theme, shows full content */}
                     {/* Glowing effect */}

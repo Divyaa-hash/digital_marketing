@@ -76,6 +76,9 @@ const SEO = () => {
         title="SEO Services in Kallakurichi"
         subtitle="Help Your Business Get Found on Google!"
         description="At BalaNex Technologies, we provide SEO services in Kallakurichi to help businesses improve their organic search visibility, attract relevant visitors and build a stronger online presence."
+        heroImage="/images/seo-hero.png"
+        heroLayout="side"
+        imageShape="rounded-green"
       />
 
       <section className="section-padding bg-black/40">
