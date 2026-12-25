@@ -72,7 +72,7 @@ const CreativeAdShoots = () => {
         description="At BalaNex Technologies, we provide creative ad shoot services in Kallakurichi including product photography, brand videos, and commercial content creation."
         heroImage="/images/creative-ad-shoots-hero.png"
         heroLayout="side"
-        imageShape="hexagon"
+        imageShape="rounded"
       />
 
       <section className="section-padding bg-black/40">

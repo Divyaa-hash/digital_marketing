@@ -278,65 +278,52 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   ease: "easeInOut"
                 }}
               >
-                {imageShape === 'hexagon' ? (
+                {imageShape === 'rounded' ? (
                   <>
-                    {/* Hexagonal shape for Creative Ad Shoots */}
+                    {/* Rounded rectangle shape for Creative Ad Shoots - shows full content */}
+                    {/* Glowing effect */}
                     <motion.div
-                      className="relative"
-                      style={{
-                        clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)'
+                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-400 via-pink-500 to-purple-600 blur-xl opacity-50"
+                      animate={{
+                        scale: [1, 1.15, 1],
+                        opacity: [0.3, 0.6, 0.3]
                       }}
+                      transition={{
+                        duration: 3,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+
+                    {/* Rotating border */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl border-4 border-purple-400/50"
+                      animate={{
+                        rotate: 360
+                      }}
+                      transition={{
+                        duration: 25,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                    />
+
+                    {/* Image container with rounded shape */}
+                    <motion.div
+                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-purple-400"
+                      whileHover={{ scale: 1.05, rotate: 2, boxShadow: "0 0 50px rgba(168, 85, 247, 0.6)" }}
+                      transition={{ duration: 0.3 }}
                     >
-                      {/* Glowing hexagon effect */}
-                      <motion.div
-                        className="absolute inset-0 bg-gradient-to-r from-purple-400 via-pink-500 to-purple-600 blur-xl opacity-50"
-                        animate={{
-                          scale: [1, 1.2, 1],
-                          opacity: [0.3, 0.6, 0.3]
-                        }}
-                        transition={{
-                          duration: 3,
-                          repeat: Infinity,
-                          ease: "easeInOut"
-                        }}
+                      <motion.img
+                        src={heroImage}
+                        alt="Hero"
+                        loading="eager"
+                        className="w-full h-auto object-contain"
+                        style={{ maxHeight: '500px' }}
                       />
-
-                      {/* Rotating hexagon border */}
-                      <motion.div
-                        className="absolute inset-0 border-4 border-purple-400/50"
-                        style={{
-                          clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)'
-                        }}
-                        animate={{
-                          rotate: 360
-                        }}
-                        transition={{
-                          duration: 25,
-                          repeat: Infinity,
-                          ease: "linear"
-                        }}
-                      />
-
-                      {/* Image container with hexagon shape */}
-                      <motion.div
-                        className="relative overflow-hidden shadow-2xl border-4 border-purple-400"
-                        style={{
-                          clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)'
-                        }}
-                        whileHover={{ scale: 1.05, rotate: 5, boxShadow: "0 0 50px rgba(168, 85, 247, 0.6)" }}
-                        transition={{ duration: 0.3 }}
-                      >
-                        <motion.img
-                          src={heroImage}
-                          alt="Hero"
-                          loading="eager"
-                          className="w-full h-auto object-cover"
-                          style={{ maxHeight: '500px' }}
-                        />
-                        
-                        {/* Gradient overlay */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-purple-400/20 to-pink-600/20 pointer-events-none" />
-                      </motion.div>
+                      
+                      {/* Gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-400/10 to-pink-600/10 pointer-events-none" />
                     </motion.div>
                   </>
                 ) : (
