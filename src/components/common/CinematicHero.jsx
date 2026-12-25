@@ -278,7 +278,68 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   ease: "easeInOut"
                 }}
               >
-                {imageShape === 'rounded' ? (
+                {imageShape === 'diamond' ? (
+                  <>
+                    {/* Diamond shape for Brand page - golden theme */}
+                    <motion.div
+                      className="relative"
+                      style={{
+                        clipPath: 'polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)'
+                      }}
+                    >
+                      {/* Glowing diamond effect */}
+                      <motion.div
+                        className="absolute inset-0 bg-gradient-to-r from-yellow-300 via-yellow-500 to-yellow-600 blur-xl opacity-60"
+                        animate={{
+                          scale: [1, 1.2, 1],
+                          opacity: [0.4, 0.7, 0.4]
+                        }}
+                        transition={{
+                          duration: 2.5,
+                          repeat: Infinity,
+                          ease: "easeInOut"
+                        }}
+                      />
+
+                      {/* Rotating diamond border */}
+                      <motion.div
+                        className="absolute inset-0 border-4 border-yellow-400/60"
+                        style={{
+                          clipPath: 'polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)'
+                        }}
+                        animate={{
+                          rotate: 360
+                        }}
+                        transition={{
+                          duration: 15,
+                          repeat: Infinity,
+                          ease: "linear"
+                        }}
+                      />
+
+                      {/* Image container with diamond shape */}
+                      <motion.div
+                        className="relative overflow-hidden shadow-2xl border-4 border-yellow-400"
+                        style={{
+                          clipPath: 'polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)'
+                        }}
+                        whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(250, 204, 21, 0.8)" }}
+                        transition={{ duration: 0.3 }}
+                      >
+                        <motion.img
+                          src={heroImage}
+                          alt="Hero"
+                          loading="eager"
+                          className="w-full h-auto object-cover"
+                          style={{ maxHeight: '500px' }}
+                        />
+                        
+                        {/* Golden gradient overlay */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 pointer-events-none" />
+                      </motion.div>
+                    </motion.div>
+                  </>
+                ) : imageShape === 'rounded' ? (
                   <>
                     {/* Rounded rectangle shape for Creative Ad Shoots - shows full content */}
                     {/* Glowing effect */}
