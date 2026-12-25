@@ -8,11 +8,31 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
   const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm();
   const [submitStatus, setSubmitStatus] = useState(null);
 
-  const onSubmit = async (data) => {
+  const onSubmit = (data) => {
     try {
       setSubmitStatus('loading');
-      // Simulate API call - replace with actual backend integration
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      
+      // Format the message for WhatsApp
+      const message = `*New Enquiry from Website*
+
+*Name:* ${data.fullName}
+*Email:* ${data.email}
+*Phone:* ${data.phone}
+*Company:* ${data.company || 'Not specified'}
+*Enquiry Type:* ${data.enquiryType}
+*Message:*
+${data.message}
+
+---
+Sent from BalaNex Technologies Website`;
+
+      // Redirect to WhatsApp
+      const whatsappNumber = '918778221369';
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      
+      // Open WhatsApp in new tab
+      window.open(whatsappUrl, '_blank');
+      
       setSubmitStatus('success');
       setTimeout(() => setSubmitStatus(null), 5000);
     } catch (error) {
