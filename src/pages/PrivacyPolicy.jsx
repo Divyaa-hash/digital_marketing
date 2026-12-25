@@ -77,7 +77,7 @@ const PrivacyPolicy = () => {
               </p>
               <p className="text-gray-600">
                 Email: balanextechnologies@gmail.com<br />
-                Phone: +91 98765 43210
+                Phone: +91 8778221369
               </p>
             </motion.div>
           </div>

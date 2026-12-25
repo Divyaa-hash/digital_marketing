@@ -60,7 +60,25 @@ const Contact = () => {
                   </motion.div>
                   <div>
                     <h3 className="font-bold text-white mb-1">Phone</h3>
-                    <p className="text-gray-200">+91 98765 43210</p>
+                    <p className="text-gray-200">+91 8778221369</p>
+                  </div>
+                </div>
+              </PremiumCard>
+
+              <PremiumCard delay={0.35} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-100">
+                <div className="flex items-start gap-4">
+                  <motion.div
+                    className="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center shadow-lg flex-shrink-0"
+                    whileHover={{ scale: 1.1, rotate: 360 }}
+                    transition={{ duration: 0.5 }}
+                  >
+                    <MessageSquare className="text-white" size={24} />
+                  </motion.div>
+                  <div>
+                    <h3 className="font-bold text-white mb-1">WhatsApp</h3>
+                    <a href="https://wa.me/918778221369" target="_blank" rel="noopener noreferrer" className="text-green-400 hover:text-green-300 transition-colors">
+                      +91 8778221369
+                    </a>
                   </div>
                 </div>
               </PremiumCard>

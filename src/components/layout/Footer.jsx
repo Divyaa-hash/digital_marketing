@@ -173,8 +173,19 @@ const Footer = () => {
                 </div>
                 <div>
                   <span className="block text-small-desc text-gray-400 mb-1">Phone</span>
-                  <a href="tel:+919876543210" className="text-body md:text-body text-body-mobile text-white hover:text-accent transition-colors">
-                    +91 98765 43210
+                  <a href="tel:+918778221369" className="text-body md:text-body text-body-mobile text-white hover:text-accent transition-colors">
+                    +91 8778221369
+                  </a>
+                </div>
+              </li>
+              <li className="flex items-start gap-4">
+                <div className="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center flex-shrink-0">
+                  <MessageSquare className="text-green-400" size={20} />
+                </div>
+                <div>
+                  <span className="block text-small-desc text-gray-400 mb-1">WhatsApp</span>
+                  <a href="https://wa.me/918778221369" target="_blank" rel="noopener noreferrer" className="text-body md:text-body text-body-mobile text-green-400 hover:text-green-300 transition-colors">
+                    +91 8778221369
                   </a>
                 </div>
               </li>
