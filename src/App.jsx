@@ -1,7 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
-import LoadingScreen from './components/common/LoadingScreen';
 import CustomCursor from './components/common/CustomCursor';
 import ScrollingBackground from './components/common/ScrollingBackground';
 import Global3DEffect from './components/common/Global3DEffect';
@@ -53,7 +52,7 @@ function App() {
       <Global3DEffect>
         <Router>
           <CustomCursor />
-          <Suspense fallback={<LoadingScreen />}>
+          <Suspense fallback={<div className="fixed inset-0 bg-black flex items-center justify-center text-white">Loading...</div>}>
             <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
