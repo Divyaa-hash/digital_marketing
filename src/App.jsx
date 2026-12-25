@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
-import { useState, useEffect, lazy, Suspense } from 'react';
+import { useEffect, lazy, Suspense } from 'react';
 import LoadingScreen from './components/common/LoadingScreen';
 import CustomCursor from './components/common/CustomCursor';
 import ScrollingBackground from './components/common/ScrollingBackground';
@@ -39,15 +39,6 @@ const prefetchCommonPages = () => {
 };
 
 function App() {
-  const [showLoading, setShowLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowLoading(false);
-    }, 1500);
-    return () => clearTimeout(timer);
-  }, []);
-
   useEffect(() => {
     // Prefetch commonly visited pages after initial load
     const prefetchTimer = setTimeout(() => {
@@ -62,7 +53,6 @@ function App() {
       <Global3DEffect>
         <Router>
           <CustomCursor />
-          {showLoading && <LoadingScreen />}
           <Suspense fallback={<LoadingScreen />}>
             <Routes>
             <Route path="/" element={<Home />} />
