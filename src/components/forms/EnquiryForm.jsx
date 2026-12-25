@@ -30,12 +30,10 @@ Sent from BalaNex Technologies Website`;
       const whatsappNumber = '918778221369';
       const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
       
-      // Open WhatsApp in new tab after a short delay
-      setTimeout(() => {
-        window.open(whatsappUrl, '_blank');
-        setSubmitStatus('success');
-        setTimeout(() => setSubmitStatus(null), 5000);
-      }, 500);
+      // Open WhatsApp in new tab
+      window.location.href = whatsappUrl;
+      
+      setSubmitStatus('success');
     } catch (error) {
       setSubmitStatus('error');
       setTimeout(() => setSubmitStatus(null), 5000);
