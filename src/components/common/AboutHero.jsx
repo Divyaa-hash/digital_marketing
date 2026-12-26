@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Target, Users, Lightbulb, Briefcase, Eye, Handshake, GraduationCap } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const AboutHero = () => {
@@ -45,95 +45,74 @@ const AboutHero = () => {
             </motion.div>
           </div>
 
-          {/* Right Content - Circular Diagram */}
+          {/* Right Content - Hero Image with Effects */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="relative w-[400px] h-[400px]">
-              {/* Center - WHO WE ARE with Icon */}
-              <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
-              >
-                <div
-                  className="w-32 h-32 rounded-full bg-gradient-to-br from-yellow-400/50 to-yellow-600/50 border-4 border-yellow-400 shadow-2xl flex flex-col items-center justify-center"
-                >
-                  <Users className="text-yellow-400" size={28} />
-                  <h3 className="text-yellow-400 font-bold text-[10px] text-center mt-1 leading-tight">WHO<br/>WE ARE</h3>
-                </div>
-              </div>
-
-              {/* Connection Lines */}
-              {[...Array(6)].map((_, i) => {
-                const angle = (i * 60) * (Math.PI / 180);
-                const radius = 160;
-                const x = Math.cos(angle) * radius;
-                const y = Math.sin(angle) * radius;
-
-                return (
-                  <div
-                    key={i}
-                    className="absolute left-1/2 top-1/2"
-                    style={{
-                      width: '2px',
-                      height: `${radius}px`,
-                      background: 'linear-gradient(to bottom, transparent, rgba(250, 204, 21, 0.5), transparent)',
-                      transform: `translate(-50%, -50%) rotate(${i * 60}deg) translateY(-${radius / 2}px)`,
-                      transformOrigin: 'center'
-                    }}
-                  >
-                    {/* Dots on the line */}
-                    {[...Array(3)].map((_, dotIndex) => (
-                      <div
-                        key={dotIndex}
-                        className="absolute left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-yellow-400"
-                        style={{
-                          top: `${25 + dotIndex * 25}%`,
-                          boxShadow: '0 0 8px rgba(250, 204, 21, 0.8)'
-                        }}
-                      />
-                    ))}
-                  </div>
-                );
-              })}
-
-              {/* Circular Orbit Path - Dashed Line */}
-              <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] rounded-full border-2 border-dashed border-yellow-400/30"
+            <motion.div
+              className="relative"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1 }}
+            >
+              {/* Glowing effect - Multiple layers */}
+              <motion.div
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                animate={{
+                  scale: [1, 1.1, 1],
+                  opacity: [0.4, 0.6, 0.4]
+                }}
+                transition={{
+                  duration: 2.5,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
               />
 
-              {/* Circular Orbit Items - Static */}
-              {[
-                { icon: Target, label: 'Our Mission', sublabel: 'Purpose' },
-                { icon: Lightbulb, label: 'Our Expertise', sublabel: 'Skills' },
-                { icon: Briefcase, label: 'Agency Solutions', sublabel: 'Business' },
-                { icon: Eye, label: 'Our Vision', sublabel: 'Future' },
-                { icon: Handshake, label: 'Our Values', sublabel: 'Trust' },
-                { icon: GraduationCap, label: 'Academy & Learning', sublabel: 'Education' }
-              ].map((item, index) => {
-                const angle = (index * 60) * (Math.PI / 180);
-                const radius = 160;
-                const x = Math.cos(angle) * radius;
-                const y = Math.sin(angle) * radius;
+              {/* Secondary glow */}
+              <motion.div
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                animate={{
+                  scale: [1.05, 1.15, 1.05],
+                  opacity: [0.3, 0.5, 0.3]
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                  delay: 0.5
+                }}
+              />
 
-                return (
-                  <div
-                    key={item.label}
-                    className="absolute left-1/2 top-1/2"
-                    style={{
-                      transform: `translate(-50%, -50%) translate(${x}px, ${y}px)`
-                    }}
-                  >
-                    <div className="text-center">
-                      <div
-                        className="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 border-3 border-yellow-400 flex items-center justify-center shadow-2xl mx-auto mb-2"
-                      >
-                        <item.icon className="text-yellow-400" size={32} />
-                      </div>
-                      <h3 className="text-yellow-400 font-bold text-xs mb-1">{item.label}</h3>
-                      <p className="text-gray-300 text-[10px]">{item.sublabel}</p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+              {/* Golden gradient overlay */}
+              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+
+              {/* Main image */}
+              <motion.img
+                src="/images/about-hero.png"
+                alt="BalaNex Technologies About Us"
+                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-yellow-400 shadow-2xl"
+                animate={{
+                  y: [0, -20, 0],
+                  rotate: [0, 2, -2, 0]
+                }}
+                transition={{
+                  y: {
+                    duration: 4,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  },
+                  rotate: {
+                    duration: 6,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }
+                }}
+                whileHover={{
+                  scale: 1.05,
+                  rotate: 3,
+                  boxShadow: "0 0 60px rgba(250, 204, 21, 0.6), 0 0 100px rgba(250, 204, 21, 0.3)"
+                }}
+              />
+            </motion.div>
           </div>
         </div>
       </div>
