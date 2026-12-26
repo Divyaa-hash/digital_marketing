@@ -41,7 +41,7 @@ const Services = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
             {services.map((service, index) => (
-              <PremiumCard key={service.id} delay={index * 0.1} className="bg-white/90 backdrop-blur-md rounded-2xl overflow-hidden shadow-xl border border-purple-100">
+              <PremiumCard key={service.id} delay={index * 0.1} className="bg-black/60 backdrop-blur-md rounded-2xl overflow-hidden shadow-xl border border-yellow-400/30">
                 <motion.div
                   className="relative h-48 overflow-hidden"
                   whileHover={{ scale: 1.05 }}
@@ -55,9 +55,9 @@ const Services = () => {
                   </div>
                 </motion.div>
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                  <p className="text-gray-700 mb-4">{service.description}</p>
-                  <Link to={service.route} className="text-primary font-semibold inline-flex items-center hover:gap-2 transition-all">
+                  <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                  <p className="text-gray-300 mb-4">{service.description}</p>
+                  <Link to={service.route} className="text-yellow-400 font-semibold inline-flex items-center hover:gap-2 transition-all">
                     Learn More <ArrowRight size={16} className="ml-1" />
                   </Link>
                 </div>
