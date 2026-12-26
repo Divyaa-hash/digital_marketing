@@ -205,7 +205,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Editing Services"
@@ -215,22 +215,22 @@ const VideoEditing = () => {
             {editingServices.map((service, index) => (
               <motion.div
                 key={service.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-yellow-400/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <Video className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-small-desc">{service.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-300 text-small-desc">{service.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Video Trends"
@@ -240,15 +240,15 @@ const VideoEditing = () => {
             {trends.map((trend, index) => (
               <motion.div
                 key={trend.title}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-yellow-400/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <TrendingUp className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-midnight mb-3">{trend.title}</h3>
-                <p className="text-gray-600 text-small-desc">{trend.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile  font-bold text-white mb-3">{trend.title}</h3>
+                <p className="text-gray-300 text-small-desc">{trend.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -265,21 +265,21 @@ const VideoEditing = () => {
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300 border border-yellow-400/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight text-body md:text-body text-body-mobile">{industry}</h3>
+                <h3 className="font-semibold text-white text-body md:text-body text-body-mobile">{industry}</h3>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
@@ -289,15 +289,15 @@ const VideoEditing = () => {
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-yellow-400/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <Globe className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{location.title}</h3>
-                <p className="text-gray-600 text-sm">{location.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{location.title}</h3>
+                <p className="text-gray-300 text-sm">{location.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -314,7 +314,7 @@ const VideoEditing = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-yellow-400/30"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -325,8 +325,8 @@ const VideoEditing = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-300 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -335,7 +335,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Video Matters"
@@ -343,7 +343,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-yellow-400/30"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -376,7 +376,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-lightBg rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-yellow-400/30"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -401,7 +401,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -452,7 +452,7 @@ const VideoEditing = () => {
               </table>
             </motion.div>
             <motion.p
-              className="text-gray-600 text-sm mt-4 italic"
+              className="text-gray-300 text-sm mt-4 italic"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
@@ -476,7 +476,7 @@ const VideoEditing = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
+              <table className="w-full bg-black/40 backdrop-blur-sm rounded-xl overflow-hidden shadow-lg">
                 <thead className="bg-midnight text-white">
                   <tr>
                     <th className="px-6 py-4 text-left  font-bold">Cost Factor</th>
@@ -494,7 +494,7 @@ const VideoEditing = () => {
                   ].map((row, index) => (
                     <tr key={index} className="border-t border-gray-200">
                       <td className="px-6 py-4 text-gray-300 font-semibold">{row[0]}</td>
-                      <td className="px-6 py-4 text-gray-600 text-sm">{row[1]}</td>
+                      <td className="px-6 py-4 text-gray-300 text-sm">{row[1]}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -553,7 +553,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
