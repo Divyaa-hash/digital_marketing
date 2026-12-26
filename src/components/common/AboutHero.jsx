@@ -53,12 +53,12 @@ const AboutHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
-              {/* Glowing effect - Multiple layers */}
+              {/* Outer glow - Large pulsing effect */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-300/50 via-yellow-400/60 to-yellow-500/50 blur-3xl"
                 animate={{
-                  scale: [1, 1.2, 1],
-                  opacity: [0.4, 0.7, 0.4]
+                  scale: [1, 1.3, 1],
+                  opacity: [0.5, 0.8, 0.5]
                 }}
                 transition={{
                   duration: 2.5,
@@ -67,12 +67,12 @@ const AboutHero = () => {
                 }}
               />
 
-              {/* Secondary glow */}
+              {/* Secondary glow - Medium pulsing effect */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-200/40 via-yellow-400/40 to-yellow-600/40 blur-2xl"
                 animate={{
-                  scale: [1.1, 1.3, 1.1],
-                  opacity: [0.3, 0.5, 0.3]
+                  scale: [1.1, 1.4, 1.1],
+                  opacity: [0.4, 0.6, 0.4]
                 }}
                 transition={{
                   duration: 3,
@@ -82,9 +82,9 @@ const AboutHero = () => {
                 }}
               />
 
-              {/* Rotating border ring - Outer */}
+              {/* Outer rotating border ring - Thick and prominent */}
               <motion.div
-                className="absolute inset-0 rounded-full border-4 border-yellow-400/60"
+                className="absolute inset-0 rounded-full border-6 border-yellow-400/70"
                 animate={{
                   rotate: 360
                 }}
@@ -93,11 +93,14 @@ const AboutHero = () => {
                   repeat: Infinity,
                   ease: "linear"
                 }}
+                style={{
+                  boxShadow: "0 0 20px rgba(250, 204, 21, 0.5), inset 0 0 20px rgba(250, 204, 21, 0.3)"
+                }}
               />
 
-              {/* Rotating border ring - Inner */}
+              {/* Middle rotating border ring - Counter-rotating */}
               <motion.div
-                className="absolute inset-4 rounded-full border-2 border-yellow-300/50"
+                className="absolute inset-2 rounded-full border-4 border-yellow-300/60"
                 animate={{
                   rotate: -360
                 }}
@@ -108,14 +111,27 @@ const AboutHero = () => {
                 }}
               />
 
+              {/* Inner rotating border ring - Faster rotation */}
+              <motion.div
+                className="absolute inset-6 rounded-full border-3 border-yellow-200/50"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 10,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
               {/* Golden gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-400/25 via-yellow-500/20 to-yellow-600/25" />
 
               {/* Main image */}
               <motion.img
                 src="/images/about-hero.png"
                 alt="BalaNex Technologies About Us"
-                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-yellow-400 shadow-2xl"
+                className="relative w-[450px] h-[450px] object-contain rounded-full border-8 border-yellow-400 shadow-2xl"
                 animate={{
                   y: [0, -20, 0],
                   rotate: [0, 3, -3, 0]
@@ -135,7 +151,7 @@ const AboutHero = () => {
                 whileHover={{
                   scale: 1.08,
                   rotate: 8,
-                  boxShadow: "0 0 80px rgba(250, 204, 21, 0.8), 0 0 120px rgba(250, 204, 21, 0.4)"
+                  boxShadow: "0 0 100px rgba(250, 204, 21, 0.9), 0 0 150px rgba(250, 204, 21, 0.5)"
                 }}
               />
             </motion.div>
