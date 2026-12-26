@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, PhoneCall, MessageSquare, Calendar, Mail, MapPin as Pin, Send as SendIcon, Headphones } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const ContactHero = () => {
@@ -45,59 +45,74 @@ const ContactHero = () => {
             </motion.div>
           </div>
 
-          {/* Right Content - LET'S CONNECT */}
+          {/* Right Content - Hero Image with Effects */}
           <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
-            <div className="w-full max-w-md">
-              {/* Center Circle */}
-              <div className="flex justify-center mb-8">
-                <div className="w-32 h-32 rounded-full border-4 border-yellow-400 flex flex-col items-center justify-center shadow-2xl bg-yellow-400/10">
-                  <Headphones className="text-yellow-400 mb-1" size={40} />
-                  <h3 className="text-yellow-400 font-bold text-sm">CONTACT</h3>
-                  <p className="text-yellow-400 text-[10px]">LET'S TALK</p>
-                </div>
-              </div>
+            <motion.div
+              className="relative"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1 }}
+            >
+              {/* Glowing effect - Multiple layers */}
+              <motion.div
+                className="absolute inset-0 rounded-2xl bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                animate={{
+                  scale: [1, 1.1, 1],
+                  opacity: [0.4, 0.6, 0.4]
+                }}
+                transition={{
+                  duration: 2.5,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              />
 
-              {/* Contact Options - Two Columns */}
-              <div className="grid grid-cols-2 gap-4">
-                {/* Left Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: PhoneCall, label: 'Call Us' },
-                    { icon: MessageSquare, label: 'WhatsApp' },
-                    { icon: Calendar, label: 'Book a Meeting' }
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
-                    >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
-                      </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
-                    </div>
-                  ))}
-                </div>
+              {/* Secondary glow */}
+              <motion.div
+                className="absolute inset-0 rounded-2xl bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                animate={{
+                  scale: [1.05, 1.15, 1.05],
+                  opacity: [0.3, 0.5, 0.3]
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                  delay: 0.5
+                }}
+              />
 
-                {/* Right Column */}
-                <div className="space-y-4">
-                  {[
-                    { icon: Mail, label: 'Email Us' },
-                    { icon: Pin, label: 'Our Location' },
-                    { icon: SendIcon, label: 'Get in Touch' }
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex items-center gap-3 bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-yellow-400/30"
-                    >
-                      <div className="w-12 h-12 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10 flex-shrink-0">
-                        <item.icon className="text-yellow-400" size={24} />
-                      </div>
-                      <h3 className="text-white font-bold text-sm">{item.label}</h3>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
+              {/* Golden gradient overlay */}
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+
+              {/* Main image */}
+              <motion.img
+                src="/images/contact-hero.png"
+                alt="BalaNex Technologies Contact Us"
+                className="relative w-[550px] h-[450px] object-contain rounded-2xl border-6 border-yellow-400 shadow-2xl"
+                animate={{
+                  y: [0, -20, 0],
+                  rotate: [0, 2, -2, 0]
+                }}
+                transition={{
+                  y: {
+                    duration: 4,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  },
+                  rotate: {
+                    duration: 6,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }
+                }}
+                whileHover={{
+                  scale: 1.05,
+                  rotate: 3,
+                  boxShadow: "0 0 60px rgba(250, 204, 21, 0.6), 0 0 100px rgba(250, 204, 21, 0.3)"
+                }}
+              />
+            </motion.div>
           </div>
         </div>
       </div>
