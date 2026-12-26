@@ -20,7 +20,8 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  background: #0a0a0a;
+  background: url('/images/global-background.png') center center fixed no-repeat;
+  background-size: cover;
 }
 
 #root {
