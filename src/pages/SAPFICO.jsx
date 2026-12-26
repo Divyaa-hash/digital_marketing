@@ -49,7 +49,7 @@ const SAPFICO = () => {
         description={course.tagline}
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -76,7 +76,7 @@ const SAPFICO = () => {
             {course.modules.map((module, index) => (
               <motion.div
                 key={index}
-                className="bg-white rounded-xl shadow-sm overflow-hidden"
+                className="bg-black/40 backdrop-blur-sm rounded-xl shadow-sm overflow-hidden"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -112,7 +112,7 @@ const SAPFICO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What You'll Learn"
@@ -129,7 +129,7 @@ const SAPFICO = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <BookOpen className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{outcome}</span>
+                <span className="text-gray-300">{outcome}</span>
               </motion.div>
             ))}
           </div>
@@ -146,21 +146,21 @@ const SAPFICO = () => {
             {whoCanJoin.map((item, index) => (
               <motion.div
                 key={item}
-                className="bg-white rounded-xl card-padding flex items-start"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding flex items-start"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <Users className="text-accent mr-3 flex-shrink-0 mt-1" size={24} />
-                <span className="text-gray-700">{item}</span>
+                <span className="text-gray-300">{item}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

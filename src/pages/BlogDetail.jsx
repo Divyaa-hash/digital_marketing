@@ -231,10 +231,10 @@ const BlogDetail = () => {
     return (
       <div className="min-h-screen">
         <Header />
-        <div className="pt-32 pb-20 bg-lightBg">
+        <div className="pt-32 pb-20 bg-black/40 backdrop-blur-sm">
           <div className="container-custom text-center">
-            <h1 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-midnight mb-4">Blog Post Not Found</h1>
-            <p className="text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
+            <h1 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-4">Blog Post Not Found</h1>
+            <p className="text-gray-200 mb-8">The blog post you're looking for doesn't exist.</p>
             <Link to="/resources" className="text-accent font-medium inline-flex items-center">
               <ArrowLeft size={16} className="mr-2" />
               Back to Resources
@@ -255,7 +255,7 @@ const BlogDetail = () => {
         description=""
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center gap-4 text-sm text-gray-500 mb-8">

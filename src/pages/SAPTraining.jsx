@@ -188,7 +188,7 @@ const SAPTraining = () => {
     <div className="min-h-screen">
       <Header />
 
-      <section className="relative min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-midnight via-secondary to-accent pt-20">
+      <section className="relative min-h-screen flex items-center overflow-hidden bg-black/40 backdrop-blur-sm pt-20">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-20 left-20 w-72 h-72 bg-lightAccent rounded-full blur-3xl"></div>
           <div className="absolute bottom-20 right-20 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
@@ -251,16 +251,16 @@ const SAPTraining = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 Looking for professional SAP training in Chennai to develop your enterprise software skills and prepare for new career opportunities? BM Academy offers structured SAP training for freshers, graduates, working professionals and career switchers.
               </p>
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 Our training focuses on how organisations use SAP to manage financial operations, procurement, inventory, sales, human resources and enterprise processes. You will build an understanding of functional and technical workflows while developing practical knowledge relevant to different business environments.
               </p>
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 Whether you are interested in finance, manufacturing, procurement, sales, programming or HR technology, you can choose an SAP learning path that matches your background and career goals.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-300 leading-relaxed">
                 Start with the right SAP module and build your skills with BM Academy.
               </p>
               <div className="flex flex-wrap gap-4 mt-8">
@@ -319,13 +319,13 @@ const SAPTraining = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 Choosing an SAP training institute is an important decision. You need a learning environment that provides clear course information, practical exposure and guidance throughout your training.
               </p>
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 BM Academy focuses on the following training elements:
               </p>
-              <ul className="list-disc pl-6 space-y-2 text-gray-700">
+              <ul className="list-disc pl-6 space-y-2 text-gray-300">
                 <li>Multiple SAP specialisations: Explore functional, technical and HR-focused SAP courses through one training provider.</li>
                 <li>Defined module curriculum: Follow a structured syllabus covering essential concepts, configurations and business workflows.</li>
                 <li>SAP system practice: Develop familiarity with SAP navigation and module-related activities through guided exercises.</li>
@@ -784,10 +784,10 @@ const SAPTraining = () => {
               </tbody>
             </table>
           </div>
-          <p className="text-gray-700 max-w-4xl mx-auto mt-8">
+          <p className="text-gray-300 max-w-4xl mx-auto mt-8">
             <strong>What should learners focus on?</strong>
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-gray-700 max-w-4xl mx-auto">
+          <ul className="list-disc pl-6 space-y-2 text-gray-300 max-w-4xl mx-auto">
             <li>Understand the foundational business processes used in ECC.</li>
             <li>Learn how S/4HANA changes relevant business workflows.</li>
             <li>Explore S/4HANA Finance for FICO.</li>
@@ -795,7 +795,7 @@ const SAPTraining = () => {
             <li>Explore S/4HANA Sales and logistics concepts for SD.</li>
             <li>Become familiar with SAP Fiori navigation and application basics.</li>
           </ul>
-          <p className="text-gray-700 max-w-4xl mx-auto mt-6">
+          <p className="text-gray-300 max-w-4xl mx-auto mt-6">
             Learning both foundational ERP concepts and relevant S/4HANA developments helps learners understand traditional and modern SAP environments.
           </p>
         </div>
@@ -817,7 +817,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-gradient-to-br from-midnight via-secondary to-accent">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <motion.h2
             className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile font-bold text-white mb-6"

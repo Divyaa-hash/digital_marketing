@@ -74,7 +74,7 @@ const PerformanceMarketing = () => {
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."
       />
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="About Lead Generation"
@@ -98,7 +98,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Lead Generation"
@@ -122,7 +122,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What Is Lead Generation"
@@ -141,7 +141,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -152,7 +152,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-500/30"
               >
                 <BarChart3 className="text-primary mb-4" size={32} />
                 <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
@@ -163,7 +163,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -174,7 +174,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md border border-purple-500/30"
               >
                 <CheckCircle className="text-primary mb-3" size={24} />
                 <h3 className="font-semibold text-white">{industry}</h3>
@@ -184,7 +184,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -195,7 +195,7 @@ const PerformanceMarketing = () => {
               <TiltCard
                 key={item.step}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-500/30"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold flex-shrink-0">
@@ -212,7 +212,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -239,7 +239,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -251,7 +251,7 @@ const PerformanceMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

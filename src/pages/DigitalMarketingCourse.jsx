@@ -339,7 +339,7 @@ const DigitalMarketingCourse = () => {
         description="Want to build a career in digital marketing or learn how to grow a business online? The Digital Marketing Course at BM Academy by BalaNex helps you develop practical skills in website creation, search engine optimisation, social media marketing, paid advertising, content creation, analytics and AI-powered marketing automation."
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -348,10 +348,10 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              <p className="text-gray-200 text-body md:text-body text-body-mobile mb-6">
                 Digital marketing is more than posting on social media or running advertisements. Businesses need professionals who can build websites, improve search visibility, attract the right audience, generate leads and measure campaign performance. This course introduces you to these essential skills through structured lessons, practical exercises and real-world projects.
               </p>
-              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              <p className="text-gray-200 text-body md:text-body text-body-mobile mb-6">
                 Whether you are a student, fresher, job seeker, working professional, business owner or aspiring freelancer, you can start with the fundamentals and gradually learn advanced digital marketing techniques.
               </p>
             </motion.div>
@@ -359,7 +359,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Course Highlights"
@@ -368,17 +368,17 @@ const DigitalMarketingCourse = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-8">
             {highlights.map((highlight, index) => (
-              <TiltCard key={highlight.title} delay={index * 0.1} className="bg-white rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={highlight.title} delay={index * 0.1} className="bg-black/40 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
                 <highlight.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{highlight.title}</h3>
-                <p className="text-gray-600 text-small-desc">{highlight.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{highlight.title}</h3>
+                <p className="text-gray-200 text-small-desc">{highlight.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -392,7 +392,7 @@ const DigitalMarketingCourse = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 text-body md:text-body text-body-mobile mb-6">
+              <p className="text-gray-200 text-body md:text-body text-body-mobile mb-6">
                 At BM Academy by BalaNex, the training combines digital marketing fundamentals with practical implementation. You learn how to create a website, plan content, improve search visibility, manage advertising campaigns and understand marketing data.
               </p>
             </motion.div>
@@ -429,10 +429,10 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-lightBg rounded-xl card-padding"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
                 >
-                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-3">{item.title}</h3>
-                  <p className="text-gray-600 text-body md:text-body text-body-mobile">{item.desc}</p>
+                  <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-3">{item.title}</h3>
+                  <p className="text-gray-200 text-body md:text-body text-body-mobile">{item.desc}</p>
                 </motion.div>
               ))}
             </div>
@@ -440,7 +440,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Curriculum"
@@ -455,18 +455,18 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-white rounded-2xl card-padding shadow-lg"
+                className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div className="flex-shrink-0 w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center font-bold text-xl">
                     {module.number}
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{module.title}</h3>
-                    <p className="text-gray-600 text-body md:text-body text-body-mobile mb-4">{module.description}</p>
+                    <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{module.title}</h3>
+                    <p className="text-gray-200 text-body md:text-body text-body-mobile mb-4">{module.description}</p>
                     <ul className="space-y-2">
                       {module.topics.map((topic, topicIndex) => (
-                        <li key={topicIndex} className="flex items-start text-small-desc text-gray-600">
+                        <li key={topicIndex} className="flex items-start text-small-desc text-gray-200">
                           <CheckCircle className="text-accent mr-2 mt-0.5 flex-shrink-0" size={16} />
                           {topic}
                         </li>
@@ -480,7 +480,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Schedule"
@@ -488,7 +488,7 @@ const DigitalMarketingCourse = () => {
             description="The programme is structured to help learners progress through the curriculum with regular lessons and practical activities."
           />
           <div className="max-w-4xl mx-auto mt-8">
-            <div className="bg-lightBg rounded-2xl card-padding overflow-hidden">
+            <div className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding overflow-hidden">
               <table className="w-full">
                 <tbody>
                   {[
@@ -501,8 +501,8 @@ const DigitalMarketingCourse = () => {
                     { label: 'Training method', value: 'Practical and theory' }
                   ].map((item, index) => (
                     <tr key={index} className={index !== 6 ? 'border-b border-gray-200' : ''}>
-                      <td className="py-4 px-6 text-body md:text-body text-body-mobile font-medium text-midnight">{item.label}</td>
-                      <td className="py-4 px-6 text-body md:text-body text-body-mobile text-gray-600">{item.value}</td>
+                      <td className="py-4 px-6 text-body md:text-body text-body-mobile font-medium text-white">{item.label}</td>
+                      <td className="py-4 px-6 text-body md:text-body text-body-mobile text-gray-200">{item.value}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -512,7 +512,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Session Structure"
@@ -533,21 +533,21 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-white rounded-xl card-padding text-center"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding text-center"
                 >
                   <div className="text-3xl font-bold text-accent mb-2">{item.time}</div>
-                  <div className="text-body md:text-body text-body-mobile text-gray-600">{item.label}</div>
+                  <div className="text-body md:text-body text-body-mobile text-gray-200">{item.label}</div>
                 </motion.div>
               ))}
             </div>
-            <p className="text-center text-gray-600 text-body md:text-body text-body-mobile mt-8">
+            <p className="text-center text-gray-200 text-body md:text-body text-body-mobile mt-8">
               Students receive assignments and guidance throughout the programme to help reinforce their learning.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Tools"
@@ -571,10 +571,10 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-lightBg rounded-xl card-padding"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
               >
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.category}</h3>
-                <p className="text-gray-600 text-small-desc">{item.tools}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.category}</h3>
+                <p className="text-gray-200 text-small-desc">{item.tools}</p>
               </motion.div>
             ))}
           </div>
@@ -584,7 +584,7 @@ const DigitalMarketingCourse = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Training Modes"
@@ -596,9 +596,9 @@ const DigitalMarketingCourse = () => {
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="bg-white rounded-2xl card-padding shadow-lg"
+              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
             >
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Online Training</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-4">Online Training</h3>
               <ul className="space-y-3">
                 {[
                   'Live instructor-led sessions',
@@ -607,7 +607,7 @@ const DigitalMarketingCourse = () => {
                   'Doubt-clearing support',
                   'Learning based on the batch schedule'
                 ].map((item, index) => (
-                  <li key={index} className="flex items-start text-small-desc text-gray-600">
+                  <li key={index} className="flex items-start text-small-desc text-gray-200">
                     <CheckCircle className="text-accent mr-2 mt-0.5 flex-shrink-0" size={16} />
                     {item}
                   </li>
@@ -618,9 +618,9 @@ const DigitalMarketingCourse = () => {
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="bg-white rounded-2xl card-padding shadow-lg"
+              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
             >
-              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-4">Offline Classroom Training</h3>
+              <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-4">Offline Classroom Training</h3>
               <ul className="space-y-3">
                 {[
                   'Trainer-led classroom sessions',
@@ -630,7 +630,7 @@ const DigitalMarketingCourse = () => {
                   'Group activities and project discussions',
                   'Direct trainer interaction'
                 ].map((item, index) => (
-                  <li key={index} className="flex items-start text-small-desc text-gray-600">
+                  <li key={index} className="flex items-start text-small-desc text-gray-200">
                     <CheckCircle className="text-accent mr-2 mt-0.5 flex-shrink-0" size={16} />
                     {item}
                   </li>
@@ -638,13 +638,13 @@ const DigitalMarketingCourse = () => {
               </ul>
             </motion.div>
           </div>
-          <p className="text-center text-gray-600 text-body md:text-body text-body-mobile mt-8">
+          <p className="text-center text-gray-200 text-body md:text-body text-body-mobile mt-8">
             Both options follow the same core curriculum and practical learning objectives.
           </p>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Career Paths"
@@ -672,21 +672,21 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.05 }}
-                  className="bg-lightBg rounded-xl card-padding flex items-center"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding flex items-center"
                 >
                   <CheckCircle className="text-accent mr-3 flex-shrink-0" size={20} />
-                  <span className="text-body md:text-body text-body-mobile text-midnight font-medium">{role}</span>
+                  <span className="text-body md:text-body text-body-mobile text-white font-medium">{role}</span>
                 </motion.div>
               ))}
             </div>
-            <p className="text-gray-600 text-body md:text-body text-body-mobile mt-8">
+            <p className="text-gray-200 text-body md:text-body text-body-mobile mt-8">
               The course also introduces freelancing and client acquisition, helping learners understand how to present their services and build a professional portfolio. Career opportunities depend on your skills, practical experience, portfolio and employer requirements.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Who Can Join"
@@ -709,14 +709,14 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-white rounded-xl card-padding"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
               >
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.title}</h3>
+                <p className="text-gray-200 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
-          <p className="text-center text-gray-600 text-body md:text-body text-body-mobile mt-8">
+          <p className="text-center text-gray-200 text-body md:text-body text-body-mobile mt-8">
             Prior coding knowledge is not required for the core WordPress and digital marketing training.
           </p>
         </div>
@@ -776,16 +776,16 @@ const DigitalMarketingCourse = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Link to="/contact">
-              <Button size="lg" className="bg-white text-midnight hover:bg-gray-100">Enquire Now</Button>
+              <Button size="lg" className="bg-black/40 backdrop-blur-sm text-white hover:bg-gray-100">Enquire Now</Button>
             </Link>
             <Link to="/contact">
-              <Button size="lg" className="border-2 border-white text-white hover:bg-white/10">Talk to Our Course Advisor</Button>
+              <Button size="lg" className="border-2 border-white text-white hover:bg-black/40 backdrop-blur-sm/10">Talk to Our Course Advisor</Button>
             </Link>
           </motion.div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"

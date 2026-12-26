@@ -81,7 +81,7 @@ const SEO = () => {
         imageShape="rounded-gold"
       />
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What We Do"
@@ -115,7 +115,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="About SEO"
@@ -134,7 +134,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Services"
@@ -145,18 +145,18 @@ const SEO = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               >
                 <Search className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Benefits"
@@ -166,7 +166,7 @@ const SEO = () => {
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md"
+                className="flex items-start bg-black/60 backdrop-blur-sm rounded-xl p-4 shadow-md border border-purple-500/30"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -180,7 +180,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Process"
@@ -191,15 +191,15 @@ const SEO = () => {
               <TiltCard
                 key={item.step}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               >
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-gray-200 font-bold flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </TiltCard>
@@ -208,7 +208,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
@@ -223,7 +223,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -244,7 +244,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -256,7 +256,7 @@ const SEO = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

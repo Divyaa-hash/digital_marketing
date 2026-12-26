@@ -51,7 +51,7 @@ const CourseDetail = () => {
         description={course.tagline}
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <motion.div
@@ -66,8 +66,8 @@ const CourseDetail = () => {
                   className="w-full h-80 object-cover"
                 />
               </div>
-              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-6">Course Overview</h2>
-              <p className="text-body md:text-body text-body-mobile text-small-desc text-gray-600 leading-relaxed mb-8">
+              <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-white mb-6">Course Overview</h2>
+              <p className="text-body md:text-body text-body-mobile text-small-desc text-gray-200 leading-relaxed mb-8">
                 {course.description}
               </p>
             </motion.div>
@@ -77,7 +77,7 @@ const CourseDetail = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Curriculum"
@@ -87,7 +87,7 @@ const CourseDetail = () => {
             {course.modules.map((module, index) => (
               <motion.div
                 key={index}
-                className="bg-white rounded-xl shadow-sm overflow-hidden"
+                className="bg-black/40 backdrop-blur-sm rounded-xl shadow-sm overflow-hidden"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -101,7 +101,7 @@ const CourseDetail = () => {
                     <span className="w-8 h-8 rounded-full bg-gradient-to-br from-accent to-secondary text-white flex items-center justify-center text-small-desc font-bold mr-4">
                       {index + 1}
                     </span>
-                    <span className="font-semibold text-midnight">{module}</span>
+                    <span className="font-semibold text-white">{module}</span>
                   </div>
                   {openModule === index ? <ChevronUp className="text-accent" /> : <ChevronDown className="text-accent" />}
                 </button>
@@ -111,7 +111,7 @@ const CourseDetail = () => {
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: 'auto', opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      className="px-6 pb-5 pt-0 text-gray-600"
+                      className="px-6 pb-5 pt-0 text-gray-200"
                     >
                       <p className="text-small-desc">Detailed coverage of {module} with hands-on exercises and practical examples.</p>
                     </motion.div>
@@ -123,7 +123,7 @@ const CourseDetail = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What You'll Learn"
@@ -140,14 +140,14 @@ const CourseDetail = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <BookOpen className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{outcome}</span>
+                <span className="text-gray-200">{outcome}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Who Can Join"
@@ -157,21 +157,21 @@ const CourseDetail = () => {
             {whoCanJoin.map((item, index) => (
               <motion.div
                 key={item}
-                className="bg-white rounded-xl card-padding flex items-start"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding flex items-start"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <Users className="text-accent mr-3 flex-shrink-0 mt-1" size={24} />
-                <span className="text-gray-700">{item}</span>
+                <span className="text-gray-200">{item}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"

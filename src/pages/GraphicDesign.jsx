@@ -131,7 +131,7 @@ const GraphicDesign = () => {
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."
       />
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -140,13 +140,13 @@ const GraphicDesign = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 A good design does more than make your business look attractive. It helps people recognise your brand, understand what you offer and remember your business. Whether you are starting a company, promoting products or building an online presence, professional visuals can make a difference.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 At Balanex Technologies, we provide professional graphic design services in Kallakurichi to help businesses communicate their ideas through clear, creative and meaningful designs. From logo creation and brand identity to social media posts, brochures, banners and marketing materials, we create designs based on your business requirements.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 We also support businesses looking for graphic design services in Chennai, Coimbatore and across India. Whether you need a single creative or a complete set of branding materials, our focus is on designs that represent your business and connect with your target audience.
               </p>
             </motion.div>
@@ -154,7 +154,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -165,11 +165,11 @@ const GraphicDesign = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-500/30"
               >
                 <service.icon className="text-primary mb-4" size={32} />
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-700 text-sm">{service.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.description}</p>
               </TiltCard>
             ))}
           </div>
@@ -187,21 +187,21 @@ const GraphicDesign = () => {
             {trends.map((trend, index) => (
               <motion.div
                 key={trend}
-                className="bg-lightBg rounded-xl card-padding"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <TrendingUp className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{trend}</h3>
+                <h3 className="font-semibold text-white">{trend}</h3>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
@@ -212,14 +212,14 @@ const GraphicDesign = () => {
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{industry}</h3>
+                <h3 className="font-semibold text-white">{industry}</h3>
               </motion.div>
             ))}
           </div>
@@ -234,42 +234,42 @@ const GraphicDesign = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
             <motion.div
-              className="bg-lightBg rounded-xl card-padding"
+              className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Kallakurichi</h3>
-              <p className="text-gray-600 text-sm">Local businesses need designs that represent their products and services clearly. We support retail shops, restaurants, educational institutions, clinics and startups with professional visuals.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Kallakurichi</h3>
+              <p className="text-gray-200 text-sm">Local businesses need designs that represent their products and services clearly. We support retail shops, restaurants, educational institutions, clinics and startups with professional visuals.</p>
             </motion.div>
             <motion.div
-              className="bg-lightBg rounded-xl card-padding"
+              className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Chennai</h3>
-              <p className="text-gray-600 text-sm">Businesses in Chennai operate across IT, retail, healthcare, education, real estate and manufacturing. We support Chennai businesses with logo design, corporate branding, brochures and social media graphics.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Chennai</h3>
+              <p className="text-gray-200 text-sm">Businesses in Chennai operate across IT, retail, healthcare, education, real estate and manufacturing. We support Chennai businesses with logo design, corporate branding, brochures and social media graphics.</p>
             </motion.div>
             <motion.div
-              className="bg-lightBg rounded-xl card-padding"
+              className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4 }}
             >
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Coimbatore</h3>
-              <p className="text-gray-600 text-sm">Coimbatore has a diverse business environment that includes manufacturing, textiles, education, retail and startups. We provide graphic design solutions for product packaging, catalogues and corporate brochures.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Coimbatore</h3>
+              <p className="text-gray-200 text-sm">Coimbatore has a diverse business environment that includes manufacturing, textiles, education, retail and startups. We provide graphic design solutions for product packaging, catalogues and corporate brochures.</p>
             </motion.div>
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -291,8 +291,8 @@ const GraphicDesign = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -319,21 +319,21 @@ const GraphicDesign = () => {
             ].map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="bg-lightBg rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{benefit}</h3>
+                <h3 className="font-semibold text-white">{benefit}</h3>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -341,7 +341,7 @@ const GraphicDesign = () => {
             description="The cost of graphic design services in India depends on the type of design, project complexity, number of creatives and customisation requirements."
           />
           <div className="max-w-4xl mx-auto mt-8">
-            <div className="bg-black/60 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden">
+            <div className="bg-black/60 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden border border-purple-500/30">
               <table className="w-full">
                 <thead className="bg-midnight text-white">
                   <tr>
@@ -351,22 +351,22 @@ const GraphicDesign = () => {
                 </thead>
                 <tbody>
                   {pricing.map((item, index) => (
-                    <tr key={item.service} className="border-t">
-                      <td className="p-4 text-gray-700">{item.service}</td>
+                    <tr key={item.service} className="border-t border-purple-500/30">
+                      <td className="p-4 text-gray-200">{item.service}</td>
                       <td className="p-4 text-right text-accent font-semibold">{item.price}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <p className="text-sm text-gray-500 mt-4 text-center">
+            <p className="text-sm text-gray-400 mt-4 text-center">
               Note: These are indicative market estimates, not confirmed Balanex Technologies package prices. Actual pricing may vary based on project scope, design complexity and delivery requirements.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -399,7 +399,7 @@ const GraphicDesign = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

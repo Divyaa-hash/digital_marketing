@@ -14,7 +14,7 @@ const Contact = () => {
       <ContactHero />
 
       {/* Contact Section */}
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Get in Touch"
@@ -33,7 +33,7 @@ const Contact = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
             {/* Contact Info */}
             <div className="space-y-6">
-              <PremiumCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-500/30">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg flex-shrink-0"
@@ -49,7 +49,7 @@ const Contact = () => {
                 </div>
               </PremiumCard>
 
-              <PremiumCard delay={0.3} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.3} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-500/30">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-accent to-secondary flex items-center justify-center shadow-lg flex-shrink-0"
@@ -65,7 +65,7 @@ const Contact = () => {
                 </div>
               </PremiumCard>
 
-              <PremiumCard delay={0.35} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.35} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-500/30">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center shadow-lg flex-shrink-0"
@@ -83,7 +83,7 @@ const Contact = () => {
                 </div>
               </PremiumCard>
 
-              <PremiumCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-100">
+              <PremiumCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-2xl p-6 shadow-xl border border-purple-500/30">
                 <div className="flex items-start gap-4">
                   <motion.div
                     className="w-12 h-12 rounded-xl bg-gradient-to-br from-secondary to-primary flex items-center justify-center shadow-lg flex-shrink-0"
@@ -101,7 +101,7 @@ const Contact = () => {
             </div>
 
             {/* Contact Form */}
-            <PremiumCard delay={0.5} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-100">
+            <PremiumCard delay={0.5} className="bg-black/60 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-purple-500/30">
               <EnquiryForm />
             </PremiumCard>
           </div>

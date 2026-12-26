@@ -111,7 +111,7 @@ const Branding = () => {
         imageShape="rounded-gold"
       />
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -120,13 +120,13 @@ const Branding = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 Your brand is more than a logo or business name. It represents how customers recognise your business, understand your products or services and remember you. A consistent brand identity helps your business communicate professionally across websites, social media, advertisements, packaging and other customer touchpoints.
               </p>
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-200 leading-relaxed mb-6">
                 At BalaNex Technologies, we develop branding solutions based on your business goals, target audience and industry. Whether you are launching a startup, improving an existing identity or preparing to expand your business, we help create a visual identity that reflects what makes your brand different.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 We provide branding support for businesses in Kallakurichi, Chennai and Coimbatore, as well as companies across India through remote consultations and digital design delivery.
               </p>
             </motion.div>
@@ -134,7 +134,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Build Strong Brand"
@@ -142,7 +142,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-12">
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-200 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -153,7 +153,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -164,18 +164,18 @@ const Branding = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-500/30"
               >
                 <Sparkles className="text-primary mb-4" size={32} />
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-700 text-sm">{service.desc}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Complete Brand Identity"
@@ -183,7 +183,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed mb-6"
+              className="text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -191,7 +191,7 @@ const Branding = () => {
               A complete brand identity combines different visual and communication elements to create a recognisable business image. The deliverables depend on your requirements and selected branding scope.
             </motion.p>
             <motion.div
-              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -200,7 +200,7 @@ const Branding = () => {
                 {['Brand positioning: A clear direction that communicates your business value and target audience.', 'Logo variations: Primary and secondary logos for different backgrounds and applications.', 'Brand colour palette: Defined colours for consistent visual communication.', 'Typography system: Font styles for headings, body text and supporting materials.', 'Brand messaging: Key messages and communication style that represent your business.', 'Visual elements: Icons, patterns and supporting graphic styles.', 'Brand guidelines: Instructions for applying the identity across different platforms.', 'Marketing assets: Agreed digital and print materials such as business cards, brochures and social media templates.'].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={16} />
-                    <span className="text-gray-700 text-sm">{item}</span>
+                    <span className="text-gray-200 text-sm">{item}</span>
                   </li>
                 ))}
               </ul>
@@ -209,7 +209,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Branding Trends"
@@ -220,18 +220,18 @@ const Branding = () => {
               <TiltCard
                 key={trend.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               >
                 <TrendingUp className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{trend.title}</h3>
-                <p className="text-gray-600 text-sm">{trend.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{trend.title}</h3>
+                <p className="text-gray-200 text-sm">{trend.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -241,21 +241,21 @@ const Branding = () => {
             {industries.map((industry, index) => (
               <motion.div
                 key={industry}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{industry}</h3>
+                <h3 className="font-semibold text-white">{industry}</h3>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
@@ -265,22 +265,22 @@ const Branding = () => {
             {locations.map((location, index) => (
               <motion.div
                 key={location.title}
-                className="bg-lightBg rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <Layers className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{location.title}</h3>
-                <p className="text-gray-600 text-sm">{location.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{location.title}</h3>
+                <p className="text-gray-200 text-sm">{location.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -290,7 +290,7 @@ const Branding = () => {
             {process.map((item, index) => (
               <motion.div
                 key={item.step}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -301,8 +301,8 @@ const Branding = () => {
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </motion.div>
@@ -311,7 +311,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Consistent Branding"
@@ -321,21 +321,21 @@ const Branding = () => {
             {benefits.map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="flex items-start"
+                className="flex items-start bg-black/60 backdrop-blur-sm rounded-xl p-4 border border-purple-500/30"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{benefit}</span>
+                <span className="text-gray-200">{benefit}</span>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -343,7 +343,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed mb-6"
+              className="text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -351,7 +351,7 @@ const Branding = () => {
               Choosing a branding partner means finding a team that understands your business and can turn your ideas into useful creative designs. At BalaNex Technologies, we focus on:
             </motion.p>
             <motion.div
-              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -360,7 +360,7 @@ const Branding = () => {
                 {['Business-focused design: Creative concepts based on your goals, audience and industry.', 'Customised brand identity: Designs developed around your business requirements rather than a one-size-fits-all approach.', 'Consistent visual communication: Brand elements designed to work across digital and print materials.', 'Multiple creative services: Support for logo design, packaging, stationery and social media graphics.', 'Local market understanding: Branding support for businesses in Kallakurichi, Chennai and Coimbatore.', 'Clear project deliverables: Agreed design assets, file formats and project requirements before final delivery.'].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={16} />
-                    <span className="text-gray-700 text-sm">{item}</span>
+                    <span className="text-gray-200 text-sm">{item}</span>
                   </li>
                 ))}
               </ul>
@@ -369,7 +369,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -377,7 +377,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed mb-6"
+              className="text-gray-200 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -390,7 +390,7 @@ const Branding = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <table className="w-full bg-lightBg rounded-xl overflow-hidden shadow-lg">
+              <table className="w-full bg-black/60 backdrop-blur-sm rounded-xl overflow-hidden shadow-lg border border-purple-500/30">
                 <thead className="bg-midnight text-white">
                   <tr>
                     <th className="px-6 py-4 text-left  font-bold">Branding Service</th>
@@ -410,16 +410,16 @@ const Branding = () => {
                     ['Social Media Branding Package', '₹3,000–₹10,000'],
                     ['Complete Branding and Rebranding', '₹25,000–₹60,000+']
                   ].map((row, index) => (
-                    <tr key={index} className="border-t border-gray-200">
-                      <td className="px-6 py-4 text-gray-700">{row[0]}</td>
-                      <td className="px-6 py-4 text-gray-700 font-semibold">{row[1]}</td>
+                    <tr key={index} className="border-t border-purple-500/30">
+                      <td className="px-6 py-4 text-gray-200">{row[0]}</td>
+                      <td className="px-6 py-4 text-gray-200 font-semibold">{row[1]}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </motion.div>
             <motion.p
-              className="text-gray-600 text-sm mt-4 italic"
+              className="text-gray-400 text-sm mt-4 italic"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -430,7 +430,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Cost Factors"
@@ -438,7 +438,7 @@ const Branding = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.div
-              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
+              className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -447,7 +447,7 @@ const Branding = () => {
                 {['Project scope: A logo project differs from a complete brand identity or rebranding project.', 'Research and strategy: Market research, competitor analysis and brand positioning can add to the project scope.', 'Design complexity: Custom illustrations, logo variations and detailed design systems may require additional work.', 'Number of deliverables: Packaging, stationery, social media templates and marketing materials affect the overall cost.', 'Brand guidelines: Detailed documentation requires additional planning and design work.', 'Revisions and timelines: The agreed revision limits and delivery schedule can influence pricing.'].map((item, index) => (
                   <li key={index} className="flex items-start">
                     <CheckCircle className="text-accent mr-3 flex-shrink-0 mt-1" size={16} />
-                    <span className="text-gray-700 text-sm">{item}</span>
+                    <span className="text-gray-200 text-sm">{item}</span>
                   </li>
                 ))}
               </ul>
@@ -456,7 +456,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-midnight">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -477,7 +477,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -489,7 +489,7 @@ const Branding = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

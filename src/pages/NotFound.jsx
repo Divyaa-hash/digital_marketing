@@ -9,7 +9,7 @@ const NotFound = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <section className="min-h-[80vh] flex items-center justify-center bg-lightBg">
+      <section className="min-h-[80vh] flex items-center justify-center bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -17,10 +17,10 @@ const NotFound = () => {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-gradient mb-4">404</h1>
-            <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-midnight mb-4">
+            <h2 className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile  font-bold text-white mb-4">
               Page Not Found
             </h2>
-            <p className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-600 mb-8 max-w-2xl mx-auto">
+            <p className="text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile text-body md:text-body text-body-mobile-mobile text-gray-200 mb-8 max-w-2xl mx-auto">
               The page you're looking for doesn't exist or has been moved. Let's get you back on track.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

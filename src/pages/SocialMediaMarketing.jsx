@@ -84,7 +84,7 @@ const SocialMediaMarketing = () => {
         heroLayout="side"
       />
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="About SMM"
@@ -108,7 +108,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Social Media"
@@ -132,7 +132,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Services"
@@ -154,7 +154,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -185,7 +185,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries"
@@ -206,7 +206,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom text-center">
           <SectionHeading
             subtitle="Get Started"
@@ -233,7 +233,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="FAQ"
@@ -245,7 +245,7 @@ const SocialMediaMarketing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>

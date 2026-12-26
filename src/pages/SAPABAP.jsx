@@ -131,7 +131,7 @@ const SAPABAP = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <BookOpen className="text-accent mr-3 flex-shrink-0 mt-1" size={20} />
-                <span className="text-gray-700">{outcome}</span>
+                <span className="text-gray-300">{outcome}</span>
               </motion.div>
             ))}
           </div>
@@ -155,7 +155,7 @@ const SAPABAP = () => {
                 transition={{ delay: index * 0.1 }}
               >
                 <Users className="text-accent mr-3 flex-shrink-0 mt-1" size={24} />
-                <span className="text-gray-700">{item}</span>
+                <span className="text-gray-300">{item}</span>
               </motion.div>
             ))}
           </div>

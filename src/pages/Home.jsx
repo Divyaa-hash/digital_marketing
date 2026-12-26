@@ -47,8 +47,8 @@ const Home = () => {
                     >
                       <feature.icon className="text-white" size={32} />
                     </motion.div>
-                    <AnimatedText text={feature.title} className="text-xl font-bold text-gray-900 mb-3" delay={index * 0.1} />
-                    <p className="text-gray-700">{feature.desc}</p>
+                    <AnimatedText text={feature.title} className="text-xl font-bold text-white mb-3" delay={index * 0.1} />
+                    <p className="text-gray-200">{feature.desc}</p>
                   </GlassCard>
                 </GlowingBorder>
               </ParallaxWrapper>
@@ -82,8 +82,8 @@ const Home = () => {
                     >
                       <stat.icon className="text-white" size={40} />
                     </motion.div>
-                    <p className="text-4xl font-bold text-gray-900 mb-2">{stat.end}{stat.suffix}</p>
-                    <AnimatedText text={stat.label} className="text-gray-700" delay={index * 0.1} />
+                    <p className="text-4xl font-bold text-white mb-2">{stat.end}{stat.suffix}</p>
+                    <AnimatedText text={stat.label} className="text-gray-200" delay={index * 0.1} />
                   </GlassCard>
                 </GlowingBorder>
               </ParallaxWrapper>

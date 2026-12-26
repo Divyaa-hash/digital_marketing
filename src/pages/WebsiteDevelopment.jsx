@@ -150,7 +150,7 @@ const WebsiteDevelopment = () => {
         description="Looking for web design and development services in Kallakurichi? Balanex builds responsive, SEO-friendly business websites, e-commerce stores and custom websites."
       />
 
-      <section className="section-padding bg-black/40">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -159,13 +159,13 @@ const WebsiteDevelopment = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 Looking for professional web design and development services in Kallakurichi to take your business online? Balanex Technologies creates modern, responsive and user-friendly websites that help businesses showcase their services, connect with customers and generate enquiries.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 Whether you run a local business, manufacturing company, educational institution, retail store or startup, your website should do more than display information. It should explain what you offer, build customer confidence and make it easy for visitors to contact you.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed">
                 We provide website design and development solutions for businesses in Kallakurichi, Chennai, Coimbatore and across India. From business websites to customized e-commerce platforms, we plan websites around your business goals and requirements.
               </p>
             </motion.div>
@@ -187,15 +187,15 @@ const WebsiteDevelopment = () => {
                 className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg"
               >
                 <service.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{service.title}</h3>
-                <p className="text-gray-600 text-sm">{service.description}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-200 text-sm">{service.description}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="What's Included"
@@ -207,18 +207,18 @@ const WebsiteDevelopment = () => {
               <TiltCard
                 key={feature.title}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
               >
                 <feature.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">{feature.title}</h3>
-                <p className="text-gray-600 text-sm">{feature.desc}</p>
+                <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">{feature.title}</h3>
+                <p className="text-gray-200 text-sm">{feature.desc}</p>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="2026 Trends"
@@ -230,17 +230,17 @@ const WebsiteDevelopment = () => {
               <TiltCard
                 key={trend}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
               >
                 <TrendingUp className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{trend}</h3>
+                <h3 className="font-semibold text-white">{trend}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Industries We Serve"
@@ -252,43 +252,43 @@ const WebsiteDevelopment = () => {
               <TiltCard
                 key={industry}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{industry}</h3>
+                <h3 className="font-semibold text-white">{industry}</h3>
               </TiltCard>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Locations"
             title="Website Design and Development Services in Kallakurichi, Chennai and Coimbatore"
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile mt-8">
-            <TiltCard className="bg-black/60 backdrop-blur-sm rounded-xl card-padding">
+            <TiltCard className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30">
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Kallakurichi</h3>
-              <p className="text-gray-600 text-sm">Businesses in Kallakurichi need a clear online presence. We help with business websites, rice mill and manufacturing websites, educational institution websites, clinic websites, product catalogues and e-commerce platforms.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Kallakurichi</h3>
+              <p className="text-gray-200 text-sm">Businesses in Kallakurichi need a clear online presence. We help with business websites, rice mill and manufacturing websites, educational institution websites, clinic websites, product catalogues and e-commerce platforms.</p>
             </TiltCard>
-            <TiltCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-xl card-padding">
+            <TiltCard delay={0.2} className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30">
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Chennai</h3>
-              <p className="text-gray-600 text-sm">Businesses in Chennai across technology, healthcare, education, manufacturing and professional services need websites. We support corporate websites, IT company websites, healthcare and educational websites, e-commerce platforms and landing pages.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Chennai</h3>
+              <p className="text-gray-200 text-sm">Businesses in Chennai across technology, healthcare, education, manufacturing and professional services need websites. We support corporate websites, IT company websites, healthcare and educational websites, e-commerce platforms and landing pages.</p>
             </TiltCard>
-            <TiltCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-xl card-padding">
+            <TiltCard delay={0.4} className="bg-black/60 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30">
               <MapPin className="text-accent mb-4" size={32} />
-              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-3">Coimbatore</h3>
-              <p className="text-gray-600 text-sm">Coimbatore has businesses across manufacturing, engineering, textiles, education, healthcare and retail. We plan manufacturing websites, textile business websites, product catalogues, educational websites and e-commerce platforms.</p>
+              <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-3">Coimbatore</h3>
+              <p className="text-gray-200 text-sm">Coimbatore has businesses across manufacturing, engineering, textiles, education, healthcare and retail. We plan manufacturing websites, textile business websites, product catalogues, educational websites and e-commerce platforms.</p>
             </TiltCard>
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Our Process"
@@ -300,15 +300,15 @@ const WebsiteDevelopment = () => {
               <TiltCard
                 key={item.step}
                 delay={index * 0.1}
-                className="bg-lightBg rounded-xl card-padding shadow-lg"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg border border-purple-500/30"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-br from-accent to-secondary flex items-center justify-center text-white font-bold flex-shrink-0">
                     {item.step}
                   </div>
                   <div>
-                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.desc}</p>
+                    <h3 className="text-card-h4 md:text-card-h4-tablet text-card-h4-mobile font-bold text-white mb-2">{item.title}</h3>
+                    <p className="text-gray-200 text-sm">{item.desc}</p>
                   </div>
                 </div>
               </TiltCard>
@@ -317,7 +317,7 @@ const WebsiteDevelopment = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Why Choose Us"
@@ -335,21 +335,21 @@ const WebsiteDevelopment = () => {
             ].map((benefit, index) => (
               <motion.div
                 key={benefit}
-                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <CheckCircle className="text-accent mb-3" size={24} />
-                <h3 className="font-semibold text-midnight">{benefit}</h3>
+                <h3 className="font-semibold text-white">{benefit}</h3>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-black/60 backdrop-blur-sm">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <SectionHeading
             subtitle="Pricing"
@@ -357,7 +357,7 @@ const WebsiteDevelopment = () => {
             description="Website development cost in India depends on the number of pages, design complexity, platform and required functionality."
           />
           <div className="max-w-4xl mx-auto mt-8">
-            <div className="bg-lightBg rounded-xl shadow-lg overflow-hidden">
+            <div className="bg-black/60 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden border border-purple-500/30">
               <table className="w-full">
                 <thead className="bg-midnight text-white">
                   <tr>
@@ -367,8 +367,8 @@ const WebsiteDevelopment = () => {
                 </thead>
                 <tbody>
                   {pricing.map((item, index) => (
-                    <tr key={item.type} className="border-t">
-                      <td className="p-4 text-gray-700">{item.type}</td>
+                    <tr key={item.type} className="border-t border-purple-500/30">
+                      <td className="p-4 text-gray-200">{item.type}</td>
                       <td className="p-4 text-right text-accent font-semibold">{item.price}</td>
                     </tr>
                   ))}
