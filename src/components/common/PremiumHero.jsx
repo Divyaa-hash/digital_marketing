@@ -130,7 +130,7 @@ const PremiumHero = () => {
               <motion.img
                 src="/images/home-hero.png"
                 alt="BalaNex Technologies Digital Marketing"
-                className="relative w-[450px] h-[450px] object-cover rounded-full border-6 border-yellow-400 shadow-2xl"
+                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-yellow-400 shadow-2xl"
                 animate={{
                   y: [0, -20, 0],
                   rotate: [0, 3, -3, 0]
