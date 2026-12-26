@@ -1,97 +1,146 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, TrendingUp, BarChart3, Award, CheckCircle } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const CaseStudiesHero = () => {
-  const caseIcons = [TrendingUp, BarChart3, Award, CheckCircle];
-
   return (
-    <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Animated background gradient */}
-      <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-secondary/20 via-accent/10 to-primary/20"
-        animate={{
-          backgroundPosition: ['0% 0%', '100% 100%', '0% 0%'],
-        }}
-        transition={{
-          duration: 20,
-          repeat: Infinity,
-          ease: "linear"
-        }}
+      <div
+        className="absolute inset-0 bg-gradient-to-br from-primary/20 via-accent/10 to-secondary/20"
         style={{
           backgroundSize: '400% 400%'
         }}
       />
-      
-      {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/30" />
 
-      {/* Floating case study icons */}
-      {caseIcons.map((Icon, index) => (
-        <motion.div
-          key={index}
-          className="absolute text-secondary/20"
-          animate={{
-            y: [0, -32, 0],
-            rotate: [0, 360, 0]
-          }}
-          transition={{
-            duration: 7 + index,
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: index * 0.45
-          }}
-          style={{
-            left: `${18 + (index * 16)}%`,
-            top: `${18 + (index % 2) * 32}%`
-          }}
-        >
-          <Icon size={48 + Math.random() * 22} />
-        </motion.div>
-      ))}
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/20" />
 
       {/* Content */}
-      <div className="relative z-10 text-center px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.2 }}
-        >
-          <motion.h1
-            className="text-5xl md:text-7xl font-bold text-gray-900 mb-6"
-            initial={{ scale: 0.9 }}
-            animate={{ scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-          >
-            <span className="bg-gradient-to-r from-secondary via-accent to-primary bg-clip-text text-transparent">
-              Case Studies
-            </span>
-          </motion.h1>
+      <div className="relative z-10 px-4 w-full">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
+          {/* Left Content - Text */}
+          <div className="flex-1 text-center lg:text-left">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+            >
+              <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Case Studies</h1>
+              <p className="text-2xl text-yellow-400 mb-8">Our Success Stories</p>
 
-          <motion.p
-            className="text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 0.5 }}
-          >
-            Real Results from Real Clients - See Our Success Stories
-          </motion.p>
+              <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto lg:mx-0">
+                Real Results from Real Clients - See How We Help Businesses Grow
+              </p>
 
-          <motion.div
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.7 }}
-          >
-            <Link to="/contact">
-              <MagneticButton className="bg-gradient-to-r from-secondary via-accent to-primary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
-                View Our Work
-                <ArrowRight className="inline ml-2" size={20} />
-              </MagneticButton>
-            </Link>
-          </motion.div>
-        </motion.div>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                <Link to="/contact">
+                  <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
+                    View Our Work
+                    <ArrowRight className="inline ml-2" size={20} />
+                  </MagneticButton>
+                </Link>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Right Content - Hero Image with Effects */}
+          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
+            <motion.div
+              className="relative"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1 }}
+            >
+              {/* Glowing effect - Multiple layers */}
+              <motion.div
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                animate={{
+                  scale: [1, 1.2, 1],
+                  opacity: [0.4, 0.6, 0.4]
+                }}
+                transition={{
+                  duration: 2.5,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              />
+
+              {/* Secondary glow */}
+              <motion.div
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                animate={{
+                  scale: [1.05, 1.15, 1.05],
+                  opacity: [0.3, 0.5, 0.3]
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                  delay: 0.5
+                }}
+              />
+
+              {/* Rotating border ring - Outer */}
+              <motion.div
+                className="absolute inset-0 rounded-full border-4 border-yellow-400/60"
+                animate={{
+                  rotate: 360
+                }}
+                transition={{
+                  duration: 15,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
+              {/* Rotating border ring - Inner */}
+              <motion.div
+                className="absolute inset-4 rounded-full border-2 border-yellow-300/50"
+                animate={{
+                  rotate: -360
+                }}
+                transition={{
+                  duration: 20,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
+              {/* Golden gradient overlay */}
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+
+              {/* Main image */}
+              <motion.img
+                src="/images/case-studies-hero.png"
+                alt="BalaNex Technologies Case Studies"
+                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-yellow-400 shadow-2xl"
+                animate={{
+                  y: [0, -20, 0],
+                  rotate: [0, 3, -3, 0]
+                }}
+                transition={{
+                  y: {
+                    duration: 4,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  },
+                  rotate: {
+                    duration: 6,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }
+                }}
+                whileHover={{
+                  scale: 1.08,
+                  rotate: 8,
+                  boxShadow: "0 0 80px rgba(250, 204, 21, 0.8), 0 0 120px rgba(250, 204, 21, 0.4)"
+                }}
+              />
+            </motion.div>
+          </div>
+        </div>
       </div>
     </section>
   );
