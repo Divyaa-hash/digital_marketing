@@ -117,10 +117,10 @@ const VideoEditing = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
-              <p className="text-gray-700 leading-relaxed mb-6">
+              <p className="text-gray-300 leading-relaxed mb-6">
                 A good business video does more than show your products or services. It helps people understand what your business offers, builds trust and gives them a reason to connect with you. Whether you need a promotional video, corporate presentation, product showcase, customer testimonial or social media Reel, the right video can make your message easier to understand and remember.
               </p>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-300 leading-relaxed">
                 We provide video shooting and editing solutions for businesses, brands and organisations in Kallakurichi, with project support for clients in Chennai, Coimbatore and across India. From planning the content to editing the final video, our focus is on creating clear, relevant and engaging content that supports your business goals.
               </p>
             </motion.div>
@@ -128,7 +128,7 @@ const VideoEditing = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-lightBg">
+      <section className="section-padding bg-black/40">
         <div className="container-custom">
           <SectionHeading
             subtitle="Professional Video Production"
@@ -136,7 +136,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-300 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -144,7 +144,7 @@ const VideoEditing = () => {
               People often prefer watching a short, informative video rather than reading lengthy descriptions. A well-planned video can introduce your business, demonstrate how a product works, explain a service or share a customer experience. However, simply recording a video is not enough. The content needs a clear message, suitable visuals, good audio and proper editing. These elements work together to create a professional result.
             </motion.p>
             <motion.p
-              className="text-gray-700 leading-relaxed mt-4"
+              className="text-gray-300 leading-relaxed mt-4"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -167,11 +167,11 @@ const VideoEditing = () => {
               <TiltCard
                 key={service.title}
                 delay={index * 0.1}
-                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-purple-100"
+                className="bg-black/60 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-yellow-400/30"
               >
                 <Camera className="text-primary mb-4" size={32} />
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-700 text-sm">{service.desc}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-300 text-sm">{service.desc}</p>
               </TiltCard>
             ))}
           </div>
@@ -185,7 +185,7 @@ const VideoEditing = () => {
             title="Discuss Your Video Requirements"
           />
           <motion.p
-            className="text-xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl text-gray-300 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -357,7 +357,7 @@ const VideoEditing = () => {
                   'Provide reusable content for websites, presentations and campaigns',
                   'Help customers make informed decisions through product information and demonstrations'
                 ].map((item, index) => (
-                  <li key={index} className="flex items-start gap-2 text-gray-700">
+                  <li key={index} className="flex items-start gap-2 text-gray-300">
                     <CheckCircle className="text-accent flex-shrink-0 mt-1" size={16} />
                     <span>{item}</span>
                   </li>
@@ -390,7 +390,7 @@ const VideoEditing = () => {
                   'Content flexibility: We support different formats, from short promotional videos to corporate and product-focused content',
                   'Local business understanding: Our Kallakurichi focus helps us understand the communication needs of local businesses while supporting suitable projects in Chennai, Coimbatore and other parts of India'
                 ].map((item, index) => (
-                  <li key={index} className="flex items-start gap-2 text-gray-700">
+                  <li key={index} className="flex items-start gap-2 text-gray-300">
                     <CheckCircle className="text-accent flex-shrink-0 mt-1" size={16} />
                     <span>{item}</span>
                   </li>
@@ -409,7 +409,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed mb-6"
+              className="text-gray-300 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -444,8 +444,8 @@ const VideoEditing = () => {
                     ['Advanced Video Editing with Motion Graphics', '₹5,000 – ₹15,000 per project']
                   ].map((row, index) => (
                     <tr key={index} className="border-t border-gray-200">
-                      <td className="px-6 py-4 text-gray-700">{row[0]}</td>
-                      <td className="px-6 py-4 text-gray-700 font-semibold">{row[1]}</td>
+                      <td className="px-6 py-4 text-gray-300">{row[0]}</td>
+                      <td className="px-6 py-4 text-gray-300 font-semibold">{row[1]}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -493,7 +493,7 @@ const VideoEditing = () => {
                     ['Number of Videos', 'Producing multiple videos or different versions for social media platforms may require additional editing time']
                   ].map((row, index) => (
                     <tr key={index} className="border-t border-gray-200">
-                      <td className="px-6 py-4 text-gray-700 font-semibold">{row[0]}</td>
+                      <td className="px-6 py-4 text-gray-300 font-semibold">{row[0]}</td>
                       <td className="px-6 py-4 text-gray-600 text-sm">{row[1]}</td>
                     </tr>
                   ))}
@@ -533,7 +533,7 @@ const VideoEditing = () => {
           />
           <div className="max-w-4xl mx-auto mt-8">
             <motion.p
-              className="text-gray-700 leading-relaxed mb-6"
+              className="text-gray-300 leading-relaxed mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -541,7 +541,7 @@ const VideoEditing = () => {
               Your business has a story worth sharing. The right video can help customers understand what you offer, see your products in action and connect with your brand. Whether you need professional video shooting, promotional content, corporate video production, Reels or video editing, BalaNex Technologies can help you plan a suitable solution.
             </motion.p>
             <motion.p
-              className="text-gray-700 leading-relaxed"
+              className="text-gray-300 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
