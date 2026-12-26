@@ -2,7 +2,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { navigation } from '../../data/navigation';
 import { services } from '../../data/services';
-import { Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowRight, MessageSquare } from 'lucide-react';
 import AnimatedBalanexLogo from '../common/AnimatedBalanexLogo';
 import AnimatedBMAcademyLogo from '../common/AnimatedBMAcademyLogo';
 
