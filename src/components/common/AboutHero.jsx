@@ -1,4 +1,7 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import MagneticButton from './MagneticButton';
 
 const AboutHero = () => {
   return (
@@ -30,6 +33,15 @@ const AboutHero = () => {
               <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto lg:mx-0">
                 Building Digital Solutions & Empowering Careers through Technology and Education
               </p>
+
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                <Link to="/contact">
+                  <MagneticButton className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all">
+                    Contact Us
+                    <ArrowRight className="inline ml-2" size={20} />
+                  </MagneticButton>
+                </Link>
+              </div>
             </motion.div>
           </div>
 
