@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { motion } from 'framer-motion';
-import { Send, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
+import { Send, Loader2, CheckCircle, AlertCircle, MessageCircle } from 'lucide-react';
 import Button from '../common/Button';
 
 const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
@@ -11,8 +11,17 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
   const onSubmit = async (data) => {
     try {
       setSubmitStatus('loading');
-      // Simulate API call - replace with actual backend integration
-      await new Promise(resolve => setTimeout(resolve, 2000));
+
+      // Format message for WhatsApp
+      const message = `*New Enquiry*\n\n*Name:* ${data.fullName}\n*Email:* ${data.email}\n*Phone:* ${data.phone}\n*Company:* ${data.company || 'N/A'}\n*Enquiry Type:* ${data.enquiryType || 'General'}\n\n*Message:*\n${data.message}\n\n_Sent from BalaNex Technologies Website_`;
+
+      // WhatsApp API URL
+      const whatsappNumber = '918778221369';
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+      // Open WhatsApp in new tab
+      window.open(whatsappUrl, '_blank');
+
       setSubmitStatus('success');
       setTimeout(() => setSubmitStatus(null), 5000);
     } catch (error) {
@@ -37,7 +46,7 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
           className="mb-6 p-4 bg-green-900/50 border border-green-500/50 rounded-lg flex items-center"
         >
           <CheckCircle className="text-green-400 mr-2" size={20} />
-          <span className="text-green-200">Thank you! Your enquiry has been submitted successfully.</span>
+          <span className="text-green-200">Thank you! Your enquiry has been sent via WhatsApp.</span>
         </motion.div>
       )}
 
@@ -172,8 +181,8 @@ const EnquiryForm = ({ title = 'Send Us a Message', className = '' }) => {
             </>
           ) : (
             <>
-              <Send className="mr-2" size={20} />
-              Send Message
+              <MessageCircle className="mr-2" size={20} />
+              Send via WhatsApp
             </>
           )}
         </Button>
