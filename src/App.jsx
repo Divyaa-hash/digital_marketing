@@ -1,6 +1,9 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
+import CustomCursor from './components/common/CustomCursor';
+import ScrollingBackground from './components/common/ScrollingBackground';
+import Global3DEffect from './components/common/Global3DEffect';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -45,34 +48,38 @@ function App() {
 
   return (
     <HelmetProvider>
-      <Router>
-        <Suspense fallback={<div className="fixed inset-0 bg-black flex items-center justify-center text-white">Loading...</div>}>
-          <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/services/seo" element={<SEO />} />
-          <Route path="/services/social-media-marketing" element={<SocialMediaMarketing />} />
-          <Route path="/services/performance-marketing" element={<PerformanceMarketing />} />
-          <Route path="/services/branding" element={<Branding />} />
-          <Route path="/services/graphic-design" element={<GraphicDesign />} />
-          <Route path="/services/website-development" element={<WebsiteDevelopment />} />
-          <Route path="/services/video-editing" element={<VideoEditing />} />
-          <Route path="/services/creative-ad-shoots" element={<CreativeAdShoots />} />
-          <Route path="/industries" element={<Industries />} />
-          <Route path="/case-studies" element={<CaseStudies />} />
-          <Route path="/academy" element={<Academy />} />
-          <Route path="/academy/digital-marketing" element={<DigitalMarketingCourse />} />
-          <Route path="/academy/sap-training" element={<SAPTraining />} />
-          <Route path="/resources" element={<Blog />} />
-          <Route path="/resources/:id" element={<BlogDetail />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/terms-and-conditions" element={<TermsConditions />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </Suspense>
-    </Router>
+      <ScrollingBackground />
+      <Global3DEffect>
+        <Router>
+          <CustomCursor />
+          <Suspense fallback={<div className="fixed inset-0 bg-black flex items-center justify-center text-white">Loading...</div>}>
+            <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/services/seo" element={<SEO />} />
+            <Route path="/services/social-media-marketing" element={<SocialMediaMarketing />} />
+            <Route path="/services/performance-marketing" element={<PerformanceMarketing />} />
+            <Route path="/services/branding" element={<Branding />} />
+            <Route path="/services/graphic-design" element={<GraphicDesign />} />
+            <Route path="/services/website-development" element={<WebsiteDevelopment />} />
+            <Route path="/services/video-editing" element={<VideoEditing />} />
+            <Route path="/services/creative-ad-shoots" element={<CreativeAdShoots />} />
+            <Route path="/industries" element={<Industries />} />
+            <Route path="/case-studies" element={<CaseStudies />} />
+            <Route path="/academy" element={<Academy />} />
+            <Route path="/academy/digital-marketing" element={<DigitalMarketingCourse />} />
+            <Route path="/academy/sap-training" element={<SAPTraining />} />
+            <Route path="/resources" element={<Blog />} />
+            <Route path="/resources/:id" element={<BlogDetail />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/terms-and-conditions" element={<TermsConditions />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
+      </Router>
+      </Global3DEffect>
     </HelmetProvider>
   );
 }
