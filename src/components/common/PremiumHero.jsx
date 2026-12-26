@@ -41,18 +41,7 @@ const PremiumHero = () => {
         <Users size={65} />
       </div>
 
-      {/* Particles */}
-      {[...Array(20)].map((_, i) => (
-        <div
-          key={i}
-          className="absolute w-2 h-2 rounded-full bg-primary/30"
-          style={{
-            x: Math.random() * window.innerWidth,
-            y: Math.random() * window.innerHeight,
-            scale: 0
-          }}
-        />
-      ))}
+      {/* Particles - Removed to fix window access error */}
 
       {/* Content */}
       <div className="relative z-10 px-4 w-full">
