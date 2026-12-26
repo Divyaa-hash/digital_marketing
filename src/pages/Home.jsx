@@ -13,6 +13,7 @@ import AnimatedCounter from '../components/common/AnimatedCounter';
 import ParallaxWrapper from '../components/common/ParallaxWrapper';
 import ParticleSystem from '../components/common/ParticleSystem';
 import GlowingBorder from '../components/common/GlowingBorder';
+import WhatsAppButton from '../components/common/WhatsAppButton';
 
 const Home = () => {
   const features = [
@@ -146,7 +147,7 @@ const Home = () => {
                 {[
                   { icon: Mail, label: 'Email Us' },
                   { icon: Pin, label: 'Our Location' },
-                  { icon: SendIcon, label: 'Get in Touch' }
+                  { icon: SendIcon, label: 'Chat on WhatsApp' }
                 ].map((item, index) => (
                   <motion.div
                     key={item.label}
@@ -159,7 +160,14 @@ const Home = () => {
                     <div className="w-16 h-16 rounded-full border-2 border-yellow-400 flex items-center justify-center bg-yellow-400/10">
                       <item.icon className="text-yellow-400" size={32} />
                     </div>
-                    <h3 className="text-white font-bold text-xl">{item.label}</h3>
+                    <div className="flex-1">
+                      <h3 className="text-white font-bold text-xl mb-2">{item.label}</h3>
+                      {item.label === 'Chat on WhatsApp' && (
+                        <WhatsAppButton size="sm" className="w-full">
+                          Chat Now
+                        </WhatsAppButton>
+                      )}
+                    </div>
                   </motion.div>
                 ))}
               </div>

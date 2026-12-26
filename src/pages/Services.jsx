@@ -7,6 +7,7 @@ import Footer from '../components/layout/Footer';
 import ServicesHero from '../components/common/ServicesHero';
 import PremiumCard from '../components/common/PremiumCard';
 import SectionHeading from '../components/common/SectionHeading';
+import WhatsAppButton from '../components/common/WhatsAppButton';
 
 import { services } from '../data/services';
 
@@ -79,15 +80,9 @@ const Services = () => {
             <p className="text-xl text-gray-200 mb-8 max-w-2xl mx-auto">
               Let's discuss how our services can help you achieve your business goals.
             </p>
-            <Link to="/contact">
-              <motion.button
-                className="bg-gradient-to-r from-primary via-accent to-secondary text-white px-10 py-4 rounded-full font-semibold shadow-xl hover:shadow-2xl hover:scale-105 transition-all"
-                whileHover={{ scale: 1.05, boxShadow: "0 20px 40px -10px rgba(107, 33, 168, 0.4)" }}
-                whileTap={{ scale: 0.95 }}
-              >
-                Get in Touch
-              </motion.button>
-            </Link>
+            <WhatsAppButton size="lg">
+              Get in Touch
+            </WhatsAppButton>
           </motion.div>
         </div>
       </section>
