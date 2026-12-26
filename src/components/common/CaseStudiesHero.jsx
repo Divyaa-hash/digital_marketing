@@ -55,9 +55,9 @@ const CaseStudiesHero = () => {
             >
               {/* Glowing effect - Multiple layers */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
                 animate={{
-                  scale: [1, 1.2, 1],
+                  scale: [1, 1.1, 1],
                   opacity: [0.4, 0.6, 0.4]
                 }}
                 transition={{
@@ -69,7 +69,7 @@ const CaseStudiesHero = () => {
 
               {/* Secondary glow */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
                 animate={{
                   scale: [1.05, 1.15, 1.05],
                   opacity: [0.3, 0.5, 0.3]
@@ -82,43 +82,17 @@ const CaseStudiesHero = () => {
                 }}
               />
 
-              {/* Rotating border ring - Outer */}
-              <motion.div
-                className="absolute inset-0 rounded-full border-4 border-yellow-400/60"
-                animate={{
-                  rotate: 360
-                }}
-                transition={{
-                  duration: 15,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
-              {/* Rotating border ring - Inner */}
-              <motion.div
-                className="absolute inset-4 rounded-full border-2 border-yellow-300/50"
-                animate={{
-                  rotate: -360
-                }}
-                transition={{
-                  duration: 20,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
               {/* Golden gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
 
               {/* Main image */}
               <motion.img
                 src="/images/case-studies-hero.png"
                 alt="BalaNex Technologies Case Studies"
-                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-yellow-400 shadow-2xl"
+                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-yellow-400 shadow-2xl"
                 animate={{
                   y: [0, -20, 0],
-                  rotate: [0, 3, -3, 0]
+                  rotate: [0, 2, -2, 0]
                 }}
                 transition={{
                   y: {
@@ -133,9 +107,9 @@ const CaseStudiesHero = () => {
                   }
                 }}
                 whileHover={{
-                  scale: 1.08,
-                  rotate: 8,
-                  boxShadow: "0 0 80px rgba(250, 204, 21, 0.8), 0 0 120px rgba(250, 204, 21, 0.4)"
+                  scale: 1.05,
+                  rotate: 3,
+                  boxShadow: "0 0 60px rgba(250, 204, 21, 0.6), 0 0 100px rgba(250, 204, 21, 0.3)"
                 }}
               />
             </motion.div>
