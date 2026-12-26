@@ -25,7 +25,7 @@ const ServicesHero = () => {
       />
       
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/10" />
+      <div className="absolute inset-0 bg-black/60" />
 
       {/* Floating service icons */}
       {serviceIcons.map((Icon, index) => (
@@ -71,7 +71,7 @@ const ServicesHero = () => {
           </motion.h1>
 
           <motion.p
-            className="text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
