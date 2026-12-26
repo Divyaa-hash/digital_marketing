@@ -52,7 +52,7 @@ function App() {
       <Global3DEffect>
         <Router>
           <CustomCursor />
-          <Suspense fallback={<div className="fixed inset-0 bg-black flex items-center justify-center text-white">Loading...</div>}>
+          <Suspense fallback={null}>
             <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
