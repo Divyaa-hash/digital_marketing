@@ -72,6 +72,9 @@ const PerformanceMarketing = () => {
         title="Lead Generation Services in Kallakurichi"
         subtitle="Reach Potential Customers and Generate More Business Enquiries!"
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."
+        heroImage="/images/performance-marketing-hero.png"
+        heroLayout="side"
+        imageShape="circle"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">
