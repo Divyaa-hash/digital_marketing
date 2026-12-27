@@ -1,9 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
-import CustomCursor from './components/common/CustomCursor';
 import ScrollingBackground from './components/common/ScrollingBackground';
-import Global3DEffect from './components/common/Global3DEffect';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -49,11 +47,9 @@ function App() {
   return (
     <HelmetProvider>
       <ScrollingBackground />
-      <Global3DEffect>
-        <Router>
-          <CustomCursor />
-          <Suspense fallback={null}>
-            <Routes>
+      <Router>
+        <Suspense fallback={null}>
+          <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
@@ -79,7 +75,6 @@ function App() {
           </Routes>
         </Suspense>
       </Router>
-      </Global3DEffect>
     </HelmetProvider>
   );
 }
