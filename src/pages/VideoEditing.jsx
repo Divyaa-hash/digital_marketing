@@ -106,6 +106,9 @@ const VideoEditing = () => {
         title="Video Shooting and Editing Services in Kallakurichi"
         subtitle="Professional Video Production for Your Business"
         description="Looking for professional Video Shooting and Editing Services in Kallakurichi to promote your business, showcase your products or connect with more customers? BalaNex Technologies helps businesses create engaging videos through professional video shooting, creative editing and business-focused visual content."
+        heroImage="/images/video-editing-hero.png"
+        heroLayout="side"
+        imageShape="circle"
       />
 
       <section className="section-padding bg-black/60 backdrop-blur-sm">
