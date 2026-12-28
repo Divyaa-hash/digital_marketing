@@ -280,10 +280,10 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               >
                 {imageShape === 'rounded-green' ? (
                   <>
-                    {/* Rounded rectangle shape for SEO page - green theme, shows full content */}
+                    {/* Rounded rectangle shape for SEO page - purple theme, shows full content */}
                     {/* Glowing effect */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-green-400 via-emerald-500 to-green-600 blur-xl opacity-60"
+                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-400 via-purple-500 to-indigo-600 blur-xl opacity-60"
                       animate={{
                         scale: [1, 1.2, 1],
                         opacity: [0.4, 0.7, 0.4]
@@ -297,7 +297,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Rotating border */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl border-4 border-green-400/60"
+                      className="absolute inset-0 rounded-3xl border-4 border-purple-400/60"
                       animate={{
                         rotate: 360
                       }}
@@ -310,8 +310,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Image container with rounded shape */}
                     <motion.div
-                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-green-400"
-                      whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(74, 222, 128, 0.8)" }}
+                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-purple-400"
+                      whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(147, 51, 234, 0.8)" }}
                       transition={{ duration: 0.3 }}
                     >
                       <motion.img
@@ -321,17 +321,17 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         className="w-full h-auto object-contain"
                         style={{ maxHeight: '500px' }}
                       />
-                      
-                      {/* Green gradient overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-br from-green-400/30 to-green-600/30 pointer-events-none" />
+
+                      {/* Purple gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-400/30 to-indigo-600/30 pointer-events-none" />
                     </motion.div>
                   </>
                 ) : imageShape === 'rounded-gold' ? (
                   <>
-                    {/* Rounded rectangle shape for Brand page - golden theme, shows full content */}
+                    {/* Rounded rectangle shape for Brand page - purple theme, shows full content */}
                     {/* Glowing effect */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-yellow-300 via-yellow-500 to-yellow-600 blur-xl opacity-60"
+                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300 via-purple-500 to-indigo-600 blur-xl opacity-60"
                       animate={{
                         scale: [1, 1.2, 1],
                         opacity: [0.4, 0.7, 0.4]
@@ -345,7 +345,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Rotating border */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl border-4 border-yellow-400/60"
+                      className="absolute inset-0 rounded-3xl border-4 border-purple-400/60"
                       animate={{
                         rotate: 360
                       }}
@@ -358,8 +358,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Image container with rounded shape */}
                     <motion.div
-                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-yellow-400"
-                      whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(250, 204, 21, 0.8)" }}
+                      className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-purple-400"
+                      whileHover={{ scale: 1.08, rotate: 3, boxShadow: "0 0 60px rgba(147, 51, 234, 0.8)" }}
                       transition={{ duration: 0.3 }}
                     >
                       <motion.img
@@ -369,9 +369,9 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         className="w-full h-auto object-contain"
                         style={{ maxHeight: '500px' }}
                       />
-                      
-                      {/* Golden gradient overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-br from-yellow-400/30 to-yellow-600/30 pointer-events-none" />
+
+                      {/* Purple gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-400/30 to-indigo-600/30 pointer-events-none" />
                     </motion.div>
                   </>
                 ) : imageShape === 'rounded' ? (
@@ -427,7 +427,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                     {/* Circular shape (default) */}
                     {/* Glowing ring effect */}
                     <motion.div
-                      className="absolute inset-0 rounded-full bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 blur-xl opacity-50"
+                      className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-400 via-purple-500 to-indigo-600 blur-xl opacity-50"
                       animate={{
                         scale: [1, 1.1, 1],
                         opacity: [0.3, 0.5, 0.3]
@@ -441,7 +441,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Border ring */}
                     <motion.div
-                      className="absolute inset-0 rounded-full border-4 border-yellow-400/50"
+                      className="absolute inset-0 rounded-full border-4 border-purple-400/50"
                       animate={{
                         rotate: 360
                       }}
@@ -454,8 +454,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Image container with shape */}
                     <motion.div
-                      className="relative rounded-full overflow-hidden shadow-2xl border-4 border-yellow-400"
-                      whileHover={{ scale: 1.05, rotate: 5, boxShadow: "0 0 40px rgba(250, 204, 21, 0.6)" }}
+                      className="relative rounded-full overflow-hidden shadow-2xl border-4 border-purple-400"
+                      whileHover={{ scale: 1.05, rotate: 5, boxShadow: "0 0 40px rgba(147, 51, 234, 0.6)" }}
                       transition={{ duration: 0.3 }}
                     >
                       <motion.img
@@ -465,9 +465,9 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         className="w-full h-auto object-cover"
                         style={{ maxHeight: '500px' }}
                       />
-                      
+
                       {/* Gradient overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-br from-yellow-400/20 to-yellow-600/20 pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-400/20 to-indigo-600/20 pointer-events-none" />
                     </motion.div>
                   </>
                 )}

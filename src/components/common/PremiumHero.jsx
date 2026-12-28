@@ -70,7 +70,7 @@ const PremiumHero = () => {
             >
               {/* Glowing effect - Multiple layers */}
               <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-300/40 via-yellow-400/50 to-yellow-500/40 blur-3xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/40 via-purple-500/50 to-indigo-600/40 blur-3xl"
                 animate={{
                   scale: [1, 1.1, 1],
                   opacity: [0.4, 0.6, 0.4]
@@ -84,7 +84,7 @@ const PremiumHero = () => {
 
               {/* Secondary glow */}
               <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-200/30 via-yellow-400/30 to-yellow-600/30 blur-2xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/30 via-purple-500/30 to-indigo-700/30 blur-2xl"
                 animate={{
                   scale: [1.05, 1.15, 1.05],
                   opacity: [0.3, 0.5, 0.3]
@@ -97,14 +97,14 @@ const PremiumHero = () => {
                 }}
               />
 
-              {/* Golden gradient overlay */}
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-yellow-400/20 via-yellow-500/15 to-yellow-600/20" />
+              {/* Purple gradient overlay */}
+              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-purple-500/15 to-indigo-600/20" />
 
               {/* Main image */}
               <motion.img
                 src="/images/home-hero.png"
                 alt="BalaNex Technologies Digital Marketing"
-                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-yellow-400 shadow-2xl"
+                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-purple-400 shadow-2xl"
                 animate={{
                   y: [0, -20, 0],
                   rotate: [0, 2, -2, 0]
@@ -124,7 +124,7 @@ const PremiumHero = () => {
                 whileHover={{
                   scale: 1.05,
                   rotate: 3,
-                  boxShadow: "0 0 60px rgba(250, 204, 21, 0.6), 0 0 100px rgba(250, 204, 21, 0.3)"
+                  boxShadow: "0 0 60px rgba(147, 51, 234, 0.6), 0 0 100px rgba(99, 102, 241, 0.3)"
                 }}
               />
             </motion.div>
