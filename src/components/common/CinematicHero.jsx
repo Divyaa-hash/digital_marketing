@@ -272,7 +272,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
             {/* Right Side - Hero Image with Real-time 3D Effect */}
             <motion.div
-              className="relative hidden lg:block"
+              className="relative"
               style={{
                 rotateX,
                 rotateY,
@@ -281,7 +281,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               onMouseMove={handleImageMouseMove}
               onMouseLeave={handleImageMouseLeave}
             >
-              <div className="relative max-w-md mx-auto p-6">
+              <div className="relative max-w-md mx-auto p-4 sm:p-6">
                 {imageShape === 'rounded-green' || imageShape === 'rounded-gold' || imageShape === 'rounded' ? (
                   <>
                     {/* Rotating outer ring */}
@@ -303,7 +303,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Counter-rotating inner ring */}
                     <motion.div
-                      className="absolute inset-4 rounded-3xl border-2 border-indigo-400/50"
+                      className="absolute inset-2 sm:inset-4 rounded-3xl border-2 border-indigo-400/50"
                       animate={{
                         rotate: -360,
                         scale: [1, 1.03, 1]
@@ -331,7 +331,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Floating particles */}
                     <motion.div
-                      className="absolute -top-2 -left-2 w-6 h-6 bg-purple-400/30 rounded-full blur-sm"
+                      className="absolute -top-2 sm:-top-4 -left-2 sm:-left-4 w-6 h-6 sm:w-8 sm:h-8 bg-purple-400/30 rounded-full blur-sm"
                       animate={{
                         y: [0, -15, 0],
                         opacity: [0.3, 0.6, 0.3]
@@ -343,7 +343,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                       }}
                     />
                     <motion.div
-                      className="absolute -bottom-2 -right-2 w-4 h-4 bg-indigo-400/30 rounded-full blur-sm"
+                      className="absolute -bottom-2 sm:-bottom-4 -right-2 sm:-right-4 w-4 h-4 sm:w-6 sm:h-6 bg-indigo-400/30 rounded-full blur-sm"
                       animate={{
                         y: [0, 10, 0],
                         opacity: [0.3, 0.6, 0.3]
@@ -378,8 +378,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="w-full h-auto object-contain"
-                        style={{ maxHeight: '500px', transform: 'translateZ(50px)' }}
+                        className="w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-contain"
+                        style={{ transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/30 to-indigo-500/30 pointer-events-none" />
                     </div>
@@ -388,7 +388,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   <>
                     {/* Rotating outer ring */}
                     <motion.div
-                      className="absolute inset-0 rounded-full border-3 border-purple-400/50"
+                      className="absolute inset-0 rounded-full border-2 sm:border-3 border-purple-400/50"
                       animate={{
                         rotate: 360,
                         scale: [1, 1.05, 1]
@@ -405,7 +405,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Counter-rotating inner ring */}
                     <motion.div
-                      className="absolute inset-4 rounded-full border-2 border-indigo-400/50"
+                      className="absolute inset-2 sm:inset-4 rounded-full border-2 border-indigo-400/50"
                       animate={{
                         rotate: -360,
                         scale: [1, 1.03, 1]
@@ -433,7 +433,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Floating particles */}
                     <motion.div
-                      className="absolute -top-2 -left-2 w-6 h-6 bg-purple-400/30 rounded-full blur-sm"
+                      className="absolute -top-2 sm:-top-4 -left-2 sm:-left-4 w-6 h-6 sm:w-8 sm:h-8 bg-purple-400/30 rounded-full blur-sm"
                       animate={{
                         y: [0, -15, 0],
                         opacity: [0.3, 0.6, 0.3]
@@ -445,7 +445,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                       }}
                     />
                     <motion.div
-                      className="absolute -bottom-2 -right-2 w-4 h-4 bg-indigo-400/30 rounded-full blur-sm"
+                      className="absolute -bottom-2 sm:-bottom-4 -right-2 sm:-right-4 w-4 h-4 sm:w-6 sm:h-6 bg-indigo-400/30 rounded-full blur-sm"
                       animate={{
                         y: [0, 10, 0],
                         opacity: [0.3, 0.6, 0.3]
@@ -480,7 +480,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="w-[380px] h-[380px] object-contain"
+                        className="w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-contain"
                         style={{ transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none" />

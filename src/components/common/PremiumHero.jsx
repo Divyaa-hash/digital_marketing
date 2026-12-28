@@ -83,7 +83,7 @@ const PremiumHero = () => {
           </div>
 
           {/* Right Content - Hero Image with Real-time 3D Effect */}
-          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative hidden lg:block">
+          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
             <motion.div
               className="relative"
               style={{
@@ -94,10 +94,10 @@ const PremiumHero = () => {
               onMouseMove={handleMouseMove}
               onMouseLeave={handleMouseLeave}
             >
-              <div className="relative p-8">
+              <div className="relative p-4 sm:p-6 lg:p-8">
                 {/* Rotating outer ring */}
                 <motion.div
-                  className="absolute inset-0 rounded-full border-3 border-purple-400/50"
+                  className="absolute inset-0 rounded-full border-2 sm:border-3 border-purple-400/50"
                   animate={{
                     rotate: 360,
                     scale: [1, 1.05, 1]
@@ -114,7 +114,7 @@ const PremiumHero = () => {
 
                 {/* Counter-rotating inner ring */}
                 <motion.div
-                  className="absolute inset-4 rounded-full border-2 border-indigo-400/50"
+                  className="absolute inset-2 sm:inset-4 rounded-full border-2 border-indigo-400/50"
                   animate={{
                     rotate: -360,
                     scale: [1, 1.03, 1]
@@ -142,7 +142,7 @@ const PremiumHero = () => {
 
                 {/* Floating particles */}
                 <motion.div
-                  className="absolute -top-4 -left-4 w-8 h-8 bg-purple-400/30 rounded-full blur-sm"
+                  className="absolute -top-2 sm:-top-4 -left-2 sm:-left-4 w-6 h-6 sm:w-8 sm:h-8 bg-purple-400/30 rounded-full blur-sm"
                   animate={{
                     y: [0, -20, 0],
                     opacity: [0.3, 0.6, 0.3]
@@ -154,7 +154,7 @@ const PremiumHero = () => {
                   }}
                 />
                 <motion.div
-                  className="absolute -bottom-4 -right-4 w-6 h-6 bg-indigo-400/30 rounded-full blur-sm"
+                  className="absolute -bottom-2 sm:-bottom-4 -right-2 sm:-right-4 w-4 h-4 sm:w-6 sm:h-6 bg-indigo-400/30 rounded-full blur-sm"
                   animate={{
                     y: [0, 15, 0],
                     opacity: [0.3, 0.6, 0.3]
@@ -167,7 +167,7 @@ const PremiumHero = () => {
                   }}
                 />
                 <motion.div
-                  className="absolute top-1/2 -right-6 w-4 h-4 bg-blue-400/30 rounded-full blur-sm"
+                  className="absolute top-1/2 -right-4 sm:-right-6 w-3 h-3 sm:w-4 sm:h-4 bg-blue-400/30 rounded-full blur-sm"
                   animate={{
                     x: [0, 10, 0],
                     opacity: [0.3, 0.6, 0.3]
@@ -201,7 +201,7 @@ const PremiumHero = () => {
                 <motion.img
                   src="/images/home-hero.png"
                   alt="BalaNex Technologies Digital Marketing"
-                  className="relative w-[380px] h-[380px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
+                  className="relative w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-contain rounded-full border-3 sm:border-4 border-purple-300 shadow-2xl"
                   style={{
                     transform: 'translateZ(50px)'
                   }}
