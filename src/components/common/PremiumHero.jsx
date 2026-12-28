@@ -95,11 +95,107 @@ const PremiumHero = () => {
               onMouseLeave={handleMouseLeave}
             >
               <div className="relative p-8">
-                {/* Static glow */}
-                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl" />
+                {/* Rotating outer ring */}
+                <motion.div
+                  className="absolute inset-0 rounded-3xl border-2 border-purple-400/50"
+                  animate={{
+                    rotate: 360,
+                    scale: [1, 1.05, 1]
+                  }}
+                  transition={{
+                    duration: 20,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                  style={{
+                    boxShadow: "0 0 30px rgba(192, 132, 252, 0.5), inset 0 0 30px rgba(192, 132, 252, 0.2)"
+                  }}
+                />
 
-                {/* Static border */}
-                <div className="absolute inset-0 rounded-3xl border-2 border-purple-300/30" />
+                {/* Counter-rotating inner ring */}
+                <motion.div
+                  className="absolute inset-4 rounded-3xl border-2 border-indigo-400/50"
+                  animate={{
+                    rotate: -360,
+                    scale: [1, 1.03, 1]
+                  }}
+                  transition={{
+                    duration: 15,
+                    repeat: Infinity,
+                    ease: "linear"
+                  }}
+                />
+
+                {/* Pulsing glow effect */}
+                <motion.div
+                  className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
+                  animate={{
+                    scale: [1, 1.2, 1],
+                    opacity: [0.3, 0.6, 0.3]
+                  }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }}
+                />
+
+                {/* Floating particles */}
+                <motion.div
+                  className="absolute -top-4 -left-4 w-8 h-8 bg-purple-400/30 rounded-full blur-sm"
+                  animate={{
+                    y: [0, -20, 0],
+                    opacity: [0.3, 0.6, 0.3]
+                  }}
+                  transition={{
+                    duration: 2,
+                    repeat: Infinity,
+                    ease: "easeInOut"
+                  }}
+                />
+                <motion.div
+                  className="absolute -bottom-4 -right-4 w-6 h-6 bg-indigo-400/30 rounded-full blur-sm"
+                  animate={{
+                    y: [0, 15, 0],
+                    opacity: [0.3, 0.6, 0.3]
+                  }}
+                  transition={{
+                    duration: 2.5,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                    delay: 0.5
+                  }}
+                />
+                <motion.div
+                  className="absolute top-1/2 -right-6 w-4 h-4 bg-blue-400/30 rounded-full blur-sm"
+                  animate={{
+                    x: [0, 10, 0],
+                    opacity: [0.3, 0.6, 0.3]
+                  }}
+                  transition={{
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                    delay: 1
+                  }}
+                />
+
+                {/* Scanning line effect */}
+                <motion.div
+                  className="absolute inset-0 rounded-3xl overflow-hidden pointer-events-none"
+                >
+                  <motion.div
+                    className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-400/10 to-transparent"
+                    animate={{
+                      y: ['-100%', '100%']
+                    }}
+                    transition={{
+                      duration: 3,
+                      repeat: Infinity,
+                      ease: "linear"
+                    }}
+                  />
+                </motion.div>
 
                 {/* Main image with 3D effect */}
                 <motion.img

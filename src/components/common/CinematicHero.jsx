@@ -284,8 +284,95 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               <div className="relative max-w-md mx-auto p-6">
                 {imageShape === 'rounded-green' || imageShape === 'rounded-gold' || imageShape === 'rounded' ? (
                   <>
-                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl" />
-                    <div className="absolute inset-0 rounded-3xl border-2 border-purple-300/30" />
+                    {/* Rotating outer ring */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl border-2 border-purple-400/50"
+                      animate={{
+                        rotate: 360,
+                        scale: [1, 1.05, 1]
+                      }}
+                      transition={{
+                        duration: 20,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                      style={{
+                        boxShadow: "0 0 30px rgba(192, 132, 252, 0.5), inset 0 0 30px rgba(192, 132, 252, 0.2)"
+                      }}
+                    />
+
+                    {/* Counter-rotating inner ring */}
+                    <motion.div
+                      className="absolute inset-4 rounded-3xl border-2 border-indigo-400/50"
+                      animate={{
+                        rotate: -360,
+                        scale: [1, 1.03, 1]
+                      }}
+                      transition={{
+                        duration: 15,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                    />
+
+                    {/* Pulsing glow effect */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
+                      animate={{
+                        scale: [1, 1.2, 1],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 3,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+
+                    {/* Floating particles */}
+                    <motion.div
+                      className="absolute -top-2 -left-2 w-6 h-6 bg-purple-400/30 rounded-full blur-sm"
+                      animate={{
+                        y: [0, -15, 0],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 2,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+                    <motion.div
+                      className="absolute -bottom-2 -right-2 w-4 h-4 bg-indigo-400/30 rounded-full blur-sm"
+                      animate={{
+                        y: [0, 10, 0],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 2.5,
+                        repeat: Infinity,
+                        ease: "easeInOut",
+                        delay: 0.5
+                      }}
+                    />
+
+                    {/* Scanning line effect */}
+                    <motion.div
+                      className="absolute inset-0 rounded-3xl overflow-hidden pointer-events-none"
+                    >
+                      <motion.div
+                        className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-400/10 to-transparent"
+                        animate={{
+                          y: ['-100%', '100%']
+                        }}
+                        transition={{
+                          duration: 3,
+                          repeat: Infinity,
+                          ease: "linear"
+                        }}
+                      />
+                    </motion.div>
+
                     <div className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300">
                       <motion.img
                         src={heroImage}
@@ -299,8 +386,95 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   </>
                 ) : (
                   <>
-                    <div className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl" />
-                    <div className="absolute inset-0 rounded-full border-3 border-purple-300/30" />
+                    {/* Rotating outer ring */}
+                    <motion.div
+                      className="absolute inset-0 rounded-full border-3 border-purple-400/50"
+                      animate={{
+                        rotate: 360,
+                        scale: [1, 1.05, 1]
+                      }}
+                      transition={{
+                        duration: 20,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                      style={{
+                        boxShadow: "0 0 30px rgba(192, 132, 252, 0.5), inset 0 0 30px rgba(192, 132, 252, 0.2)"
+                      }}
+                    />
+
+                    {/* Counter-rotating inner ring */}
+                    <motion.div
+                      className="absolute inset-4 rounded-full border-2 border-indigo-400/50"
+                      animate={{
+                        rotate: -360,
+                        scale: [1, 1.03, 1]
+                      }}
+                      transition={{
+                        duration: 15,
+                        repeat: Infinity,
+                        ease: "linear"
+                      }}
+                    />
+
+                    {/* Pulsing glow effect */}
+                    <motion.div
+                      className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
+                      animate={{
+                        scale: [1, 1.2, 1],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 3,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+
+                    {/* Floating particles */}
+                    <motion.div
+                      className="absolute -top-2 -left-2 w-6 h-6 bg-purple-400/30 rounded-full blur-sm"
+                      animate={{
+                        y: [0, -15, 0],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 2,
+                        repeat: Infinity,
+                        ease: "easeInOut"
+                      }}
+                    />
+                    <motion.div
+                      className="absolute -bottom-2 -right-2 w-4 h-4 bg-indigo-400/30 rounded-full blur-sm"
+                      animate={{
+                        y: [0, 10, 0],
+                        opacity: [0.3, 0.6, 0.3]
+                      }}
+                      transition={{
+                        duration: 2.5,
+                        repeat: Infinity,
+                        ease: "easeInOut",
+                        delay: 0.5
+                      }}
+                    />
+
+                    {/* Scanning line effect */}
+                    <motion.div
+                      className="absolute inset-0 rounded-full overflow-hidden pointer-events-none"
+                    >
+                      <motion.div
+                        className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-400/10 to-transparent"
+                        animate={{
+                          y: ['-100%', '100%']
+                        }}
+                        transition={{
+                          duration: 3,
+                          repeat: Infinity,
+                          ease: "linear"
+                        }}
+                      />
+                    </motion.div>
+
                     <div className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300">
                       <motion.img
                         src={heroImage}
