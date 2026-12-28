@@ -129,6 +129,9 @@ const GraphicDesign = () => {
         title="Graphic Design Services in Kallakurichi"
         subtitle="Professional Creative Solutions"
         description="Looking for graphic design services in Kallakurichi? Balanex Technologies creates logos, branding, social media creatives, brochures and custom designs for businesses across India."
+        heroImage="/images/graphic-design-hero.png"
+        heroLayout="side"
+        imageShape="circle"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">
