@@ -74,7 +74,7 @@ const PerformanceMarketing = () => {
         description="At BalaNex Technologies, we provide lead generation services in Kallakurichi to help businesses reach relevant audiences and encourage potential customers to enquire about their products or services."
         heroImage="/images/performance-marketing-hero.png"
         heroLayout="side"
-        imageShape="circle"
+        imageShape="rounded"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">
