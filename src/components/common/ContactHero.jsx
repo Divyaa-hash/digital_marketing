@@ -53,110 +53,62 @@ const ContactHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
-              {/* Extra large outer glow */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/40 via-purple-300/50 to-indigo-400/40 blur-4xl"
-                animate={{
-                  scale: [1, 1.3, 1],
-                  opacity: [0.3, 0.5, 0.3]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Glowing effect - Multiple layers */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/40 via-purple-400/50 to-indigo-500/40 blur-3xl"
-                animate={{
-                  scale: [1, 1.1, 1],
-                  opacity: [0.35, 0.5, 0.35]
-                }}
-                transition={{
-                  duration: 3.5,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Secondary glow */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/35 via-purple-400/35 to-indigo-600/35 blur-2xl"
-                animate={{
-                  scale: [1.03, 1.08, 1.03],
-                  opacity: [0.3, 0.45, 0.3]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 0.5
-                }}
-              />
-
-              {/* Rotating border ring - Outer */}
-              <motion.div
-                className="absolute inset-0 rounded-full border-4 border-purple-300/50"
-                animate={{
-                  rotate: 360,
-                  scale: [1, 1.02, 1]
-                }}
-                transition={{
-                  duration: 20,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-                style={{
-                  boxShadow: "0 0 20px rgba(192, 132, 252, 0.4), inset 0 0 20px rgba(192, 132, 252, 0.2)"
-                }}
-              />
-
-              {/* Rotating border ring - Inner */}
-              <motion.div
-                className="absolute inset-4 rounded-full border-2 border-purple-200/40"
-                animate={{
-                  rotate: -360,
-                  scale: [1, 1.01, 1]
-                }}
-                transition={{
-                  duration: 25,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
-              {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/20 via-purple-400/15 to-indigo-500/20" />
-
-              {/* Main image */}
-              <motion.img
-                src="/images/contact-hero.png"
-                alt="BalaNex Technologies Contact Us"
-                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-purple-300 shadow-2xl"
-                animate={{
-                  y: [0, -8, 0],
-                  rotate: [0, 1, -1, 0]
-                }}
-                transition={{
-                  y: {
-                    duration: 6,
+              {/* Container with proper padding for effects */}
+              <div className="relative p-8">
+                {/* Subtle glow contained within container */}
+                <motion.div
+                  className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/20 via-purple-400/25 to-indigo-500/20 blur-2xl"
+                  animate={{
+                    scale: [1, 1.05, 1],
+                    opacity: [0.3, 0.4, 0.3]
+                  }}
+                  transition={{
+                    duration: 4,
                     repeat: Infinity,
                     ease: "easeInOut"
-                  },
-                  rotate: {
-                    duration: 8,
+                  }}
+                />
+
+                {/* Rotating border ring */}
+                <motion.div
+                  className="absolute inset-0 rounded-full border-3 border-purple-300/40"
+                  animate={{
+                    rotate: 360
+                  }}
+                  transition={{
+                    duration: 25,
                     repeat: Infinity,
-                    ease: "easeInOut"
-                  }
-                }}
-                whileHover={{
-                  scale: 1.04,
-                  rotate: 3,
-                  boxShadow: "0 0 50px rgba(192, 132, 252, 0.5), 0 0 75px rgba(165, 180, 252, 0.3)"
-                }}
-              />
+                    ease: "linear"
+                  }}
+                />
+
+                {/* Main image */}
+                <motion.img
+                  src="/images/contact-hero.png"
+                  alt="BalaNex Technologies Contact Us"
+                  className="relative w-[450px] h-[450px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
+                  animate={{
+                    y: [0, -6, 0],
+                    rotate: [0, 0.5, -0.5, 0]
+                  }}
+                  transition={{
+                    y: {
+                      duration: 6,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    },
+                    rotate: {
+                      duration: 8,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    }
+                  }}
+                  whileHover={{
+                    scale: 1.02,
+                    boxShadow: "0 0 30px rgba(192, 132, 252, 0.4), 0 0 50px rgba(165, 180, 252, 0.2)"
+                  }}
+                />
+              </div>
             </motion.div>
           </div>
         </div>
