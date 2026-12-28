@@ -49,10 +49,10 @@ const ScrollingBackground = () => {
         }}
         animate={{
           backgroundPosition: ['0% 0%', '50% 30%', '100% 0%', '50% -30%', '0% 0%'],
-          scale: [1, 1.05, 1]
+          scale: [1, 1.01, 1]
         }}
         transition={{
-          duration: 40,
+          duration: 60,
           repeat: Infinity,
           ease: "easeInOut"
         }}
@@ -60,7 +60,7 @@ const ScrollingBackground = () => {
 
       {/* Layer 2 - Secondary background with faster movement */}
       <motion.div
-        className="absolute inset-0 opacity-30"
+        className="absolute inset-0 opacity-20"
         style={{
           backgroundImage: "url('/images/global-background.png')",
           backgroundSize: 'cover',
@@ -69,13 +69,13 @@ const ScrollingBackground = () => {
         }}
         animate={{
           backgroundPosition: ['100% 100%', '0% 50%', '100% 0%', '0% 50%', '100% 100%'],
-          scale: [1.1, 1.15, 1.1]
+          scale: [1.05, 1.08, 1.05]
         }}
         transition={{
-          duration: 50,
+          duration: 70,
           repeat: Infinity,
           ease: "easeInOut",
-          delay: 2
+          delay: 3
         }}
       />
 
@@ -83,15 +83,15 @@ const ScrollingBackground = () => {
       <div className="absolute inset-0 overflow-hidden">
         {/* Large circle */}
         <motion.div
-          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-purple-500/10 blur-3xl"
+          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-purple-500/8 blur-3xl"
           animate={{
-            x: [0, 100, 0],
-            y: [0, -50, 0],
-            scale: [1, 1.2, 1],
-            opacity: [0.2, 0.4, 0.2]
+            x: [0, 60, 0],
+            y: [0, -30, 0],
+            scale: [1, 1.1, 1],
+            opacity: [0.15, 0.25, 0.15]
           }}
           transition={{
-            duration: 20,
+            duration: 30,
             repeat: Infinity,
             ease: "easeInOut"
           }}
@@ -99,12 +99,29 @@ const ScrollingBackground = () => {
 
         {/* Medium circle */}
         <motion.div
-          className="absolute bottom-1/4 right-1/4 w-64 h-64 rounded-full bg-indigo-500/10 blur-3xl"
+          className="absolute bottom-1/4 right-1/4 w-64 h-64 rounded-full bg-indigo-500/8 blur-3xl"
           animate={{
-            x: [0, -80, 0],
-            y: [0, 60, 0],
-            scale: [1, 1.3, 1],
-            opacity: [0.15, 0.35, 0.15]
+            x: [0, -50, 0],
+            y: [0, 40, 0],
+            scale: [1, 1.15, 1],
+            opacity: [0.12, 0.22, 0.12]
+          }}
+          transition={{
+            duration: 35,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 8
+          }}
+        />
+
+        {/* Small circle */}
+        <motion.div
+          className="absolute top-1/2 right-1/3 w-48 h-48 rounded-full bg-purple-400/8 blur-2xl"
+          animate={{
+            x: [0, 40, 0],
+            y: [0, -25, 0],
+            scale: [1, 1.2, 1],
+            opacity: [0.08, 0.18, 0.08]
           }}
           transition={{
             duration: 25,
@@ -114,37 +131,20 @@ const ScrollingBackground = () => {
           }}
         />
 
-        {/* Small circle */}
-        <motion.div
-          className="absolute top-1/2 right-1/3 w-48 h-48 rounded-full bg-purple-400/10 blur-2xl"
-          animate={{
-            x: [0, 60, 0],
-            y: [0, -40, 0],
-            scale: [1, 1.4, 1],
-            opacity: [0.1, 0.3, 0.1]
-          }}
-          transition={{
-            duration: 18,
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: 3
-          }}
-        />
-
         {/* Additional floating orbs */}
         <motion.div
-          className="absolute bottom-1/3 left-1/3 w-32 h-32 rounded-full bg-indigo-400/15 blur-2xl"
+          className="absolute bottom-1/3 left-1/3 w-32 h-32 rounded-full bg-indigo-400/10 blur-2xl"
           animate={{
-            x: [0, -40, 0],
-            y: [0, 30, 0],
-            scale: [1, 1.5, 1],
-            opacity: [0.1, 0.25, 0.1]
+            x: [0, -25, 0],
+            y: [0, 20, 0],
+            scale: [1, 1.25, 1],
+            opacity: [0.08, 0.15, 0.08]
           }}
           transition={{
-            duration: 22,
+            duration: 28,
             repeat: Infinity,
             ease: "easeInOut",
-            delay: 7
+            delay: 10
           }}
         />
       </div>
@@ -154,13 +154,13 @@ const ScrollingBackground = () => {
         className="absolute inset-0"
         animate={{
           background: [
-            'radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15) 0%, transparent 50%)',
-            'radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.2) 0%, transparent 50%), radial-gradient(circle at 30% 80%, rgba(99, 102, 241, 0.2) 0%, transparent 50%)',
-            'radial-gradient(circle at 70% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 50%), radial-gradient(circle at 40% 60%, rgba(99, 102, 241, 0.15) 0%, transparent 50%)'
+            'radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.1) 0%, transparent 50%)',
+            'radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.12) 0%, transparent 50%), radial-gradient(circle at 30% 80%, rgba(99, 102, 241, 0.12) 0%, transparent 50%)',
+            'radial-gradient(circle at 70% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%), radial-gradient(circle at 40% 60%, rgba(99, 102, 241, 0.1) 0%, transparent 50%)'
           ]
         }}
         transition={{
-          duration: 15,
+          duration: 20,
           repeat: Infinity,
           ease: "easeInOut"
         }}
@@ -168,15 +168,15 @@ const ScrollingBackground = () => {
 
       {/* Layer 5 - Moving light rays */}
       <motion.div
-        className="absolute inset-0 opacity-20"
+        className="absolute inset-0 opacity-12"
         style={{
-          background: 'conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(139, 92, 246, 0.3) 60deg, transparent 120deg, rgba(99, 102, 241, 0.3) 180deg, transparent 240deg, rgba(139, 92, 246, 0.3) 300deg, transparent 360deg)'
+          background: 'conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(139, 92, 246, 0.2) 60deg, transparent 120deg, rgba(99, 102, 241, 0.2) 180deg, transparent 240deg, rgba(139, 92, 246, 0.2) 300deg, transparent 360deg)'
         }}
         animate={{
           rotate: [0, 360]
         }}
         transition={{
-          duration: 60,
+          duration: 90,
           repeat: Infinity,
           ease: "linear"
         }}

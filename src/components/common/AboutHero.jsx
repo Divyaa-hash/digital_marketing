@@ -15,7 +15,7 @@ const AboutHero = () => {
       />
 
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/20" />
+      <div className="absolute inset-0 bg-black/30" />
 
       {/* Content */}
       <div className="relative z-10 px-4 w-full">
@@ -23,9 +23,9 @@ const AboutHero = () => {
           {/* Left Content - Text */}
           <div className="flex-1 text-center lg:text-left">
             <motion.div
-              initial={{ opacity: 0, x: -30 }}
+              initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
             >
               <h1 className="text-5xl md:text-6xl font-bold text-white mb-4">Who We Are</h1>
               <p className="text-2xl text-purple-300 mb-8">Our Identity</p>
@@ -55,13 +55,13 @@ const AboutHero = () => {
             >
               {/* Extra large outer glow */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/60 via-purple-300/70 to-indigo-400/60 blur-4xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/40 via-purple-300/50 to-indigo-400/40 blur-4xl"
                 animate={{
-                  scale: [1, 1.5, 1],
-                  opacity: [0.4, 0.8, 0.4]
+                  scale: [1, 1.3, 1],
+                  opacity: [0.3, 0.5, 0.3]
                 }}
                 transition={{
-                  duration: 3,
+                  duration: 4,
                   repeat: Infinity,
                   ease: "easeInOut"
                 }}
@@ -69,13 +69,13 @@ const AboutHero = () => {
 
               {/* Outer glow - Large pulsing effect */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/60 via-purple-400/70 to-indigo-500/60 blur-3xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/40 via-purple-400/50 to-indigo-500/40 blur-3xl"
                 animate={{
-                  scale: [1, 1.3, 1],
-                  opacity: [0.6, 0.9, 0.6]
+                  scale: [1, 1.2, 1],
+                  opacity: [0.4, 0.6, 0.4]
                 }}
                 transition={{
-                  duration: 2.5,
+                  duration: 3.5,
                   repeat: Infinity,
                   ease: "easeInOut"
                 }}
@@ -83,13 +83,13 @@ const AboutHero = () => {
 
               {/* Secondary glow - Medium pulsing effect */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/50 via-purple-400/50 to-indigo-600/50 blur-2xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/35 via-purple-400/35 to-indigo-600/35 blur-2xl"
                 animate={{
-                  scale: [1.1, 1.4, 1.1],
-                  opacity: [0.5, 0.7, 0.5]
+                  scale: [1.05, 1.15, 1.05],
+                  opacity: [0.35, 0.5, 0.35]
                 }}
                 transition={{
-                  duration: 3,
+                  duration: 4,
                   repeat: Infinity,
                   ease: "easeInOut",
                   delay: 0.5
@@ -98,30 +98,30 @@ const AboutHero = () => {
 
               {/* Outer rotating border ring - Thick and prominent */}
               <motion.div
-                className="absolute inset-0 rounded-full border-6 border-purple-300/80"
+                className="absolute inset-0 rounded-full border-6 border-purple-300/55"
                 animate={{
                   rotate: 360,
-                  scale: [1, 1.08, 1]
+                  scale: [1, 1.03, 1]
                 }}
                 transition={{
-                  duration: 15,
+                  duration: 20,
                   repeat: Infinity,
                   ease: "linear"
                 }}
                 style={{
-                  boxShadow: "0 0 40px rgba(192, 132, 252, 0.8), inset 0 0 40px rgba(192, 132, 252, 0.4)"
+                  boxShadow: "0 0 25px rgba(192, 132, 252, 0.4), inset 0 0 25px rgba(192, 132, 252, 0.2)"
                 }}
               />
 
               {/* Middle rotating border ring - Counter-rotating */}
               <motion.div
-                className="absolute inset-2 rounded-full border-4 border-purple-200/70"
+                className="absolute inset-2 rounded-full border-4 border-purple-200/45"
                 animate={{
                   rotate: -360,
-                  scale: [1, 1.05, 1]
+                  scale: [1, 1.02, 1]
                 }}
                 transition={{
-                  duration: 20,
+                  duration: 25,
                   repeat: Infinity,
                   ease: "linear"
                 }}
@@ -129,20 +129,20 @@ const AboutHero = () => {
 
               {/* Inner rotating border ring - Faster rotation */}
               <motion.div
-                className="absolute inset-6 rounded-full border-3 border-purple-100/60"
+                className="absolute inset-6 rounded-full border-3 border-purple-100/35"
                 animate={{
                   rotate: 360,
-                  scale: [1, 1.03, 1]
+                  scale: [1, 1.01, 1]
                 }}
                 transition={{
-                  duration: 10,
+                  duration: 12,
                   repeat: Infinity,
                   ease: "linear"
                 }}
               />
 
               {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/30 via-purple-400/25 to-indigo-500/30" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/20 via-purple-400/15 to-indigo-500/20" />
 
               {/* Main image */}
               <motion.img
@@ -150,25 +150,25 @@ const AboutHero = () => {
                 alt="BalaNex Technologies About Us"
                 className="relative w-[450px] h-[450px] object-contain rounded-full border-8 border-purple-300 shadow-2xl"
                 animate={{
-                  y: [0, -25, 0],
-                  rotate: [0, 4, -4, 0]
+                  y: [0, -8, 0],
+                  rotate: [0, 1, -1, 0]
                 }}
                 transition={{
                   y: {
-                    duration: 4,
+                    duration: 6,
                     repeat: Infinity,
                     ease: "easeInOut"
                   },
                   rotate: {
-                    duration: 6,
+                    duration: 8,
                     repeat: Infinity,
                     ease: "easeInOut"
                   }
                 }}
                 whileHover={{
-                  scale: 1.1,
-                  rotate: 10,
-                  boxShadow: "0 0 120px rgba(192, 132, 252, 1), 0 0 180px rgba(165, 180, 252, 0.7), 0 0 240px rgba(147, 51, 234, 0.4)"
+                  scale: 1.04,
+                  rotate: 3,
+                  boxShadow: "0 0 50px rgba(192, 132, 252, 0.5), 0 0 75px rgba(165, 180, 252, 0.3)"
                 }}
               />
             </motion.div>

@@ -6,10 +6,10 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
   return (
     <motion.div
       className={`text-center mb-8 ${className}`}
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 15 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
+      transition={{ duration: 0.5, ease: "easeOut" }}
     >
       {/* Decorative Line */}
       <motion.div
@@ -17,50 +17,50 @@ const SectionHeading = ({ title, subtitle, description, className = '' }) => {
         initial={{ width: 0, opacity: 0 }}
         whileInView={{ width: 80, opacity: 1 }}
         viewport={{ once: true }}
-        transition={{ delay: 0.2, duration: 0.6, ease: "easeOut" }}
+        transition={{ delay: 0.15, duration: 0.5, ease: "easeOut" }}
       />
 
       {subtitle && (
         <motion.p
           className="text-white font-semibold text-label uppercase tracking-wider mb-2"
-          initial={{ opacity: 0, y: -10 }}
+          initial={{ opacity: 0, y: -5 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.3, duration: 0.4, ease: "easeOut" }}
+          transition={{ delay: 0.2, duration: 0.35, ease: "easeOut" }}
         >
           {subtitle}
         </motion.p>
       )}
-      
+
       {/* Word-by-word title reveal */}
       <motion.h2
         className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-white mb-3"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
-        transition={{ delay: 0.4, duration: 0.3 }}
+        transition={{ delay: 0.3, duration: 0.4 }}
       >
         {titleWords.map((word, index) => (
           <motion.span
             key={index}
             className="inline-block mr-2"
-            initial={{ opacity: 0, y: 15 }}
+            initial={{ opacity: 0, y: 8 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ delay: 0.5 + index * 0.08, duration: 0.4, ease: "easeOut" }}
+            transition={{ delay: 0.35 + index * 0.05, duration: 0.35, ease: "easeOut" }}
           >
             {word}
           </motion.span>
         ))}
       </motion.h2>
-      
+
       {description && (
         <motion.p
           className="text-body md:text-body text-body-mobile text-gray-200 max-w-3xl mx-auto"
-          initial={{ opacity: 0, y: 15 }}
+          initial={{ opacity: 0, y: 8 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.8, duration: 0.5, ease: "easeOut" }}
+          transition={{ delay: 0.5, duration: 0.4, ease: "easeOut" }}
         >
           {description}
         </motion.p>
