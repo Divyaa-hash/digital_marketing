@@ -253,7 +253,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
             {/* Right Side - Hero Image with Animations and Effects */}
             <motion.div
-              className="relative"
+              className="relative hidden lg:block"
               initial={{ opacity: 0, x: 50, scale: 0.8 }}
               animate={{ opacity: 1, x: 0, scale: 1 }}
               transition={{ duration: 1, delay: 0.3 }}

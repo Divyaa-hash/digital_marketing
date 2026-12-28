@@ -15,7 +15,7 @@ const CaseStudiesHero = () => {
       />
 
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/30" />
+      <div className="absolute inset-0 bg-black/40" />
 
       {/* Content */}
       <div className="relative z-10 px-4 w-full">
@@ -46,7 +46,7 @@ const CaseStudiesHero = () => {
           </div>
 
           {/* Right Content - Hero Image with Effects */}
-          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative">
+          <div className="flex-1 flex items-center justify-center lg:justify-start lg:pl-20 relative hidden lg:block">
             <motion.div
               className="relative"
               initial={{ opacity: 0, scale: 0.8 }}
