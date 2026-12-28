@@ -1,4 +1,4 @@
-import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import { motion, useScroll, useTransform, useSpring, useMotionValue } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -14,6 +14,12 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
   const y1 = useTransform(scrollY, [0, 300], [0, 30]);
   const y2 = useTransform(scrollY, [0, 300], [0, -30]);
 
+  const imageX = useMotionValue(0);
+  const imageY = useMotionValue(0);
+
+  const rotateX = useTransform(imageY, [-100, 100], [10, -10]);
+  const rotateY = useTransform(imageX, [-100, 100], [-10, 10]);
+
   const handleMouseMove = (e) => {
     const rect = containerRef.current?.getBoundingClientRect();
     if (rect) {
@@ -22,6 +28,19 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
         y: (e.clientY - rect.top) / rect.height - 0.5
       });
     }
+  };
+
+  const handleImageMouseMove = (e) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height / 2;
+    imageX.set((e.clientX - centerX) / 20);
+    imageY.set((e.clientY - centerY) / 20);
+  };
+
+  const handleImageMouseLeave = () => {
+    imageX.set(0);
+    imageY.set(0);
   };
 
   const titleWords = title.split(' ');
@@ -251,166 +270,50 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
               </motion.div>
             </motion.div>
 
-            {/* Right Side - Hero Image with Animations and Effects */}
+            {/* Right Side - Hero Image with Real-time 3D Effect */}
             <motion.div
               className="relative hidden lg:block"
-              initial={{ opacity: 0, x: 50, scale: 0.8 }}
-              animate={{ opacity: 1, x: 0, scale: 1 }}
-              transition={{ duration: 1, delay: 0.3 }}
-              whileInView={{ opacity: 1, x: 0, scale: 1 }}
-              viewport={{ once: true }}
+              style={{
+                rotateX,
+                rotateY,
+                transformStyle: 'preserve-3d'
+              }}
+              onMouseMove={handleImageMouseMove}
+              onMouseLeave={handleImageMouseLeave}
             >
-              <motion.div
-                className="relative max-w-md mx-auto"
-                style={{ y: y2 }}
-                animate={{
-                  y: [0, -5, 0],
-                  rotate: [0, 1, -1, 0]
-                }}
-                transition={{
-                  duration: 6,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              >
-                {imageShape === 'rounded-green' ? (
-                  <div className="relative p-6">
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
-                      animate={{
-                        scale: [1, 1.03, 1],
-                        opacity: [0.25, 0.35, 0.25]
-                      }}
-                      transition={{
-                        duration: 4,
-                        repeat: Infinity,
-                        ease: "easeInOut"
-                      }}
-                    />
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl border-2 border-purple-300/30"
-                      animate={{ rotate: 360 }}
-                      transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-                    />
-                    <motion.div
-                      className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300"
-                      whileHover={{ scale: 1.02, boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)" }}
-                      transition={{ duration: 0.4 }}
-                    >
+              <div className="relative max-w-md mx-auto p-6">
+                {imageShape === 'rounded-green' || imageShape === 'rounded-gold' || imageShape === 'rounded' ? (
+                  <>
+                    <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl" />
+                    <div className="absolute inset-0 rounded-3xl border-2 border-purple-300/30" />
+                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300">
                       <motion.img
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
                         className="w-full h-auto object-contain"
-                        style={{ maxHeight: '500px' }}
+                        style={{ maxHeight: '500px', transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/30 to-indigo-500/30 pointer-events-none" />
-                    </motion.div>
-                  </div>
-                ) : imageShape === 'rounded-gold' ? (
-                  <div className="relative p-6">
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
-                      animate={{
-                        scale: [1, 1.03, 1],
-                        opacity: [0.25, 0.35, 0.25]
-                      }}
-                      transition={{
-                        duration: 4,
-                        repeat: Infinity,
-                        ease: "easeInOut"
-                      }}
-                    />
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl border-2 border-purple-300/30"
-                      animate={{ rotate: 360 }}
-                      transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-                    />
-                    <motion.div
-                      className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300"
-                      whileHover={{ scale: 1.02, boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)" }}
-                      transition={{ duration: 0.4 }}
-                    >
-                      <motion.img
-                        src={heroImage}
-                        alt="Hero"
-                        loading="eager"
-                        className="w-full h-auto object-contain"
-                        style={{ maxHeight: '500px' }}
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-br from-purple-300/30 to-indigo-500/30 pointer-events-none" />
-                    </motion.div>
-                  </div>
-                ) : imageShape === 'rounded' ? (
-                  <div className="relative p-6">
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
-                      animate={{
-                        scale: [1, 1.03, 1],
-                        opacity: [0.25, 0.35, 0.25]
-                      }}
-                      transition={{
-                        duration: 4,
-                        repeat: Infinity,
-                        ease: "easeInOut"
-                      }}
-                    />
-                    <motion.div
-                      className="absolute inset-0 rounded-3xl border-2 border-purple-300/30"
-                      animate={{ rotate: 360 }}
-                      transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-                    />
-                    <motion.div
-                      className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300"
-                      whileHover={{ scale: 1.02, boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)" }}
-                      transition={{ duration: 0.4 }}
-                    >
-                      <motion.img
-                        src={heroImage}
-                        alt="Hero"
-                        loading="eager"
-                        className="w-full h-auto object-contain"
-                        style={{ maxHeight: '500px' }}
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-br from-purple-300/30 to-indigo-500/30 pointer-events-none" />
-                    </motion.div>
-                  </div>
+                    </div>
+                  </>
                 ) : (
-                  <div className="relative p-6">
-                    <motion.div
-                      className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
-                      animate={{
-                        scale: [1, 1.03, 1],
-                        opacity: [0.25, 0.35, 0.25]
-                      }}
-                      transition={{
-                        duration: 4,
-                        repeat: Infinity,
-                        ease: "easeInOut"
-                      }}
-                    />
-                    <motion.div
-                      className="absolute inset-0 rounded-full border-3 border-purple-300/30"
-                      animate={{ rotate: 360 }}
-                      transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-                    />
-                    <motion.div
-                      className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300"
-                      whileHover={{ scale: 1.02, boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)" }}
-                      transition={{ duration: 0.4 }}
-                    >
+                  <>
+                    <div className="absolute inset-0 rounded-full bg-gradient-to-r from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl" />
+                    <div className="absolute inset-0 rounded-full border-3 border-purple-300/30" />
+                    <div className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300">
                       <motion.img
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
                         className="w-full h-auto object-cover"
-                        style={{ maxHeight: '500px' }}
+                        style={{ maxHeight: '500px', transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none" />
-                    </motion.div>
-                  </div>
+                    </div>
+                  </>
                 )}
-              </motion.div>
+              </div>
             </motion.div>
           </div>
         ) : (
