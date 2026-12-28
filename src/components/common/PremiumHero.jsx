@@ -97,7 +97,7 @@ const PremiumHero = () => {
               <div className="relative p-8">
                 {/* Rotating outer ring */}
                 <motion.div
-                  className="absolute inset-0 rounded-3xl border-2 border-purple-400/50"
+                  className="absolute inset-0 rounded-full border-3 border-purple-400/50"
                   animate={{
                     rotate: 360,
                     scale: [1, 1.05, 1]
@@ -114,7 +114,7 @@ const PremiumHero = () => {
 
                 {/* Counter-rotating inner ring */}
                 <motion.div
-                  className="absolute inset-4 rounded-3xl border-2 border-indigo-400/50"
+                  className="absolute inset-4 rounded-full border-2 border-indigo-400/50"
                   animate={{
                     rotate: -360,
                     scale: [1, 1.03, 1]
@@ -128,7 +128,7 @@ const PremiumHero = () => {
 
                 {/* Pulsing glow effect */}
                 <motion.div
-                  className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
+                  className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
                   animate={{
                     scale: [1, 1.2, 1],
                     opacity: [0.3, 0.6, 0.3]
@@ -182,7 +182,7 @@ const PremiumHero = () => {
 
                 {/* Scanning line effect */}
                 <motion.div
-                  className="absolute inset-0 rounded-3xl overflow-hidden pointer-events-none"
+                  className="absolute inset-0 rounded-full overflow-hidden pointer-events-none"
                 >
                   <motion.div
                     className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-400/10 to-transparent"
@@ -201,7 +201,7 @@ const PremiumHero = () => {
                 <motion.img
                   src="/images/home-hero.png"
                   alt="BalaNex Technologies Digital Marketing"
-                  className="relative w-[400px] h-[320px] object-contain rounded-3xl border-3 border-purple-300 shadow-2xl"
+                  className="relative w-[380px] h-[380px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
                   style={{
                     transform: 'translateZ(50px)'
                   }}

@@ -180,7 +180,7 @@ const AboutHero = () => {
                 <motion.img
                   src="/images/about-hero.png"
                   alt="BalaNex Technologies About Us"
-                  className="relative w-[360px] h-[360px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
+                  className="relative w-[380px] h-[380px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
                   style={{
                     transform: 'translateZ(50px)'
                   }}

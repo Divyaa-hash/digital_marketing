@@ -480,8 +480,8 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="w-full h-auto object-cover"
-                        style={{ maxHeight: '500px', transform: 'translateZ(50px)' }}
+                        className="w-[380px] h-[380px] object-contain"
+                        style={{ transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none" />
                     </div>
