@@ -108,7 +108,7 @@ const Branding = () => {
         description="Looking for professional Branding Services in Kallakurichi to create a memorable identity for your business? BalaNex Technologies helps businesses build strong brands through logo design, brand strategy, visual identity, packaging design and creative solutions."
         heroImage="/images/brand-hero.png"
         heroLayout="side"
-        imageShape="rounded-gold"
+        imageShape="circle"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">

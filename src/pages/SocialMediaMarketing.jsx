@@ -82,6 +82,7 @@ const SocialMediaMarketing = () => {
         description="At BalaNex Technologies, we provide social media marketing services in Kallakurichi to help businesses build their online presence, communicate with customers and promote their products and services."
         heroImage="/images/smm-hero.png"
         heroLayout="side"
+        imageShape="circle"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">
