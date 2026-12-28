@@ -53,124 +53,62 @@ const AboutHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
-              {/* Extra large outer glow */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/40 via-purple-300/50 to-indigo-400/40 blur-4xl"
-                animate={{
-                  scale: [1, 1.3, 1],
-                  opacity: [0.3, 0.5, 0.3]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Outer glow - Large pulsing effect */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/40 via-purple-400/50 to-indigo-500/40 blur-3xl"
-                animate={{
-                  scale: [1, 1.2, 1],
-                  opacity: [0.4, 0.6, 0.4]
-                }}
-                transition={{
-                  duration: 3.5,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Secondary glow - Medium pulsing effect */}
-              <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/35 via-purple-400/35 to-indigo-600/35 blur-2xl"
-                animate={{
-                  scale: [1.05, 1.15, 1.05],
-                  opacity: [0.35, 0.5, 0.35]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 0.5
-                }}
-              />
-
-              {/* Outer rotating border ring - Thick and prominent */}
-              <motion.div
-                className="absolute inset-0 rounded-full border-6 border-purple-300/55"
-                animate={{
-                  rotate: 360,
-                  scale: [1, 1.03, 1]
-                }}
-                transition={{
-                  duration: 20,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-                style={{
-                  boxShadow: "0 0 25px rgba(192, 132, 252, 0.4), inset 0 0 25px rgba(192, 132, 252, 0.2)"
-                }}
-              />
-
-              {/* Middle rotating border ring - Counter-rotating */}
-              <motion.div
-                className="absolute inset-2 rounded-full border-4 border-purple-200/45"
-                animate={{
-                  rotate: -360,
-                  scale: [1, 1.02, 1]
-                }}
-                transition={{
-                  duration: 25,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
-              {/* Inner rotating border ring - Faster rotation */}
-              <motion.div
-                className="absolute inset-6 rounded-full border-3 border-purple-100/35"
-                animate={{
-                  rotate: 360,
-                  scale: [1, 1.01, 1]
-                }}
-                transition={{
-                  duration: 12,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
-              {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/20 via-purple-400/15 to-indigo-500/20" />
-
-              {/* Main image */}
-              <motion.img
-                src="/images/about-hero.png"
-                alt="BalaNex Technologies About Us"
-                className="relative w-[450px] h-[450px] object-contain rounded-full border-8 border-purple-300 shadow-2xl"
-                animate={{
-                  y: [0, -8, 0],
-                  rotate: [0, 1, -1, 0]
-                }}
-                transition={{
-                  y: {
-                    duration: 6,
+              {/* Container with proper padding for effects */}
+              <div className="relative p-8">
+                {/* Subtle glow contained within container */}
+                <motion.div
+                  className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
+                  animate={{
+                    scale: [1, 1.03, 1],
+                    opacity: [0.25, 0.35, 0.25]
+                  }}
+                  transition={{
+                    duration: 4,
                     repeat: Infinity,
                     ease: "easeInOut"
-                  },
-                  rotate: {
-                    duration: 8,
+                  }}
+                />
+
+                {/* Rotating border ring */}
+                <motion.div
+                  className="absolute inset-0 rounded-full border-3 border-purple-300/30"
+                  animate={{
+                    rotate: 360
+                  }}
+                  transition={{
+                    duration: 25,
                     repeat: Infinity,
-                    ease: "easeInOut"
-                  }
-                }}
-                whileHover={{
-                  scale: 1.04,
-                  rotate: 3,
-                  boxShadow: "0 0 50px rgba(192, 132, 252, 0.5), 0 0 75px rgba(165, 180, 252, 0.3)"
-                }}
-              />
+                    ease: "linear"
+                  }}
+                />
+
+                {/* Main image */}
+                <motion.img
+                  src="/images/about-hero.png"
+                  alt="BalaNex Technologies About Us"
+                  className="relative w-[450px] h-[450px] object-contain rounded-full border-4 border-purple-300 shadow-2xl"
+                  animate={{
+                    y: [0, -5, 0],
+                    rotate: [0, 0.5, -0.5, 0]
+                  }}
+                  transition={{
+                    y: {
+                      duration: 6,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    },
+                    rotate: {
+                      duration: 8,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    }
+                  }}
+                  whileHover={{
+                    scale: 1.02,
+                    boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)"
+                  }}
+                />
+              </div>
             </motion.div>
           </div>
         </div>

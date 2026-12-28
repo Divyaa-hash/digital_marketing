@@ -68,110 +68,62 @@ const PremiumHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
-              {/* Extra large outer glow */}
-              <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-200/35 via-purple-300/45 to-indigo-400/35 blur-4xl"
-                animate={{
-                  scale: [1, 1.2, 1],
-                  opacity: [0.25, 0.45, 0.25]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Primary glowing effect */}
-              <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/35 via-purple-400/45 to-indigo-500/35 blur-3xl"
-                animate={{
-                  scale: [1, 1.1, 1],
-                  opacity: [0.35, 0.5, 0.35]
-                }}
-                transition={{
-                  duration: 3.5,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-              />
-
-              {/* Secondary glow */}
-              <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-200/30 via-purple-400/30 to-indigo-600/30 blur-2xl"
-                animate={{
-                  scale: [1.03, 1.08, 1.03],
-                  opacity: [0.3, 0.45, 0.3]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 0.5
-                }}
-              />
-
-              {/* Rotating border ring */}
-              <motion.div
-                className="absolute inset-0 rounded-3xl border-4 border-purple-300/50"
-                animate={{
-                  rotate: 360,
-                  scale: [1, 1.02, 1]
-                }}
-                transition={{
-                  duration: 25,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-                style={{
-                  boxShadow: "0 0 20px rgba(192, 132, 252, 0.4), inset 0 0 20px rgba(192, 132, 252, 0.2)"
-                }}
-              />
-
-              {/* Inner rotating border ring */}
-              <motion.div
-                className="absolute inset-2 rounded-3xl border-2 border-purple-200/40"
-                animate={{
-                  rotate: -360,
-                  scale: [1, 1.01, 1]
-                }}
-                transition={{
-                  duration: 30,
-                  repeat: Infinity,
-                  ease: "linear"
-                }}
-              />
-
-              {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/20 via-purple-400/15 to-indigo-500/20" />
-
-              {/* Main image */}
-              <motion.img
-                src="/images/home-hero.png"
-                alt="BalaNex Technologies Digital Marketing"
-                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-purple-300 shadow-2xl"
-                animate={{
-                  y: [0, -8, 0],
-                  rotate: [0, 1, -1, 0]
-                }}
-                transition={{
-                  y: {
-                    duration: 6,
+              {/* Container with proper padding for effects */}
+              <div className="relative p-8">
+                {/* Subtle glow contained within container */}
+                <motion.div
+                  className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/15 via-purple-400/20 to-indigo-500/15 blur-2xl"
+                  animate={{
+                    scale: [1, 1.03, 1],
+                    opacity: [0.25, 0.35, 0.25]
+                  }}
+                  transition={{
+                    duration: 4,
                     repeat: Infinity,
                     ease: "easeInOut"
-                  },
-                  rotate: {
-                    duration: 8,
+                  }}
+                />
+
+                {/* Rotating border ring */}
+                <motion.div
+                  className="absolute inset-0 rounded-3xl border-2 border-purple-300/30"
+                  animate={{
+                    rotate: 360
+                  }}
+                  transition={{
+                    duration: 25,
                     repeat: Infinity,
-                    ease: "easeInOut"
-                  }
-                }}
-                whileHover={{
-                  scale: 1.03,
-                  rotate: 2,
-                  boxShadow: "0 0 40px rgba(192, 132, 252, 0.5), 0 0 60px rgba(165, 180, 252, 0.3)"
-                }}
-              />
+                    ease: "linear"
+                  }}
+                />
+
+                {/* Main image */}
+                <motion.img
+                  src="/images/home-hero.png"
+                  alt="BalaNex Technologies Digital Marketing"
+                  className="relative w-[500px] h-[400px] object-contain rounded-3xl border-3 border-purple-300 shadow-2xl"
+                  animate={{
+                    y: [0, -5, 0],
+                    rotate: [0, 0.5, -0.5, 0]
+                  }}
+                  transition={{
+                    y: {
+                      duration: 6,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    },
+                    rotate: {
+                      duration: 8,
+                      repeat: Infinity,
+                      ease: "easeInOut"
+                    }
+                  }}
+                  whileHover={{
+                    scale: 1.02,
+                    boxShadow: "0 0 25px rgba(192, 132, 252, 0.3), 0 0 40px rgba(165, 180, 252, 0.15)"
+                  }}
+                />
+              </div>
             </motion.div>
           </div>
         </div>
