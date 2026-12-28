@@ -28,7 +28,7 @@ const ContactHero = () => {
               transition={{ duration: 0.8 }}
             >
               <h1 className="text-5xl md:text-7xl font-bold text-white mb-4">Let's Connect</h1>
-              <p className="text-2xl text-purple-400 mb-8">Get in Touch</p>
+              <p className="text-2xl text-purple-300 mb-8">Get in Touch</p>
 
               <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto lg:mx-0">
                 We're here to help you achieve your goals. Reach out to us through any of these channels.
@@ -53,12 +53,26 @@ const ContactHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
+              {/* Extra large outer glow */}
+              <motion.div
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/60 via-purple-300/70 to-indigo-400/60 blur-4xl"
+                animate={{
+                  scale: [1, 1.5, 1],
+                  opacity: [0.4, 0.8, 0.4]
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              />
+
               {/* Glowing effect - Multiple layers */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/40 via-purple-400/50 to-indigo-500/40 blur-3xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/50 via-purple-400/60 to-indigo-500/50 blur-3xl"
                 animate={{
                   scale: [1, 1.2, 1],
-                  opacity: [0.4, 0.6, 0.4]
+                  opacity: [0.5, 0.8, 0.5]
                 }}
                 transition={{
                   duration: 2.5,
@@ -69,10 +83,10 @@ const ContactHero = () => {
 
               {/* Secondary glow */}
               <motion.div
-                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/30 via-purple-400/30 to-indigo-600/30 blur-2xl"
+                className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-200/40 via-purple-400/40 to-indigo-600/40 blur-2xl"
                 animate={{
                   scale: [1.05, 1.15, 1.05],
-                  opacity: [0.3, 0.5, 0.3]
+                  opacity: [0.4, 0.6, 0.4]
                 }}
                 transition={{
                   duration: 3,
@@ -84,22 +98,27 @@ const ContactHero = () => {
 
               {/* Rotating border ring - Outer */}
               <motion.div
-                className="absolute inset-0 rounded-full border-4 border-purple-400/60"
+                className="absolute inset-0 rounded-full border-4 border-purple-300/70"
                 animate={{
-                  rotate: 360
+                  rotate: 360,
+                  scale: [1, 1.05, 1]
                 }}
                 transition={{
                   duration: 15,
                   repeat: Infinity,
                   ease: "linear"
                 }}
+                style={{
+                  boxShadow: "0 0 30px rgba(192, 132, 252, 0.7), inset 0 0 30px rgba(192, 132, 252, 0.3)"
+                }}
               />
 
               {/* Rotating border ring - Inner */}
               <motion.div
-                className="absolute inset-4 rounded-full border-2 border-purple-300/50"
+                className="absolute inset-4 rounded-full border-2 border-purple-200/60"
                 animate={{
-                  rotate: -360
+                  rotate: -360,
+                  scale: [1, 1.03, 1]
                 }}
                 transition={{
                   duration: 20,
@@ -109,16 +128,16 @@ const ContactHero = () => {
               />
 
               {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-400/20 via-purple-500/15 to-indigo-600/20" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-300/25 via-purple-400/20 to-indigo-500/25" />
 
               {/* Main image */}
               <motion.img
                 src="/images/contact-hero.png"
                 alt="BalaNex Technologies Contact Us"
-                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-purple-400 shadow-2xl"
+                className="relative w-[450px] h-[450px] object-contain rounded-full border-6 border-purple-300 shadow-2xl"
                 animate={{
-                  y: [0, -20, 0],
-                  rotate: [0, 3, -3, 0]
+                  y: [0, -25, 0],
+                  rotate: [0, 4, -4, 0]
                 }}
                 transition={{
                   y: {
@@ -133,9 +152,9 @@ const ContactHero = () => {
                   }
                 }}
                 whileHover={{
-                  scale: 1.08,
-                  rotate: 8,
-                  boxShadow: "0 0 80px rgba(147, 51, 234, 0.8), 0 0 120px rgba(99, 102, 241, 0.4)"
+                  scale: 1.1,
+                  rotate: 10,
+                  boxShadow: "0 0 100px rgba(192, 132, 252, 0.9), 0 0 150px rgba(165, 180, 252, 0.6), 0 0 200px rgba(147, 51, 234, 0.3)"
                 }}
               />
             </motion.div>

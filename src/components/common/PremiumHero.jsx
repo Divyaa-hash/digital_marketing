@@ -68,12 +68,26 @@ const PremiumHero = () => {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1 }}
             >
-              {/* Glowing effect - Multiple layers */}
+              {/* Extra large outer glow */}
               <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/40 via-purple-500/50 to-indigo-600/40 blur-3xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-200/50 via-purple-300/60 to-indigo-400/50 blur-4xl"
                 animate={{
-                  scale: [1, 1.1, 1],
-                  opacity: [0.4, 0.6, 0.4]
+                  scale: [1, 1.4, 1],
+                  opacity: [0.3, 0.7, 0.3]
+                }}
+                transition={{
+                  duration: 3,
+                  repeat: Infinity,
+                  ease: "easeInOut"
+                }}
+              />
+
+              {/* Primary glowing effect */}
+              <motion.div
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/50 via-purple-400/60 to-indigo-500/50 blur-3xl"
+                animate={{
+                  scale: [1, 1.2, 1],
+                  opacity: [0.5, 0.8, 0.5]
                 }}
                 transition={{
                   duration: 2.5,
@@ -84,10 +98,10 @@ const PremiumHero = () => {
 
               {/* Secondary glow */}
               <motion.div
-                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/30 via-purple-500/30 to-indigo-700/30 blur-2xl"
+                className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-200/40 via-purple-400/40 to-indigo-600/40 blur-2xl"
                 animate={{
                   scale: [1.05, 1.15, 1.05],
-                  opacity: [0.3, 0.5, 0.3]
+                  opacity: [0.4, 0.6, 0.4]
                 }}
                 transition={{
                   duration: 3,
@@ -97,17 +111,48 @@ const PremiumHero = () => {
                 }}
               />
 
+              {/* Rotating border ring */}
+              <motion.div
+                className="absolute inset-0 rounded-3xl border-4 border-purple-300/70"
+                animate={{
+                  rotate: 360,
+                  scale: [1, 1.05, 1]
+                }}
+                transition={{
+                  duration: 20,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+                style={{
+                  boxShadow: "0 0 30px rgba(192, 132, 252, 0.6), inset 0 0 30px rgba(192, 132, 252, 0.3)"
+                }}
+              />
+
+              {/* Inner rotating border ring */}
+              <motion.div
+                className="absolute inset-2 rounded-3xl border-2 border-purple-200/60"
+                animate={{
+                  rotate: -360,
+                  scale: [1, 1.03, 1]
+                }}
+                transition={{
+                  duration: 25,
+                  repeat: Infinity,
+                  ease: "linear"
+                }}
+              />
+
               {/* Purple gradient overlay */}
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-purple-500/15 to-indigo-600/20" />
+              <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-300/25 via-purple-400/20 to-indigo-500/25" />
 
               {/* Main image */}
               <motion.img
                 src="/images/home-hero.png"
                 alt="BalaNex Technologies Digital Marketing"
-                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-purple-400 shadow-2xl"
+                className="relative w-[500px] h-[400px] object-contain rounded-3xl border-4 border-purple-300 shadow-2xl"
                 animate={{
-                  y: [0, -20, 0],
-                  rotate: [0, 2, -2, 0]
+                  y: [0, -25, 0],
+                  rotate: [0, 3, -3, 0]
                 }}
                 transition={{
                   y: {
@@ -122,9 +167,9 @@ const PremiumHero = () => {
                   }
                 }}
                 whileHover={{
-                  scale: 1.05,
-                  rotate: 3,
-                  boxShadow: "0 0 60px rgba(147, 51, 234, 0.6), 0 0 100px rgba(99, 102, 241, 0.3)"
+                  scale: 1.08,
+                  rotate: 5,
+                  boxShadow: "0 0 80px rgba(192, 132, 252, 0.8), 0 0 120px rgba(165, 180, 252, 0.5), 0 0 160px rgba(147, 51, 234, 0.3)"
                 }}
               />
             </motion.div>
