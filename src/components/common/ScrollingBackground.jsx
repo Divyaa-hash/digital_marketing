@@ -1,35 +1,182 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { useRef } from 'react';
+import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
+import { useRef, useState, useEffect } from 'react';
 
 const ScrollingBackground = () => {
   const ref = useRef(null);
   const { scrollY } = useScroll();
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
   // Parallax effect - background moves at different speed than content
   const y = useTransform(scrollY, [0, 2000], [0, 500]);
   const scale = useTransform(scrollY, [0, 2000], [1, 1.15]);
   const opacity = useTransform(scrollY, [0, 1000], [1, 0.9]);
 
+  // 3D rotation based on scroll
+  const rotateX = useTransform(scrollY, [0, 1000], [0, 5]);
+  const rotateY = useTransform(scrollY, [0, 1000], [0, -5]);
+
+  // Smooth mouse tracking for 3D perspective
+  const handleMouseMove = (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 20;
+    const y = (e.clientY / window.innerHeight - 0.5) * 20;
+    setMousePosition({ x, y });
+  };
+
+  useEffect(() => {
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
   return (
     <motion.div
       ref={ref}
-      className="fixed inset-0 z-0 pointer-events-none"
+      className="fixed inset-0 z-0 pointer-events-none overflow-hidden"
       style={{ y, scale, opacity }}
+      animate={{
+        rotateX: mousePosition.y * 0.5,
+        rotateY: mousePosition.x * 0.5,
+      }}
+      transition={{ type: "spring", stiffness: 100, damping: 30 }}
     >
-      {/* Scrolling Background Image */}
+      {/* Layer 1 - Deep background with slow movement */}
       <motion.div
         className="absolute inset-0"
         style={{
           backgroundImage: "url('/images/global-background.png')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          backgroundRepeat: 'repeat'
+          filter: 'blur(0px)'
         }}
         animate={{
-          backgroundPosition: ['0% 0%', '100% 0%', '0% 0%']
+          backgroundPosition: ['0% 0%', '50% 30%', '100% 0%', '50% -30%', '0% 0%'],
+          scale: [1, 1.05, 1]
         }}
         transition={{
-          duration: 30,
+          duration: 40,
+          repeat: Infinity,
+          ease: "easeInOut"
+        }}
+      />
+
+      {/* Layer 2 - Secondary background with faster movement */}
+      <motion.div
+        className="absolute inset-0 opacity-30"
+        style={{
+          backgroundImage: "url('/images/global-background.png')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          filter: 'blur(2px)'
+        }}
+        animate={{
+          backgroundPosition: ['100% 100%', '0% 50%', '100% 0%', '0% 50%', '100% 100%'],
+          scale: [1.1, 1.15, 1.1]
+        }}
+        transition={{
+          duration: 50,
+          repeat: Infinity,
+          ease: "easeInOut",
+          delay: 2
+        }}
+      />
+
+      {/* Layer 3 - Floating geometric shapes */}
+      <div className="absolute inset-0 overflow-hidden">
+        {/* Large circle */}
+        <motion.div
+          className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-purple-500/10 blur-3xl"
+          animate={{
+            x: [0, 100, 0],
+            y: [0, -50, 0],
+            scale: [1, 1.2, 1],
+            opacity: [0.2, 0.4, 0.2]
+          }}
+          transition={{
+            duration: 20,
+            repeat: Infinity,
+            ease: "easeInOut"
+          }}
+        />
+
+        {/* Medium circle */}
+        <motion.div
+          className="absolute bottom-1/4 right-1/4 w-64 h-64 rounded-full bg-indigo-500/10 blur-3xl"
+          animate={{
+            x: [0, -80, 0],
+            y: [0, 60, 0],
+            scale: [1, 1.3, 1],
+            opacity: [0.15, 0.35, 0.15]
+          }}
+          transition={{
+            duration: 25,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 5
+          }}
+        />
+
+        {/* Small circle */}
+        <motion.div
+          className="absolute top-1/2 right-1/3 w-48 h-48 rounded-full bg-purple-400/10 blur-2xl"
+          animate={{
+            x: [0, 60, 0],
+            y: [0, -40, 0],
+            scale: [1, 1.4, 1],
+            opacity: [0.1, 0.3, 0.1]
+          }}
+          transition={{
+            duration: 18,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 3
+          }}
+        />
+
+        {/* Additional floating orbs */}
+        <motion.div
+          className="absolute bottom-1/3 left-1/3 w-32 h-32 rounded-full bg-indigo-400/15 blur-2xl"
+          animate={{
+            x: [0, -40, 0],
+            y: [0, 30, 0],
+            scale: [1, 1.5, 1],
+            opacity: [0.1, 0.25, 0.1]
+          }}
+          transition={{
+            duration: 22,
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: 7
+          }}
+        />
+      </div>
+
+      {/* Layer 4 - Dynamic gradient overlay with animation */}
+      <motion.div
+        className="absolute inset-0"
+        animate={{
+          background: [
+            'radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15) 0%, transparent 50%)',
+            'radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.2) 0%, transparent 50%), radial-gradient(circle at 30% 80%, rgba(99, 102, 241, 0.2) 0%, transparent 50%)',
+            'radial-gradient(circle at 70% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 50%), radial-gradient(circle at 40% 60%, rgba(99, 102, 241, 0.15) 0%, transparent 50%)'
+          ]
+        }}
+        transition={{
+          duration: 15,
+          repeat: Infinity,
+          ease: "easeInOut"
+        }}
+      />
+
+      {/* Layer 5 - Moving light rays */}
+      <motion.div
+        className="absolute inset-0 opacity-20"
+        style={{
+          background: 'conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(139, 92, 246, 0.3) 60deg, transparent 120deg, rgba(99, 102, 241, 0.3) 180deg, transparent 240deg, rgba(139, 92, 246, 0.3) 300deg, transparent 360deg)'
+        }}
+        animate={{
+          rotate: [0, 360]
+        }}
+        transition={{
+          duration: 60,
           repeat: Infinity,
           ease: "linear"
         }}
@@ -40,6 +187,22 @@ const ScrollingBackground = () => {
 
       {/* Additional vignette for text readability */}
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/60" />
+
+      {/* 3D depth effect overlay */}
+      <motion.div
+        className="absolute inset-0"
+        style={{
+          background: 'radial-gradient(circle at 50% 50%, transparent 0%, rgba(0, 0, 0, 0.3) 100%)'
+        }}
+        animate={{
+          scale: [1, 1.1, 1]
+        }}
+        transition={{
+          duration: 10,
+          repeat: Infinity,
+          ease: "easeInOut"
+        }}
+      />
     </motion.div>
   );
 };
