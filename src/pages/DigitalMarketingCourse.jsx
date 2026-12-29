@@ -337,9 +337,7 @@ const DigitalMarketingCourse = () => {
         title="Digital Marketing Course with AI & Automation"
         subtitle="BM Academy by BalaNex"
         description="Want to build a career in digital marketing or learn how to grow a business online? The Digital Marketing Course at BM Academy by BalaNex helps you develop practical skills in website creation, search engine optimisation, social media marketing, paid advertising, content creation, analytics and AI-powered marketing automation."
-        heroImage="/images/bm-academy-logo.jpg"
         heroLayout="center"
-        imageShape="circle"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">

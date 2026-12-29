@@ -195,9 +195,7 @@ const SAPTraining = () => {
         title="SAP Training in Chennai – FICO, MM, SD, ABAP, HCM & SuccessFactors"
         subtitle="BM Academy by BalaNex"
         description="Build Your SAP Career with Practical, Industry-Oriented Training at BM Academy. Choose from popular SAP modules including SAP FICO, SAP MM, SAP SD, SAP ABAP, SAP HCM and SAP SuccessFactors."
-        heroImage="/images/balanex-logo.png"
         heroLayout="center"
-        imageShape="circle"
       />
 
       <section className="section-padding bg-white">
