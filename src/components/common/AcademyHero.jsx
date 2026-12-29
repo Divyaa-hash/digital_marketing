@@ -25,7 +25,7 @@ const AcademyHero = () => {
       />
       
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/10" />
+      <div className="absolute inset-0 bg-black/40" />
 
       {/* Floating academy icons */}
       {academyIcons.map((Icon, index) => (
@@ -59,7 +59,7 @@ const AcademyHero = () => {
           transition={{ duration: 1, delay: 0.2 }}
         >
           <motion.h1
-            className="text-5xl md:text-7xl font-bold text-gray-900 mb-6"
+            className="text-5xl md:text-7xl font-bold text-white mb-6"
             initial={{ scale: 0.9 }}
             animate={{ scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
@@ -70,7 +70,7 @@ const AcademyHero = () => {
           </motion.h1>
 
           <motion.p
-            className="text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto"
+            className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.5 }}
