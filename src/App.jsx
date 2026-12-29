@@ -21,6 +21,7 @@ const CaseStudies = lazy(() => import('./pages/CaseStudies'));
 const Academy = lazy(() => import('./pages/Academy'));
 const DigitalMarketingCourse = lazy(() => import('./pages/DigitalMarketingCourse'));
 const SAPTraining = lazy(() => import('./pages/SAPTraining'));
+const CourseDetail = lazy(() => import('./pages/CourseDetail'));
 const Blog = lazy(() => import('./pages/Blog'));
 const BlogDetail = lazy(() => import('./pages/BlogDetail'));
 const Contact = lazy(() => import('./pages/Contact'));
@@ -67,6 +68,7 @@ function App() {
             <Route path="/academy" element={<Academy />} />
             <Route path="/academy/digital-marketing" element={<DigitalMarketingCourse />} />
             <Route path="/academy/sap-training" element={<SAPTraining />} />
+            <Route path="/academy/:id" element={<CourseDetail />} />
             <Route path="/resources" element={<Blog />} />
             <Route path="/resources/:id" element={<BlogDetail />} />
             <Route path="/contact" element={<Contact />} />

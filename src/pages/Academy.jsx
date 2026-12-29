@@ -78,7 +78,7 @@ const Academy = () => {
                       )}
                     </ul>
                   </div>
-                  <Link to={course.route} className="inline-flex items-center text-primary font-semibold hover:gap-2 transition-all">
+                  <Link to={`/academy/${course.id}`} className="inline-flex items-center text-primary font-semibold hover:gap-2 transition-all">
                     View Course Details <ArrowRight size={16} className="ml-1" />
                   </Link>
                 </div>

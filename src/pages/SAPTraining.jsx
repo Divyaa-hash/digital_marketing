@@ -5,6 +5,9 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import Button from '../components/common/Button';
 import FAQAccordion from '../components/common/FAQAccordion';
+import CinematicHero from '../components/common/CinematicHero';
+import SectionHeading from '../components/common/SectionHeading';
+import TiltCard from '../components/common/TiltCard';
 
 
 const SAPTraining = () => {
@@ -188,59 +191,14 @@ const SAPTraining = () => {
     <div className="min-h-screen">
       <Header />
 
-      <section className="relative min-h-screen flex items-center overflow-hidden bg-black/40 backdrop-blur-sm pt-20">
-        <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-20 left-20 w-72 h-72 bg-lightAccent rounded-full blur-3xl"></div>
-          <div className="absolute bottom-20 right-20 w-96 h-96 bg-accent rounded-full blur-3xl"></div>
-        </div>
-
-        <div className="container-custom relative">
-          <motion.div
-            className="max-w-4xl mx-auto text-center"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.p
-              className="text-lightAccent font-semibold text-small-desc uppercase tracking-wider mb-4"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.2 }}
-            >
-              BM Academy by BalaNex
-            </motion.p>
-            <motion.h1
-              className="text-hero-h1 md:text-hero-h1-tablet text-hero-h1-mobile  font-bold text-white mb-6 leading-tight"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.3 }}
-            >
-              SAP Training in Chennai – FICO, MM, SD, ABAP, HCM & SuccessFactors
-            </motion.h1>
-            <motion.p
-              className="text-body md:text-body text-body-mobile text-gray-200 mb-10 max-w-3xl mx-auto leading-relaxed"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-            >
-              Build Your SAP Career with Practical, Industry-Oriented Training at BM Academy. Choose from popular SAP modules including SAP FICO, SAP MM, SAP SD, SAP ABAP, SAP HCM and SAP SuccessFactors.
-            </motion.p>
-            <motion.div
-              className="flex flex-col sm:flex-row gap-4 justify-center"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5 }}
-            >
-              <Link to="/contact">
-                <Button size="lg">Book a Free Demo Class</Button>
-              </Link>
-              <Link to="/academy">
-                <Button variant="outline" size="lg">View All Courses</Button>
-              </Link>
-            </motion.div>
-          </motion.div>
-        </div>
-      </section>
+      <CinematicHero
+        title="SAP Training in Chennai – FICO, MM, SD, ABAP, HCM & SuccessFactors"
+        subtitle="BM Academy by BalaNex"
+        description="Build Your SAP Career with Practical, Industry-Oriented Training at BM Academy. Choose from popular SAP modules including SAP FICO, SAP MM, SAP SD, SAP ABAP, SAP HCM and SAP SuccessFactors."
+        heroImage="/images/balanex-logo.png"
+        heroLayout="center"
+        imageShape="circle"
+      />
 
       <section className="section-padding bg-white">
         <div className="container-custom">
