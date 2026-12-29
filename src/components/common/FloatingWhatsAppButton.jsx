@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { MessageCircle } from 'lucide-react';
 
 const FloatingWhatsAppButton = () => {
   const whatsappNumber = '918778221369';
@@ -9,7 +10,7 @@ const FloatingWhatsAppButton = () => {
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed top-6 right-6 z-50 p-2 rounded-full shadow-2xl hover:shadow-green-500/50 transition-all"
+      className="fixed bottom-6 right-6 z-50 bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-full shadow-2xl hover:shadow-green-500/50 transition-all"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       whileHover={{ scale: 1.1 }}
@@ -18,11 +19,7 @@ const FloatingWhatsAppButton = () => {
         boxShadow: '0 4px 20px rgba(34, 197, 94, 0.4)'
       }}
     >
-      <img
-        src="/images/whatsapp-contact.jpeg"
-        alt="WhatsApp"
-        className="w-12 h-12 object-contain"
-      />
+      <MessageCircle size={32} />
     </motion.a>
   );
 };
