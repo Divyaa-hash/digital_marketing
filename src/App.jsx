@@ -3,6 +3,7 @@ import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
 import ScrollingBackground from './components/common/ScrollingBackground';
 import FloatingWhatsAppButton from './components/common/FloatingWhatsAppButton';
+import ScrollToTop from './components/common/ScrollToTop';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -50,6 +51,7 @@ function App() {
     <HelmetProvider>
       <ScrollingBackground />
       <Router>
+        <ScrollToTop />
         <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<Home />} />

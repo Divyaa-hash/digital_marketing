@@ -61,10 +61,10 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0, selecta
         boxShadow: isHovered || isSelected ? '0 25px 50px rgba(139, 92, 246, 0.4)' : '0 10px 30px rgba(0, 0, 0, 0.1)'
       }}
       animate={{
-        background: isSelected 
+        background: isSelected
           ? 'linear-gradient(135deg, #6A0DAD 0%, #8B5CF6 50%, #A78BFA 100%)'
           : isHovered
-          ? 'linear-gradient(135deg, #F7F8FC 0%, #E8EAF0 100%)'
+          ? 'linear-gradient(135deg, rgba(107, 33, 168, 0.15) 0%, rgba(139, 92, 246, 0.1) 100%)'
           : '',
         borderColor: isSelected ? '#8B5CF6' : isHovered ? '#8B5CF6' : 'transparent',
         borderWidth: isSelected || isHovered ? '2px' : '0px',
@@ -108,7 +108,7 @@ const TiltCard = ({ children, className = '', intensity = 20, delay = 0, selecta
       <motion.div
         className="relative z-10 h-full"
         animate={{
-          color: isSelected ? '#ffffff' : isHovered ? '#6A0DAD' : 'inherit'
+          color: isSelected ? '#ffffff' : 'inherit'
         }}
         transition={{ duration: 0.3 }}
       >

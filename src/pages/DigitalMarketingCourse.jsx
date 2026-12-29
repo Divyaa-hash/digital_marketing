@@ -777,10 +777,10 @@ const DigitalMarketingCourse = () => {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Link to="/contact">
-              <Button size="lg" className="bg-black/40 backdrop-blur-sm text-white hover:bg-gray-100">Enquire Now</Button>
+              <Button size="lg" className="bg-black/40 backdrop-blur-sm text-white hover:bg-purple-600/40">Enquire Now</Button>
             </Link>
             <Link to="/contact">
-              <Button size="lg" className="border-2 border-white text-white hover:bg-black/40 backdrop-blur-sm/10">Talk to Our Course Advisor</Button>
+              <Button size="lg" className="border-2 border-white text-white hover:bg-purple-600/30 backdrop-blur-sm/10">Talk to Our Course Advisor</Button>
             </Link>
           </motion.div>
         </div>

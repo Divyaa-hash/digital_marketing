@@ -34,7 +34,7 @@ const FAQAccordion = ({ category, questions, faqs }) => {
           >
             <button
               onClick={() => setOpenId(openId === (faq.id || index) ? null : (faq.id || index))}
-              className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+              className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-purple-500/10 transition-colors"
               aria-expanded={openId === (faq.id || index)}
             >
               <motion.span

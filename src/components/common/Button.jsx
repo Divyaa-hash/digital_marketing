@@ -6,8 +6,8 @@ const Button = forwardRef(({ children, variant = 'primary', size = 'md', classNa
 
   const variants = {
     primary: 'bg-gradient-to-r from-primary via-secondary to-accent text-white hover:shadow-xl hover:shadow-purple-500/40 focus:ring-2 focus:ring-primary focus:ring-offset-2',
-    secondary: 'bg-white text-primary border-2 border-primary hover:bg-primary hover:text-white focus:ring-2 focus:ring-primary focus:ring-offset-2',
-    outline: 'bg-transparent border-2 border-secondary text-secondary hover:bg-secondary hover:text-white focus:ring-2 focus:ring-secondary focus:ring-offset-2',
+    secondary: 'bg-white/10 text-primary border-2 border-primary hover:bg-primary/20 hover:text-white focus:ring-2 focus:ring-primary focus:ring-offset-2',
+    outline: 'bg-transparent border-2 border-secondary text-secondary hover:bg-secondary/20 hover:text-white focus:ring-2 focus:ring-secondary focus:ring-offset-2',
     text: 'text-secondary hover:text-primary focus:ring-2 focus:ring-secondary focus:ring-offset-2'
   };
 

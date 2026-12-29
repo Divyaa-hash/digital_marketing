@@ -262,7 +262,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                 </Link>
                 <Link to="/about">
                   <MagneticButton
-                    className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-all duration-300 w-full sm:w-auto"
+                    className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-purple-500/20 transition-all duration-300 w-full sm:w-auto"
                   >
                     Learn More
                   </MagneticButton>
@@ -574,7 +574,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
             </Link>
             <Link to="/about">
               <motion.button
-                className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-white/10 transition-all duration-300"
+                className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-lg hover:bg-purple-500/20 transition-all duration-300"
                 whileHover={{ scale: 1.05, borderColor: 'rgba(255,255,255,0.5)' }}
                 whileTap={{ scale: 0.98 }}
               >

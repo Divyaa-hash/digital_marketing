@@ -87,7 +87,7 @@ const Header = () => {
                           initial={{ opacity: 0, y: -10 }}
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: -10 }}
-                          className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50"
+                          className="absolute top-full left-0 mt-2 w-56 bg-black/90 backdrop-blur-sm rounded-xl shadow-xl border border-purple-500/30 py-2 z-50"
                           onClick={(e) => e.stopPropagation()}
                         >
                           {item.dropdown.map((subItem) => (
@@ -96,8 +96,8 @@ const Header = () => {
                               to={subItem.route}
                               className={`block px-4 py-3 text-nav transition-colors ${
                                 location.pathname === subItem.route
-                                  ? 'text-accent bg-gray-50'
-                                  : 'text-gray-700 hover:bg-gray-50 hover:text-accent'
+                                  ? 'text-accent bg-purple-500/20'
+                                  : 'text-gray-200 hover:bg-purple-500/10 hover:text-accent'
                               }`}
                             >
                               {subItem.name}
@@ -178,8 +178,8 @@ const Header = () => {
                                 to={subItem.route}
                                 className={`block py-3 px-4 rounded-lg transition-colors ${
                                   location.pathname === subItem.route
-                                    ? 'text-accent bg-blue-50'
-                                    : 'text-gray-600 hover:text-accent hover:bg-gray-50'
+                                    ? 'text-accent bg-purple-500/20'
+                                    : 'text-gray-200 hover:text-accent hover:bg-purple-500/10'
                                 }`}
                               >
                                 {subItem.name}

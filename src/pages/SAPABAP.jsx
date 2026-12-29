@@ -86,7 +86,7 @@ const SAPABAP = () => {
               >
                 <button
                   onClick={() => toggleModule(index)}
-                  className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+                  className="w-full px-6 py-5 text-left flex items-center justify-between hover:bg-purple-500/10 transition-colors"
                 >
                   <div className="flex items-center">
                     <span className="w-8 h-8 rounded-full bg-gradient-to-br from-accent to-secondary text-white flex items-center justify-center text-small-desc font-bold mr-4">
