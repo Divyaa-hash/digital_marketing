@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { useEffect, lazy, Suspense } from 'react';
 import ScrollingBackground from './components/common/ScrollingBackground';
+import FloatingWhatsAppButton from './components/common/FloatingWhatsAppButton';
 
 // Lazy load all page components for code splitting
 const Home = lazy(() => import('./pages/Home'));
@@ -75,6 +76,7 @@ function App() {
           </Routes>
         </Suspense>
       </Router>
+      <FloatingWhatsAppButton />
     </HelmetProvider>
   );
 }
