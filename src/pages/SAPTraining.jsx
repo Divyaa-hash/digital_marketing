@@ -198,7 +198,7 @@ const SAPTraining = () => {
         heroLayout="center"
       />
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
             <motion.div
@@ -243,22 +243,22 @@ const SAPTraining = () => {
             {highlights.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.title}</h3>
+                <p className="text-gray-200 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -305,7 +305,7 @@ const SAPTraining = () => {
           >
             Training details at a glance
           </motion.h2>
-          <div className="max-w-4xl mx-auto bg-white rounded-2xl card-padding shadow-lg">
+          <div className="max-w-4xl mx-auto bg-black/60 backdrop-blur-sm rounded-2xl card-padding shadow-lg border border-purple-500/30">
             <table className="w-full">
               <tbody>
                 <tr className="border-b">
@@ -342,7 +342,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -352,7 +352,7 @@ const SAPTraining = () => {
           >
             SAP Course Highlights
           </motion.h2>
-          <div className="max-w-4xl mx-auto bg-white rounded-2xl card-padding shadow-lg">
+          <div className="max-w-4xl mx-auto bg-black/60 backdrop-blur-sm rounded-2xl card-padding shadow-lg border border-purple-500/30">
             <table className="w-full">
               <tbody>
                 <tr className="border-b">
@@ -405,7 +405,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -471,7 +471,7 @@ const SAPTraining = () => {
             {additionalCourses.map((course, index) => (
               <motion.div
                 key={course.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -489,7 +489,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -503,7 +503,7 @@ const SAPTraining = () => {
             Not sure which SAP course is right for your career? Start by understanding the type of work involved in each module.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
-            <table className="w-full bg-white rounded-xl shadow-lg">
+            <table className="w-full bg-black/60 backdrop-blur-sm rounded-xl shadow-lg border border-purple-500/30">
               <thead>
                 <tr className="bg-midnight text-white">
                   <th className="py-3 px-4 text-left">SAP Module</th>
@@ -551,22 +551,22 @@ const SAPTraining = () => {
             {methodology.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
                 <item.icon className="text-accent mb-4" size={32} />
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.title}</h3>
+                <p className="text-gray-200 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -580,7 +580,7 @@ const SAPTraining = () => {
             Practical projects help learners connect SAP concepts with business requirements. The following are sample project areas that can be included in module-based training.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
-            <table className="w-full bg-white rounded-xl shadow-lg">
+            <table className="w-full bg-black/60 backdrop-blur-sm rounded-xl shadow-lg border border-purple-500/30">
               <thead>
                 <tr className="bg-midnight text-white">
                   <th className="py-3 px-4 text-left">SAP Module</th>
@@ -635,14 +635,14 @@ const SAPTraining = () => {
             {whoCanJoin.map((item, index) => (
               <motion.div
                 key={item.title}
-                className="bg-white rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-black/60 backdrop-blur-sm rounded-xl card-padding shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-500/30"
                 initial={{ opacity: 0, y:20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-midnight mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-small-desc">{item.desc}</p>
+                <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.title}</h3>
+                <p className="text-gray-200 text-small-desc">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -652,7 +652,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"
@@ -721,7 +721,7 @@ const SAPTraining = () => {
             SAP ECC and SAP S/4HANA are enterprise software platforms used to manage business operations. Understanding their differences helps learners recognise how SAP technology has evolved.
           </p>
           <div className="max-w-4xl mx-auto overflow-x-auto">
-            <table className="w-full bg-white rounded-xl shadow-lg">
+            <table className="w-full bg-black/60 backdrop-blur-sm rounded-xl shadow-lg border border-purple-500/30">
               <thead>
                 <tr className="bg-midnight text-white">
                   <th className="py-3 px-4 text-left">Area</th>
@@ -757,7 +757,7 @@ const SAPTraining = () => {
         </div>
       </section>
 
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-black/40 backdrop-blur-sm">
         <div className="container-custom">
           <motion.h2
             className="text-section-h2 md:text-section-h2-tablet text-section-h2-mobile font-bold text-midnight text-center mb-8"

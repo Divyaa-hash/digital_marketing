@@ -369,7 +369,7 @@ const DigitalMarketingCourse = () => {
           />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-card-gap-desktop md:gap-card-gap-desktop gap-card-gap-mobile max-w-6xl mx-auto mt-8">
             {highlights.map((highlight, index) => (
-              <TiltCard key={highlight.title} delay={index * 0.1} className="bg-black/40 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300">
+              <TiltCard key={highlight.title} delay={index * 0.1} className="bg-black/40 backdrop-blur-sm rounded-xl card-padding hover:shadow-lg transition-all duration-300 border border-purple-500/30">
                 <highlight.icon className="text-accent mb-4" size={32} />
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{highlight.title}</h3>
                 <p className="text-gray-200 text-small-desc">{highlight.desc}</p>
@@ -430,7 +430,7 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
                 >
                   <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-3">{item.title}</h3>
                   <p className="text-gray-200 text-body md:text-body text-body-mobile">{item.desc}</p>
@@ -456,7 +456,7 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
+                className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg border border-purple-500/30"
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div className="flex-shrink-0 w-12 h-12 bg-accent text-white rounded-full flex items-center justify-center font-bold text-xl">
@@ -489,7 +489,7 @@ const DigitalMarketingCourse = () => {
             description="The programme is structured to help learners progress through the curriculum with regular lessons and practical activities."
           />
           <div className="max-w-4xl mx-auto mt-8">
-            <div className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding overflow-hidden">
+            <div className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding overflow-hidden border border-purple-500/30">
               <table className="w-full">
                 <tbody>
                   {[
@@ -534,7 +534,7 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding text-center"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding text-center border border-purple-500/30"
                 >
                   <div className="text-3xl font-bold text-accent mb-2">{item.time}</div>
                   <div className="text-body md:text-body text-body-mobile text-gray-200">{item.label}</div>
@@ -572,7 +572,7 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
               >
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.category}</h3>
                 <p className="text-gray-200 text-small-desc">{item.tools}</p>
@@ -597,7 +597,7 @@ const DigitalMarketingCourse = () => {
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
+              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg border border-purple-500/30"
             >
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-4">Online Training</h3>
               <ul className="space-y-3">
@@ -619,7 +619,7 @@ const DigitalMarketingCourse = () => {
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg"
+              className="bg-black/40 backdrop-blur-sm rounded-2xl card-padding shadow-lg border border-purple-500/30"
             >
               <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-4">Offline Classroom Training</h3>
               <ul className="space-y-3">
@@ -673,7 +673,7 @@ const DigitalMarketingCourse = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.05 }}
-                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding flex items-center"
+                  className="bg-black/40 backdrop-blur-sm rounded-xl card-padding flex items-center border border-purple-500/30"
                 >
                   <CheckCircle className="text-accent mr-3 flex-shrink-0" size={20} />
                   <span className="text-body md:text-body text-body-mobile text-white font-medium">{role}</span>
@@ -710,7 +710,7 @@ const DigitalMarketingCourse = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding"
+                className="bg-black/40 backdrop-blur-sm rounded-xl card-padding border border-purple-500/30"
               >
                 <h3 className="text-sub-h3 md:text-sub-h3-tablet text-sub-h3-mobile font-bold text-white mb-2">{item.title}</h3>
                 <p className="text-gray-200 text-small-desc">{item.desc}</p>
