@@ -5,14 +5,14 @@ export const navigation = [
     name: 'Services',
     route: '/services',
     dropdown: [
+      { name: 'Branding', route: '/services/branding' },
+      { name: 'Creative Ad Shoots', route: '/services/creative-ad-shoots' },
+      { name: 'Graphic Design', route: '/services/graphic-design' },
+      { name: 'Performance Marketing', route: '/services/performance-marketing' },
       { name: 'SEO', route: '/services/seo' },
       { name: 'Social Media Marketing', route: '/services/social-media-marketing' },
-      { name: 'Performance Marketing', route: '/services/performance-marketing' },
-      { name: 'Branding', route: '/services/branding' },
-      { name: 'Graphic Design', route: '/services/graphic-design' },
-      { name: 'Website Development', route: '/services/website-development' },
       { name: 'Video Editing', route: '/services/video-editing' },
-      { name: 'Creative Ad Shoots', route: '/services/creative-ad-shoots' }
+      { name: 'Website Development', route: '/services/website-development' }
     ]
   },
   { name: 'Industries', route: '/industries' },
