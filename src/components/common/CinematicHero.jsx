@@ -480,7 +480,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="absolute inset-0 w-full h-full object-cover rounded-full"
+                        className="absolute inset-0 w-full h-full object-contain rounded-full"
                         style={{ 
                           transform: 'translateZ(50px)'
                         }}
