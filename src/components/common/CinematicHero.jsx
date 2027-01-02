@@ -379,7 +379,6 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         alt="Hero"
                         loading="eager"
                         className="absolute inset-0 w-full h-full object-contain"
-                        style={{ transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none rounded-full" />
                     </div>
@@ -481,9 +480,6 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         alt="Hero"
                         loading="eager"
                         className="absolute inset-0 w-full h-full object-contain"
-                        style={{ 
-                          transform: 'translateZ(50px)'
-                        }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none rounded-full" />
                     </div>
