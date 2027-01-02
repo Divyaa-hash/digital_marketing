@@ -475,12 +475,12 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                       />
                     </motion.div>
 
-                    <div className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300 w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px]">
+                    <div className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300 w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] bg-black/40">
                       <motion.img
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="absolute inset-0 w-full h-full object-contain rounded-full"
+                        className="absolute inset-0 w-full h-full object-contain"
                         style={{ 
                           transform: 'translateZ(50px)'
                         }}
