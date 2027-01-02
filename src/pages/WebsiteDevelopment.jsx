@@ -148,9 +148,7 @@ const WebsiteDevelopment = () => {
         title="Web Design and Development Services in Kallakurichi"
         subtitle="Professional Website Solutions"
         description="Looking for web design and development services in Kallakurichi? Balanex builds responsive, SEO-friendly business websites, e-commerce stores and custom websites."
-        heroImage="/images/website-development-hero.png"
-        heroLayout="side"
-        imageShape="circle"
+        heroLayout="center"
       />
 
       <section className="section-padding bg-black/40 backdrop-blur-sm">
