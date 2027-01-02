@@ -480,7 +480,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-contain"
+                        className="w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-cover"
                         style={{ transform: 'translateZ(50px)' }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none" />
