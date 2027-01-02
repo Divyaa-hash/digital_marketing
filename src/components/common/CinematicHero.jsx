@@ -286,7 +286,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                   <>
                     {/* Rotating outer ring */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl border-2 border-purple-400/50"
+                      className="absolute inset-0 rounded-full border-2 sm:border-3 border-purple-400/50"
                       animate={{
                         rotate: 360,
                         scale: [1, 1.05, 1]
@@ -303,7 +303,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Counter-rotating inner ring */}
                     <motion.div
-                      className="absolute inset-2 sm:inset-4 rounded-3xl border-2 border-indigo-400/50"
+                      className="absolute inset-2 sm:inset-4 rounded-full border-2 border-indigo-400/50"
                       animate={{
                         rotate: -360,
                         scale: [1, 1.03, 1]
@@ -317,7 +317,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Pulsing glow effect */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
+                      className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-400/20 via-indigo-500/20 to-blue-500/20 blur-3xl"
                       animate={{
                         scale: [1, 1.2, 1],
                         opacity: [0.3, 0.6, 0.3]
@@ -358,7 +358,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
 
                     {/* Scanning line effect */}
                     <motion.div
-                      className="absolute inset-0 rounded-3xl overflow-hidden pointer-events-none"
+                      className="absolute inset-0 rounded-full overflow-hidden pointer-events-none"
                     >
                       <motion.div
                         className="absolute inset-0 bg-gradient-to-b from-transparent via-purple-400/10 to-transparent"
@@ -373,15 +373,15 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
                       />
                     </motion.div>
 
-                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border-3 border-purple-300">
+                    <div className="relative rounded-full overflow-hidden shadow-2xl border-3 border-purple-300 w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] bg-black/40">
                       <motion.img
                         src={heroImage}
                         alt="Hero"
                         loading="eager"
-                        className="w-[200px] h-[200px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] lg:w-[380px] lg:h-[380px] object-contain"
+                        className="absolute inset-0 w-full h-full object-contain"
                         style={{ transform: 'translateZ(50px)' }}
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-purple-300/30 to-indigo-500/30 pointer-events-none" />
+                      <div className="absolute inset-0 bg-gradient-to-br from-purple-300/25 to-indigo-500/25 pointer-events-none rounded-full" />
                     </div>
                   </>
                 ) : (
