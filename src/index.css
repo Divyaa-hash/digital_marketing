@@ -42,11 +42,11 @@ html {
   }
 
   .container-custom {
-    @apply max-w-7xl mx-auto px-5 sm:px-6 lg:px-8;
+    @apply max-w-7xl mx-auto px-8 sm:px-10 lg:px-12;
   }
 
   .container-content {
-    @apply max-w-7xl mx-auto px-5 sm:px-6 lg:px-8;
+    @apply max-w-7xl mx-auto px-8 sm:px-10 lg:px-12;
   }
 
   .text-bold-main {
