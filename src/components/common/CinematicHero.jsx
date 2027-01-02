@@ -186,7 +186,7 @@ const CinematicHero = ({ title, subtitle, description, className = '', subtitleC
         }}
       />
 
-      <div className="container-custom relative z-10 py-20 md:py-24">
+      <div className="container-custom relative z-10 py-12 md:py-16">
         {heroLayout === 'side' ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             {/* Left Side - Content with Animations */}

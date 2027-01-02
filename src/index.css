@@ -58,11 +58,11 @@ html {
   }
 
   .section-padding {
-    @apply py-12 md:py-16;
+    @apply py-8 md:py-12;
   }
 
   .card-padding {
-    @apply p-5 md:p-6;
+    @apply p-4 md:p-5;
   }
 
   .content-background {
